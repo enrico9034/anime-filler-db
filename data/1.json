@@ -1,0 +1,23 @@
+{
+  "kitsu_id": "1",
+  "mal_id": 1,
+  "anidb_id": 23,
+  "anilist_id": 1,
+  "title": "Cowboy Bebop",
+  "title_english": "Cowboy Bebop",
+  "total_episodes": 26,
+  "episodes": {
+    "1": {"category": "manga_canon", "is_filler": false, "title": "Asteroid Blues"},
+    "2": {"category": "manga_canon", "is_filler": false, "title": "Stray Dog Strut"},
+    "3": {"category": "manga_canon", "is_filler": false, "title": "Honky Tonk Women"}
+  },
+  "sources": [
+    {
+      "name": "manual_seed",
+      "url": "https://kitsu.io/anime/cowboy-bebop",
+      "scraped_at": "2026-05-07T00:00:00Z"
+    }
+  ],
+  "schema_version": 1,
+  "last_updated": "2026-05-07T00:00:00Z"
+}
