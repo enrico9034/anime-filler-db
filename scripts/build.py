@@ -1,4 +1,5 @@
 """Build aggregated bundles for GitHub Pages from per-anime JSON files."""
+import argparse
 import json
 import shutil
 from datetime import datetime, timezone
@@ -63,3 +64,18 @@ def build(source_dir: Path, output_dir: Path, generated_at: str | None = None) -
         shutil.copytree(source_dir / "data", output_dir / "data", dirs_exist_ok=True)
     if (source_dir / "unmatched.json").exists():
         shutil.copy(source_dir / "unmatched.json", output_dir / "unmatched.json")
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description="Build anime-filler-db Pages bundles.")
+    parser.add_argument("output_dir", type=Path, help="Output directory for built bundles.")
+    parser.add_argument(
+        "--source-dir", type=Path, default=Path("."),
+        help="Source repo root (default: current directory).",
+    )
+    args = parser.parse_args()
+    build(args.source_dir, args.output_dir)
+
+
+if __name__ == "__main__":
+    main()
