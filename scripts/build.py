@@ -5,6 +5,8 @@ import shutil
 from datetime import datetime, timezone
 from pathlib import Path
 
+SCHEMA_VERSION = 1
+
 
 def load_anime(data_dir: Path) -> list[dict]:
     entries = []
@@ -13,9 +15,6 @@ def load_anime(data_dir: Path) -> list[dict]:
             entries.append(json.load(f))
     entries.sort(key=lambda e: int(e["kitsu_id"]))
     return entries
-
-
-SCHEMA_VERSION = 1
 
 
 def build_all_json(entries: list[dict], generated_at: str) -> dict:
@@ -34,7 +33,7 @@ def build_index(entries: list[dict], id_field: str) -> dict:
     }
 
 
-def write_json(path: Path, payload) -> None:
+def write_json(path: Path, payload: dict) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.open("w") as f:
         json.dump(payload, f, separators=(",", ":"))

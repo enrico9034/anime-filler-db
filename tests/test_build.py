@@ -3,7 +3,7 @@ from pathlib import Path
 
 import pytest
 
-from scripts.build import load_anime
+from scripts.build import build, build_all_json, build_index, load_anime
 
 
 @pytest.fixture
@@ -47,9 +47,6 @@ def test_load_anime_sorted_by_kitsu_id(tmp_path, naruto_entry):
     assert [e["kitsu_id"] for e in result] == ["50", "100"]
 
 
-from scripts.build import build_all_json
-
-
 def test_build_all_json_shape(naruto_entry):
     result = build_all_json([naruto_entry], "2026-05-10T03:14:22Z")
     assert result == {
@@ -57,9 +54,6 @@ def test_build_all_json_shape(naruto_entry):
         "generated_at": "2026-05-10T03:14:22Z",
         "anime": [naruto_entry],
     }
-
-
-from scripts.build import build_index
 
 
 def test_build_index_by_kitsu(naruto_entry):
@@ -76,9 +70,6 @@ def test_build_index_skips_entries_without_field(naruto_entry):
     result = build_index([naruto_entry, no_mal], "mal_id")
     assert "20" in result
     assert "999" not in result
-
-
-from scripts.build import build
 
 
 def test_build_writes_all_outputs(tmp_path, naruto_entry):
