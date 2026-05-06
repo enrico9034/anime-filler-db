@@ -76,3 +76,43 @@ def test_build_index_skips_entries_without_field(naruto_entry):
     result = build_index([naruto_entry, no_mal], "mal_id")
     assert "20" in result
     assert "999" not in result
+
+
+from scripts.build import build
+
+
+def test_build_writes_all_outputs(tmp_path, naruto_entry):
+    write_anime(tmp_path / "data" / "11469.json", naruto_entry)
+    (tmp_path / "unmatched.json").write_text(
+        '{"schema_version":1,"last_updated":"2026-05-07T00:00:00Z","entries":[]}'
+    )
+
+    output = tmp_path / "out"
+    build(tmp_path, output, generated_at="2026-05-10T03:14:22Z")
+
+    assert (output / "all.json").exists()
+    assert (output / "index-by-kitsu.json").exists()
+    assert (output / "index-by-mal.json").exists()
+    assert (output / "index-by-anidb.json").exists()
+    assert (output / "index-by-anilist.json").exists()
+    assert (output / "data" / "11469.json").exists()
+    assert (output / "unmatched.json").exists()
+
+
+def test_build_all_json_content(tmp_path, naruto_entry):
+    write_anime(tmp_path / "data" / "11469.json", naruto_entry)
+    output = tmp_path / "out"
+    build(tmp_path, output, generated_at="2026-05-10T03:14:22Z")
+    content = json.loads((output / "all.json").read_text())
+    assert content["schema_version"] == 1
+    assert content["generated_at"] == "2026-05-10T03:14:22Z"
+    assert content["anime"] == [naruto_entry]
+
+
+def test_build_uses_current_time_when_not_specified(tmp_path, naruto_entry):
+    write_anime(tmp_path / "data" / "11469.json", naruto_entry)
+    output = tmp_path / "out"
+    build(tmp_path, output)
+    content = json.loads((output / "all.json").read_text())
+    assert content["generated_at"].endswith("Z")
+    assert "T" in content["generated_at"]
