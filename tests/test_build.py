@@ -1,0 +1,47 @@
+import json
+from pathlib import Path
+
+import pytest
+
+from scripts.build import load_anime
+
+
+@pytest.fixture
+def naruto_entry():
+    return {
+        "kitsu_id": "11469",
+        "mal_id": 20,
+        "anidb_id": 239,
+        "anilist_id": 20,
+        "title": "Naruto",
+        "title_english": "Naruto",
+        "total_episodes": 220,
+        "episodes": {"1": {"category": "manga_canon", "is_filler": False, "title": "Enter Naruto"}},
+        "sources": [{"name": "animefillerlist", "url": "https://...", "scraped_at": "2026-05-07T00:00:00Z"}],
+        "schema_version": 1,
+        "last_updated": "2026-05-07T00:00:00Z",
+    }
+
+
+def write_anime(path: Path, entry: dict) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(entry))
+
+
+def test_load_anime_empty(tmp_path):
+    (tmp_path / "data").mkdir()
+    assert load_anime(tmp_path / "data") == []
+
+
+def test_load_anime_single(tmp_path, naruto_entry):
+    write_anime(tmp_path / "data" / "11469.json", naruto_entry)
+    assert load_anime(tmp_path / "data") == [naruto_entry]
+
+
+def test_load_anime_sorted_by_kitsu_id(tmp_path, naruto_entry):
+    a = {**naruto_entry, "kitsu_id": "100"}
+    b = {**naruto_entry, "kitsu_id": "50"}
+    write_anime(tmp_path / "data" / "100.json", a)
+    write_anime(tmp_path / "data" / "50.json", b)
+    result = load_anime(tmp_path / "data")
+    assert [e["kitsu_id"] for e in result] == ["50", "100"]
