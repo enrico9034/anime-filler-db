@@ -1,0 +1,24 @@
+{
+  "kitsu_id": "11469",
+  "mal_id": 20,
+  "anidb_id": 239,
+  "anilist_id": 20,
+  "title": "Naruto",
+  "title_english": "Naruto",
+  "total_episodes": 220,
+  "episodes": {
+    "1": {"category": "manga_canon", "is_filler": false, "title": "Enter: Naruto Uzumaki!"},
+    "26": {"category": "filler", "is_filler": true, "title": "Special Report: Live from the Forest of Death!"},
+    "97": {"category": "mixed_canon_filler", "is_filler": false, "title": "Mansion of Idols"},
+    "101": {"category": "filler", "is_filler": true, "title": "Trouble Brewing at the Academy"}
+  },
+  "sources": [
+    {
+      "name": "manual_seed",
+      "url": "https://www.animefillerlist.com/shows/naruto",
+      "scraped_at": "2026-05-07T00:00:00Z"
+    }
+  ],
+  "schema_version": 1,
+  "last_updated": "2026-05-07T00:00:00Z"
+}
