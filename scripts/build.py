@@ -21,3 +21,11 @@ def build_all_json(entries: list[dict], generated_at: str) -> dict:
         "generated_at": generated_at,
         "anime": entries,
     }
+
+
+def build_index(entries: list[dict], id_field: str) -> dict:
+    return {
+        str(e[id_field]): e
+        for e in entries
+        if e.get(id_field) is not None
+    }

@@ -57,3 +57,22 @@ def test_build_all_json_shape(naruto_entry):
         "generated_at": "2026-05-10T03:14:22Z",
         "anime": [naruto_entry],
     }
+
+
+from scripts.build import build_index
+
+
+def test_build_index_by_kitsu(naruto_entry):
+    assert build_index([naruto_entry], "kitsu_id") == {"11469": naruto_entry}
+
+
+def test_build_index_by_mal(naruto_entry):
+    assert build_index([naruto_entry], "mal_id") == {"20": naruto_entry}
+
+
+def test_build_index_skips_entries_without_field(naruto_entry):
+    no_mal = {**naruto_entry, "kitsu_id": "999"}
+    del no_mal["mal_id"]
+    result = build_index([naruto_entry, no_mal], "mal_id")
+    assert "20" in result
+    assert "999" not in result
