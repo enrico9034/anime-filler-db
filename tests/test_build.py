@@ -45,3 +45,15 @@ def test_load_anime_sorted_by_kitsu_id(tmp_path, naruto_entry):
     write_anime(tmp_path / "data" / "50.json", b)
     result = load_anime(tmp_path / "data")
     assert [e["kitsu_id"] for e in result] == ["50", "100"]
+
+
+from scripts.build import build_all_json
+
+
+def test_build_all_json_shape(naruto_entry):
+    result = build_all_json([naruto_entry], "2026-05-10T03:14:22Z")
+    assert result == {
+        "schema_version": 1,
+        "generated_at": "2026-05-10T03:14:22Z",
+        "anime": [naruto_entry],
+    }

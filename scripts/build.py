@@ -10,3 +10,14 @@ def load_anime(data_dir: Path) -> list[dict]:
             entries.append(json.load(f))
     entries.sort(key=lambda e: int(e["kitsu_id"]))
     return entries
+
+
+SCHEMA_VERSION = 1
+
+
+def build_all_json(entries: list[dict], generated_at: str) -> dict:
+    return {
+        "schema_version": SCHEMA_VERSION,
+        "generated_at": generated_at,
+        "anime": entries,
+    }
