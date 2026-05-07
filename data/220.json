@@ -1,0 +1,235 @@
+{
+  "anidb_id": 191,
+  "anilist_id": 245,
+  "episodes": {
+    "1": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "GTO - The Legend Begins"
+    },
+    "10": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Outside Looking In"
+    },
+    "11": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "To Be Idolized by a Nation"
+    },
+    "12": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Formula for Treachery"
+    },
+    "13": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Only the Best Will Do"
+    },
+    "14": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Between a Rock and a Hard Place"
+    },
+    "15": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Great Sacrifice"
+    },
+    "16": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Beauty + Brains = A Dangerous Mix"
+    },
+    "17": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Falling for The Great Onizuka"
+    },
+    "18": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "How to Dine and Dash"
+    },
+    "19": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Private Investigations"
+    },
+    "2": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Enter Uchiyamada!"
+    },
+    "20": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Love Letters"
+    },
+    "21": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Revolution Everywhere"
+    },
+    "22": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Art of Demolition"
+    },
+    "23": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Superstition"
+    },
+    "24": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Compromising Positions"
+    },
+    "25": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Playing Doctor - GTO Style"
+    },
+    "26": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Onizuka Meets His Match"
+    },
+    "27": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "GTO - Agent to the Stars"
+    },
+    "28": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Whatever Can Go Wrong, Will Go Wrong"
+    },
+    "29": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Studies in High Finance"
+    },
+    "3": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Late Night Roof Diving"
+    },
+    "30": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Money Talks, GTO Walks"
+    },
+    "31": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Destination: Okinawa"
+    },
+    "32": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Law of Probability"
+    },
+    "33": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Search and Rescue"
+    },
+    "34": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Good CopBad Cop"
+    },
+    "35": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Wedding Bell Blues"
+    },
+    "36": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Self-Improvement"
+    },
+    "37": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Living Together"
+    },
+    "38": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Great Treasure Okinawa"
+    },
+    "39": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Alone in the Dark"
+    },
+    "4": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Secret Life of Onizuka"
+    },
+    "40": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Matters of the Heart"
+    },
+    "41": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Confessions"
+    },
+    "42": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Old Wounds Revisited"
+    },
+    "43": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Onizuka's Final Battle"
+    },
+    "5": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "An Eye for an Eye, a Butt for a Butt"
+    },
+    "6": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Conspiracies All Around"
+    },
+    "7": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Mother of all Crushes"
+    },
+    "8": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Bungee Jumping Made Easy"
+    },
+    "9": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Onizuka and the Art of War"
+    }
+  },
+  "kitsu_id": "220",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 245,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:10:44Z",
+      "url": "https://www.animefillerlist.com/shows/great-teacher-onizuka"
+    }
+  ],
+  "title": "Great Teacher Onizuka",
+  "title_english": "Great Teacher Onizuka",
+  "total_episodes": 43
+}

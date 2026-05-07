@@ -1,0 +1,80 @@
+{
+  "anidb_id": 8069,
+  "anilist_id": 9756,
+  "episodes": {
+    "1": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "I First Met Her in a Dream... or Something."
+    },
+    "10": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "I Won't Rely On Anyone Anymore"
+    },
+    "11": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "The Only Thing I Have Left to Guide Me"
+    },
+    "12": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "My Very Best Friend"
+    },
+    "2": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "That Would Be Truly Wonderful"
+    },
+    "3": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "I'm Not Afraid of Anything Anymore"
+    },
+    "4": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Miracles and Magic Are Real"
+    },
+    "5": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "There's No Way I'll Ever Regret It"
+    },
+    "6": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "This Just Can't Be Right"
+    },
+    "7": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Can You Face Your True Feelings?"
+    },
+    "8": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "I Was Stupid... So Stupid"
+    },
+    "9": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "I'd Never Allow That to Happen"
+    }
+  },
+  "kitsu_id": "5853",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 9756,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:10:59Z",
+      "url": "https://www.animefillerlist.com/shows/puella-magi-madoka-magica"
+    }
+  ],
+  "title": "Mahou Shoujo Madoka\u2605Magica",
+  "title_english": "Mahou Shoujo Madoka\u2605Magica",
+  "total_episodes": 12
+}

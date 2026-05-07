@@ -1,0 +1,150 @@
+{
+  "anidb_id": 22,
+  "anilist_id": 30,
+  "episodes": {
+    "1": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Angel Attack"
+    },
+    "10": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Magma Diver"
+    },
+    "11": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "The Day Tokyo-3 Stood Still"
+    },
+    "12": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "She said, 'Don't make others suffer for your personal hatred"
+    },
+    "13": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Lilliputian Hitcher"
+    },
+    "14": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Weaving a Story"
+    },
+    "15": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Those women longed for the touch of others' lips, and thus invited their kisses"
+    },
+    "16": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Splitting of the Breast"
+    },
+    "17": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Fourth Child"
+    },
+    "18": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Ambivalence"
+    },
+    "19": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Introjection"
+    },
+    "2": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "The Beast"
+    },
+    "20": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Weaving a Story 2: oral stage"
+    },
+    "21": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "He was aware that he was still a child"
+    },
+    "22": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Don't Be"
+    },
+    "23": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Rei III"
+    },
+    "24": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "The Beginning and the End, or 'Knockin' on Heaven's Door"
+    },
+    "25": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Do you love me?"
+    },
+    "26": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Take care of yourself"
+    },
+    "3": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "A Transfer"
+    },
+    "4": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Hedgehog\u2019s Dilemma"
+    },
+    "5": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Rei I"
+    },
+    "6": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Rei II"
+    },
+    "7": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "A Human Work"
+    },
+    "8": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Asuka Strikes!"
+    },
+    "9": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Both of You, Dance Like You Want to Win!"
+    }
+  },
+  "kitsu_id": "21",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 30,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:10:54Z",
+      "url": "https://www.animefillerlist.com/shows/neon-genesis-evangelion"
+    }
+  ],
+  "title": "Shinseiki Evangelion",
+  "title_english": "Shinseiki Evangelion",
+  "total_episodes": 26
+}

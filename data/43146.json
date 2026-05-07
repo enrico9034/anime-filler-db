@@ -1,0 +1,35 @@
+{
+  "anidb_id": 15448,
+  "anilist_id": 116673,
+  "episodes": {
+    "1": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Witches Blow a New Pipe"
+    },
+    "2": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Ghillie Suit / She Makes Me Special"
+    },
+    "3": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "If a lion could speak, we couldn't understand"
+    }
+  },
+  "kitsu_id": "43146",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 41468,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:10:30Z",
+      "url": "https://www.animefillerlist.com/shows/burn-witch"
+    }
+  ],
+  "title": "Burn the Witch",
+  "title_english": "Burn the Witch",
+  "total_episodes": 3
+}

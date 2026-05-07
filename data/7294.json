@@ -1,0 +1,40 @@
+{
+  "anidb_id": 9453,
+  "anilist_id": 15689,
+  "episodes": {
+    "1": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Ghost In the Shell"
+    },
+    "2": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Innocence"
+    },
+    "3": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Ghost In the Shell 2.0"
+    },
+    "4": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "The New Movie"
+    }
+  },
+  "kitsu_id": "7294",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 15689,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:10:42Z",
+      "url": "https://www.animefillerlist.com/shows/nekomonogatari-kuro"
+    }
+  ],
+  "title": "Nekomonogatari: Kuro",
+  "title_english": "Nekomonogatari: Kuro",
+  "total_episodes": 4
+}

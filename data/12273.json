@@ -1,0 +1,80 @@
+{
+  "anidb_id": 12227,
+  "anilist_id": 21855,
+  "episodes": {
+    "1": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Beauty and the Boy"
+    },
+    "10": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Welcome to Mahora Academy"
+    },
+    "11": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Her Love Story"
+    },
+    "12": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Adeat! Everlasting Love!"
+    },
+    "2": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "You Can't Hate Someone You Meet Naked"
+    },
+    "3": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Palace of the Immortals"
+    },
+    "4": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Invasion of the Assassins"
+    },
+    "5": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Magia Erebea"
+    },
+    "6": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Kur\u014dmaru's Dark Days"
+    },
+    "7": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Reset and Restart"
+    },
+    "8": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Operation: Capture Fate"
+    },
+    "9": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Love, Baths, and Vigorous Exercise"
+    }
+  },
+  "kitsu_id": "12273",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 33478,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:11:10Z",
+      "url": "https://www.animefillerlist.com/shows/uq-holder-magister-negi-magi-2"
+    }
+  ],
+  "title": "UQ Holder! Mahou Sensei Negima! 2",
+  "title_english": "UQ Holder! Mahou Sensei Negima! 2",
+  "total_episodes": 12
+}

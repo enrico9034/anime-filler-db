@@ -1,0 +1,275 @@
+{
+  "anidb_id": 5610,
+  "anilist_id": 3588,
+  "episodes": {
+    "1": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Resonance of the Soul \u2013 Will Soul Eater Become a Death Scythe?"
+    },
+    "10": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Enchanted Sword Masamune \u2013 Break the Soul Possession: A Heart Sings in the Rain?"
+    },
+    "11": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Tsubaki, the Camellia Blossom \u2013 What Lies Beyond the Grief?"
+    },
+    "12": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Courage That Beats Out Fear \u2013 Maka Albarn's Great Resolution?"
+    },
+    "13": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Man with the Magic Eye \u2013 Soul and Maka's Diverging Soul Wavelength?"
+    },
+    "14": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Super Written Exam \u2013 Heart-Pounding, Reeling, and Restless. You're Kidding!?"
+    },
+    "15": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Soul Eating Black Dragon \u2013 Scaredy-cat Liz and Her Merry Friends?"
+    },
+    "16": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Fierce Battle Aboard the Ghost Ship \u2013 The Hell inside My Head?"
+    },
+    "17": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Legend of the Holy Sword 2 \u2013 Wanna Go Drinking, Gambling, and Playing?"
+    },
+    "18": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Eve Party Nightmare \u2013 And so the Curtain Rises?"
+    },
+    "19": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Underground Battle Commences \u2013 Break Through Medusa's Vector Arrow?"
+    },
+    "2": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "I Am the Star! The Big Man Is Showing Up Here?"
+    },
+    "20": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Black Blood Resonance Battle! \u2013 A Small Soul's Grand Struggle against Fear?"
+    },
+    "21": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "May My Soul Reach You \u2013 A Dry Heart inside Unbearable Isolation?"
+    },
+    "22": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Seal Shrine \u2013 The Immortal Man's Tricks?"
+    },
+    "23": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Dead or Alive \u2013 In the Rift between Revival and Dazzlement?"
+    },
+    "24": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Battle of the Gods \u2013 Death City on the Verge of Collapse?"
+    },
+    "25": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Death Scythes Convene \u2013 Stop Dad's Staff Reassignment!?"
+    },
+    "26": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Exciting and Embarrassing Trial Enrollment! The DWMA New Lifestyle Support Fair Is Open?"
+    },
+    "27": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "800 Years of Bloodlust \u2013 Advent of the Heretic Witch?"
+    },
+    "28": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Sword God Rises \u2013 Does It Have a Sweet or Salty Taste?"
+    },
+    "29": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Medusa's Revival! A Spider and Snake's Fateful Reunion?"
+    },
+    "3": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Perfect Boy \u2013 Death the Kid's Magnificent Mission?"
+    },
+    "30": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Red Hot Runaway Express \u2013 A Magic Tool Left Behind by the Great Wizard?"
+    },
+    "31": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Drying Happiness! Whose Tears Sparkle in the Moonlight?"
+    },
+    "32": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Legend of the Holy Sword 3 \u2013 The Academy Gang Leader's Tale?"
+    },
+    "33": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Resonance Link \u2013 Play the Melody of the Souls?"
+    },
+    "34": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Battle for Brew \u2013 Clash: The DWMA vs. Arachnophobia?"
+    },
+    "35": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Mosquito's Storm! Ten Minutes to Fight in the World of the Past?"
+    },
+    "36": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Unleash the Seven's Resonance Link! A Recital of Destruction and Creation?"
+    },
+    "37": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Detective's First Case \u2013 Kid Exposes the DWMA's Secret?"
+    },
+    "38": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Asura's Temptation \u2013 The Big Man's Uncontainable Irritation?"
+    },
+    "39": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Crona's Escape \u2013 Show Me Your Smile, Please?"
+    },
+    "4": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Engage the Witch Hunter! A Remedial Lesson in the Graveyard?"
+    },
+    "40": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "The Cards Are Cut \u2013 Medusa Surrenders to the DWMA?"
+    },
+    "41": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Twirl 'Round and 'Round \u2013 A New World in Which the Doc Dances?"
+    },
+    "42": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Charge Baba Yaga's Castle! Things Are Kind of Gloomy?"
+    },
+    "43": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "The Last Magic Tool \u2013 Mission Impossible for Unarmed Kid?"
+    },
+    "44": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Weakling Crona's Determination \u2013 For You, for Always Being by My Side?"
+    },
+    "45": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Anti-magic Wavelength \u2013 Fierce Attack, the Anger-filled Demon Hunter?"
+    },
+    "46": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Warrior or Slaughterer? Showdown: Mifune vs. Black\u2606Star?"
+    },
+    "47": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "The Miraculous Coffee Table Flip \u2013 Fly, Our Death City Robot?"
+    },
+    "48": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Lord Death Wields a Death Scythe \u2013 Just One Step from Utter Darkness?"
+    },
+    "49": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Asura Wakes \u2013 To the End of the World?"
+    },
+    "5": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Shape of the Soul \u2013 Enter the Ultimate Meister Stein?"
+    },
+    "50": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Sink or Swim?! The Men Who Transcend the Gods?"
+    },
+    "51": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "The Word Is Bravery!"
+    },
+    "6": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The New Student \u2013 Kid's First Day at the Academy, Will It Be an Entrance to Remember?"
+    },
+    "7": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "Black-blooded Terror \u2013 There's a Weapon inside Crona?"
+    },
+    "8": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Medusa the Witch \u2013 The One Who Possesses a Great Evil Soul?"
+    },
+    "9": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Legend of the Holy Sword \u2013 Kid and Black\u2606Star's Great Adventure?"
+    }
+  },
+  "kitsu_id": "3128",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 3588,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:11:04Z",
+      "url": "https://www.animefillerlist.com/shows/soul-eater"
+    }
+  ],
+  "title": "Soul Eater",
+  "title_english": "Soul Eater",
+  "total_episodes": 51
+}

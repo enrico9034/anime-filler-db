@@ -1,0 +1,520 @@
+{
+  "anidb_id": 2448,
+  "anilist_id": 2390,
+  "episodes": {
+    "1": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "It's Here! The Pink visitor"
+    },
+    "10": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "The Renewal of Police Chief Borun"
+    },
+    "100": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Fly! Kirby of the Stars"
+    },
+    "11": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Court Chef Kawasaki"
+    },
+    "12": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Ghost of Dedede Castle"
+    },
+    "13": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Pupu Village's Year-End Fireworks Festival"
+    },
+    "14": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Face of the Dream Pillow Demon"
+    },
+    "15": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Birth? Kirby's Little Brother"
+    },
+    "16": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "The Fish Who Loved Me"
+    },
+    "17": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "The Ring Story of Parm and Memu"
+    },
+    "18": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Pink Ball of the Sleeping Forest"
+    },
+    "19": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Knuckle Joe Arrives!"
+    },
+    "2": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Oh no! The Search for the Soldier's House"
+    },
+    "20": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Goodbye, Snowman Chilly"
+    },
+    "21": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Princess Rona's Holiday"
+    },
+    "22": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Decisive Battle on the Lone Island - An Old Soldier Never Dies"
+    },
+    "23": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Stray Dynababy"
+    },
+    "24": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Visiting Ninja, Benikage!"
+    },
+    "25": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Escargon, in Mother's Eyes"
+    },
+    "26": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Loyalty! Sword and Blade"
+    },
+    "27": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Whispy Woods Falls in Love"
+    },
+    "28": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Dedede's Terror Factory"
+    },
+    "29": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Burning Hot! Family Restaurant War"
+    },
+    "3": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "What?! Battle with Sir Meta Knight"
+    },
+    "30": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Kirby's Mysterious Egg"
+    },
+    "31": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Viva! Welcome to Dede-Vegas"
+    },
+    "32": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "A Ridiculous Toothless Story"
+    },
+    "33": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "What?! The Universe's Dumping Grounds"
+    },
+    "34": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Ultimate Iron Man: Cook Oosoka"
+    },
+    "35": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "The Glorious Pupupu Grand Prix - Part I"
+    },
+    "36": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "The Glorious Pupupu Grand Prix - Part II"
+    },
+    "37": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Crush DededeWide in the Afternoon!"
+    },
+    "38": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Read it! The Wondrous Million-Seller"
+    },
+    "39": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Forgotten Escargon"
+    },
+    "4": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Secret of the Star Warrior"
+    },
+    "40": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Demon Hunter Knuckle Joe!"
+    },
+    "41": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Mabel's Big Prediction - Part I"
+    },
+    "42": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Mabel's Big Prediction - Part II"
+    },
+    "43": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "The Sheep's Rebellion"
+    },
+    "44": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Whispy Woods' Friend: Acore"
+    },
+    "45": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Midsummer Night's Scream! - Part I"
+    },
+    "46": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Midsummer Night's Scream! - Part II"
+    },
+    "47": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Come Home, Dear Waddle Dee"
+    },
+    "48": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Pupupu Land Sightseeing Tour"
+    },
+    "49": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "New Anime Series: Dedede of the Stars"
+    },
+    "5": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Angry! Whispy Woods"
+    },
+    "50": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Save up! Cursed Bank"
+    },
+    "51": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Sentimental Kirby"
+    },
+    "52": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Demonic Chocolate Capsules! - Part I"
+    },
+    "53": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Demonic Chocolate Capsules! - Part II"
+    },
+    "54": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Over-the-top Knight! Quixano"
+    },
+    "55": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Dedede's Certain Love"
+    },
+    "56": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Selfish Pet, Scarfy"
+    },
+    "57": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Those Who Laugh at Pie, Cry in Pie!"
+    },
+    "58": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Demon Teacher Punishment Service"
+    },
+    "59": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Smash-Hit Program Direct Hit! Dinnertime"
+    },
+    "6": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Check it out! Channel DDD"
+    },
+    "60": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Sacred Sword! Galaxia"
+    },
+    "61": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Fatastrophy! Snack Junkie"
+    },
+    "62": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "It's Only Fortune Telling, Nothing Serious"
+    },
+    "63": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "The Bitter Cold of December"
+    },
+    "64": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "New Year Kirby Quiz Show"
+    },
+    "65": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Knuckle Joe Escaped!"
+    },
+    "66": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "The Wandering Pengy"
+    },
+    "67": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Demon Teacher 2"
+    },
+    "68": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Knockout! Delivery Era"
+    },
+    "69": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "The Eco Tour of Whispy Woods"
+    },
+    "7": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Revenge! Dynablade"
+    },
+    "70": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "The Legend of Lord Tokkori"
+    },
+    "71": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Glued! Whale-Watching"
+    },
+    "72": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Waddle Dees for Sale"
+    },
+    "73": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Turn! Revolving Sushi"
+    },
+    "74": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Revenge of Mosugaabaa!"
+    },
+    "75": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Dream of a Dinosaur Paradise! - Part I"
+    },
+    "76": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Dream of a Dinosaur Paradise! - Part II"
+    },
+    "77": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Royal AcaDededemy"
+    },
+    "78": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Launch! Robo-Escargon"
+    },
+    "79": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Bad Bonkers!"
+    },
+    "8": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Curio's Ancient Pupupu Civilization"
+    },
+    "80": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Robust! Drink Rhapsody"
+    },
+    "81": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Startling! The Untidy Woman"
+    },
+    "82": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Combining Robot Ryourigaa Z!"
+    },
+    "83": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Demon Teacher 3"
+    },
+    "84": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Mr. Curio's Secret Treasure"
+    },
+    "85": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Mysterious Ultraviolet Rays!"
+    },
+    "86": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Apprentice Showdown! Cook Nagoya"
+    },
+    "87": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Attack! Selfish Crow Army"
+    },
+    "88": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Naked Escargon"
+    },
+    "89": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Geek Anime! Fumu-tan of the Stars"
+    },
+    "9": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Lololo and Lalala Melody of Love"
+    },
+    "90": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Blast run! Dedede's Race - Part I"
+    },
+    "91": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Blast run! Dedede's Race - Part II"
+    },
+    "92": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Waddle Dee's Great Food Cultural Revolution"
+    },
+    "93": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Kirby Appreciation Day!"
+    },
+    "94": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Escaped Demon Beast PhanPhan"
+    },
+    "95": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Devil Kirby!"
+    },
+    "96": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Crisis of the Warpstar - Part I"
+    },
+    "97": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Crisis of the Warpstar - Part II"
+    },
+    "98": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Launch! Battleship Halberd"
+    },
+    "99": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Destruction! Nightmare's Huge Fortress"
+    }
+  },
+  "kitsu_id": "2167",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 2390,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:10:49Z",
+      "url": "https://www.animefillerlist.com/shows/kirby-right-back-ya"
+    }
+  ],
+  "title": "Hoshi no Kirby",
+  "title_english": "Hoshi no Kirby",
+  "total_episodes": 100
+}

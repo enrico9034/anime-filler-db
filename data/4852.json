@@ -1,0 +1,150 @@
+{
+  "anidb_id": 7008,
+  "anilist_id": 7054,
+  "episodes": {
+    "1": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Misa is a Maid-Sama!"
+    },
+    "10": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Sakura's Indie-Label Love"
+    },
+    "11": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Secret of Takumi Usui Approaches!"
+    },
+    "12": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Maid Sama & the Sports Festival"
+    },
+    "13": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Idiots & Juveniles & Heroes &..."
+    },
+    "14": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Soutarou Kano of Class 1-7"
+    },
+    "15": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Bespectacled Rabbit at the Open Campus"
+    },
+    "16": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Maid Latte at the Beach House"
+    },
+    "17": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Usui Becomes the Enemy"
+    },
+    "18": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Maid Sama is a Footman"
+    },
+    "19": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Footmen Through a Change of Pairs"
+    },
+    "2": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Maid-Sama at the School Festival"
+    },
+    "20": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Vice President is a Prince?! Aoi & Her Fun Companions"
+    },
+    "21": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Usui's Rival?! Hinata Shintani"
+    },
+    "22": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Tag at the Forest School"
+    },
+    "23": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Maid Latte & a Whole Bunch of Sweets"
+    },
+    "24": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Lovey-Dovey Through Latte Magic"
+    },
+    "25": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Hinata & Misaki & Usui"
+    },
+    "26": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Too-Cruel Ayuzawa & Usui the Idiot!"
+    },
+    "3": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "What Color is Misaki? Natural Color?"
+    },
+    "4": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Net Idol Aoi"
+    },
+    "5": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "First Time Minding the Shop"
+    },
+    "6": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Men & the Ayuzawa Cram School"
+    },
+    "7": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Enter the Student Council President of Miyabigaoka"
+    },
+    "8": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Misaki Goes to Miyabigaoka"
+    },
+    "9": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Maid Sama Does Momotaro"
+    }
+  },
+  "kitsu_id": "4852",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 7054,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:10:51Z",
+      "url": "https://www.animefillerlist.com/shows/maid-sama"
+    }
+  ],
+  "title": "Kaichou wa Maid-sama!",
+  "title_english": "Kaichou wa Maid-sama!",
+  "total_episodes": 26
+}

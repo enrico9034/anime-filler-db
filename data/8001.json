@@ -1,0 +1,80 @@
+{
+  "anidb_id": 10011,
+  "anilist_id": 20031,
+  "episodes": {
+    "1": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Kazama's Party"
+    },
+    "10": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Tama-senpai, Long Time No See"
+    },
+    "11": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "What's My Secret Move?"
+    },
+    "12": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "At this Rate, You'll have Zero Friends for All Eternity!"
+    },
+    "2": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Curse You, Fake Game Creation Club"
+    },
+    "3": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Fujou Academy Freedom Festival, AKA FuF Festival"
+    },
+    "4": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "They're the Band of 14 Devils!!"
+    },
+    "5": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "What?! Your Little Sister Makes Your Lunches?!"
+    },
+    "6": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "So That Means We're in a Love Triangle!"
+    },
+    "7": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "That's Dirty---!!"
+    },
+    "8": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "I Liked the Pixels..."
+    },
+    "9": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "That's Right. I'm His Little Sister"
+    }
+  },
+  "kitsu_id": "8001",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 20031,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:10:32Z",
+      "url": "https://www.animefillerlist.com/shows/d-frag"
+    }
+  ],
+  "title": "D-Frag!",
+  "title_english": "D-Frag!",
+  "total_episodes": 12
+}

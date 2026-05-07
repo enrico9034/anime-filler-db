@@ -1,0 +1,85 @@
+{
+  "anidb_id": 11920,
+  "anilist_id": 21637,
+  "episodes": {
+    "1": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "I'm a Normal Middle School Student"
+    },
+    "10": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "It's All Over"
+    },
+    "11": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "I Was Clueless"
+    },
+    "12": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Confession"
+    },
+    "13": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "I'll Give Chase to the Ends of the Universe"
+    },
+    "2": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "A New Transfer Student Arrives!"
+    },
+    "3": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Battlefield Classroom"
+    },
+    "4": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Into the Sky All Alone"
+    },
+    "5": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "What Should I Do?"
+    },
+    "6": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "That One Part Awakens"
+    },
+    "7": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "The Trap of Fate's Threads"
+    },
+    "8": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "The Trap of the Mystical Power"
+    },
+    "9": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "The True Trap"
+    }
+  },
+  "kitsu_id": "11818",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 32681,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:11:05Z",
+      "url": "https://www.animefillerlist.com/shows/space-patrol-luloco"
+    }
+  ],
+  "title": "Uchuu Patrol Luluco",
+  "title_english": "Uchuu Patrol Luluco",
+  "total_episodes": 13
+}

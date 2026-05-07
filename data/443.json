@@ -1,0 +1,920 @@
+{
+  "anidb_id": 2766,
+  "anilist_id": 482,
+  "episodes": {
+    "1": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Next King of Games"
+    },
+    "10": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "Tag Team Trial, Part 1"
+    },
+    "100": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Phoenix Has Arrived, Part 1"
+    },
+    "101": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Phoenix Has Arrived, Part 2"
+    },
+    "102": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Hands of Justice, Part 1"
+    },
+    "103": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Hands of Justice, Part 2"
+    },
+    "104": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Future Changes"
+    },
+    "105": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Third Time's a Charm"
+    },
+    "106": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "A Jewel of A Duel: Part 1"
+    },
+    "107": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "A Jewel of A Duel: Part 2"
+    },
+    "108": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Hanging with Axel, Part 1"
+    },
+    "109": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Hanging with Axel, Part 2"
+    },
+    "11": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "Tag Team Trial, Part 2"
+    },
+    "110": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Primal Instinct"
+    },
+    "111": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Head in the Clouds, Part 1"
+    },
+    "112": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Head in the Clouds, Part 2"
+    },
+    "113": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Win Mr. Stein's Duel, Part 1"
+    },
+    "114": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Win Mr. Stein's Duel, Part 2"
+    },
+    "115": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Trapper Keeper, Part 1"
+    },
+    "116": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Trapper Keeper, Part 2"
+    },
+    "117": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "A Snake in the Grass, Part 1"
+    },
+    "118": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "A Snake in the Grass, Part 2"
+    },
+    "119": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "A Snake in the Grass, Part 3"
+    },
+    "12": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Formula for Success"
+    },
+    "120": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Inter-Dimension Detention"
+    },
+    "121": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Sub-Desert Duel"
+    },
+    "122": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Night of the Living Duelists"
+    },
+    "123": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "School Ghoul Duels"
+    },
+    "124": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Triple Play, Part 1"
+    },
+    "125": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Triple Play, Part 2"
+    },
+    "126": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Return of the Sacred Beasts"
+    },
+    "127": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Breaking of the Sacred Seal"
+    },
+    "128": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "A Dimensional Duel"
+    },
+    "129": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Unleash the Dragon, Part 1"
+    },
+    "13": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Monkey See, Monkey Duel"
+    },
+    "130": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Unleash the Dragon, Part 2"
+    },
+    "131": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "All For One"
+    },
+    "132": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "A New World Order"
+    },
+    "133": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Friend or Fiend"
+    },
+    "134": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Dueling With The Dark Army"
+    },
+    "135": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Turning The Page, Part 1"
+    },
+    "136": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Turning The Page, Part 2"
+    },
+    "137": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The State of Syrus"
+    },
+    "138": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Darkness is Revealed"
+    },
+    "139": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "A Sight Unseen, Part 1"
+    },
+    "14": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "A Spirit Summoned"
+    },
+    "140": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "A Sight Unseen, Part 2"
+    },
+    "141": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "What Lies Beneath, Part 1"
+    },
+    "142": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "What Lies Beneath, Part 2"
+    },
+    "143": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "What Lies Beneath, Part 3"
+    },
+    "144": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Forbidden Ritual, Part 1"
+    },
+    "145": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Forbidden Ritual, Part 2"
+    },
+    "146": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Conquering the Past, Part 1"
+    },
+    "147": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Conquering the Past, Part 2"
+    },
+    "148": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Conquering the Past, Part 3"
+    },
+    "149": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Ultimate Face-Off, Part 1"
+    },
+    "15": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Courting Alexis"
+    },
+    "150": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Ultimate Face-Off, Part 2"
+    },
+    "151": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Power Within, Part 1"
+    },
+    "152": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Power Within, Part 2"
+    },
+    "153": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Return of the Supreme King, Part 1"
+    },
+    "154": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Return of the Supreme King, Part 2"
+    },
+    "155": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Return of the Supreme King, Part 3"
+    },
+    "156": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Judai Revived!? A Brand New Journey"
+    },
+    "157": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Approaching Threat! A Mysterious Visitor"
+    },
+    "158": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Goodbye, Duel Academia! The Road Judai Chooses"
+    },
+    "159": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Truth About Darkness! Judai Versus Fubuki"
+    },
+    "16": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "The Duel Giant"
+    },
+    "160": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Fusing Souls! Neos VS F-G-D"
+    },
+    "161": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Shall We Duel? Invitation to a Pair Duel"
+    },
+    "162": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Judai vs. Asuka! Face-Down Card of Hidden Emotions"
+    },
+    "163": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Challenge from Psycho Shocker"
+    },
+    "164": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "The Inherited Cyber Dark Dragon"
+    },
+    "165": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Aim for it Manjoume! Path to a Pro Duelist!"
+    },
+    "166": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Armed Dragon vs. Dragoon D End"
+    },
+    "167": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Gratitude Duel! Chronos vs. The Original Dropout Boy"
+    },
+    "168": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Opening of Graduation Duel! Neos vs. Black Flame Dragon of Horus"
+    },
+    "169": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Price of Decision! O'Brien Flame of Darkness"
+    },
+    "17": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Nature of the Draw"
+    },
+    "170": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Saiou, Again! Activate \"Decisive Power of Absolute Destiny\"!!"
+    },
+    "171": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "End of Destiny! Magma Neos vs. Dark Ruler"
+    },
+    "172": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Duel Academia Crisis! The Gem Beasts Blocking the Way"
+    },
+    "173": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Invasion of Darkness! The Stolen Memories"
+    },
+    "174": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Activate, Clear World! Ferocious Negative Effect"
+    },
+    "175": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Battle Royale! Judai vs. Johan vs. Fujiwara"
+    },
+    "176": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Rainbow Neos, Protector of Bonds vs. Clear Vicious Knight"
+    },
+    "177": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Combo of Terror! \"Zero and Infinity\""
+    },
+    "178": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Final Hope! Yuki Judai"
+    },
+    "179": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Good-Bye Judai! Tearful Graduation Ceremony"
+    },
+    "18": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "The King of the Copycats, Part 1"
+    },
+    "180": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The True Graduation Duel! Judai vs. Legendary Duelist"
+    },
+    "19": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "The King of the Copycats, Part 2"
+    },
+    "2": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Welcome to Duel Academy"
+    },
+    "20": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "The Maiden in Love"
+    },
+    "21": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "The Duel Off, Part 1"
+    },
+    "22": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "The Duel Off, Part 2"
+    },
+    "23": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "The Little Belowski"
+    },
+    "24": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The New Chazz"
+    },
+    "25": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The School Duel, Part 1"
+    },
+    "26": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The School Duel, Part 2"
+    },
+    "27": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "Grave Risk, Part 1"
+    },
+    "28": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "Grave Risk, Part 2"
+    },
+    "29": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Doomsday Duel, Part 1"
+    },
+    "3": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "A Duel in Love"
+    },
+    "30": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Doomsday Duel, Part 2"
+    },
+    "31": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Field of Screams, Part 1"
+    },
+    "32": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Field of Screams, Part 2"
+    },
+    "33": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Field of Screams, Part 3"
+    },
+    "34": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Fear Factor"
+    },
+    "35": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Sibling Rivalry"
+    },
+    "36": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "Duel Distractions, Part 1"
+    },
+    "37": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "Duel Distractions, Part 2"
+    },
+    "38": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Get Yarr Game On!"
+    },
+    "39": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "The Dark Scorpions"
+    },
+    "4": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Making The Grade"
+    },
+    "40": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "A Lying Legend"
+    },
+    "41": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "A Reason to Win"
+    },
+    "42": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Duel Monsters Spirit Day"
+    },
+    "43": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "Hearts are Wild"
+    },
+    "44": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Seventh Shadow Rider"
+    },
+    "45": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Amnael's Endgame, Part 1"
+    },
+    "46": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Amnael's Endgame, Part 2"
+    },
+    "47": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Chazz-anova"
+    },
+    "48": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "Rise of the Sacred Beasts, Part 1"
+    },
+    "49": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "Rise of the Sacred Beasts, Part 2"
+    },
+    "5": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "The Shadow Duelist, Part 1"
+    },
+    "50": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "Magna Chum Laude"
+    },
+    "51": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Graduation Match, Part 1"
+    },
+    "52": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Graduation Match, Part 2"
+    },
+    "53": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Back to Duel"
+    },
+    "54": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Champion or Chazz-been"
+    },
+    "55": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "A Hassleberry Hounding"
+    },
+    "56": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Sad but Truesdale"
+    },
+    "57": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Demon"
+    },
+    "58": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "A New Breed of Hero, Part 1"
+    },
+    "59": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "A New Breed of Hero, Part 2"
+    },
+    "6": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "The Shadow Duelist, Part 2"
+    },
+    "60": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Pop Goes the Duel"
+    },
+    "61": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "I've Seen the Light"
+    },
+    "62": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "A Greater Porpoise"
+    },
+    "63": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Curry Worries"
+    },
+    "64": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Camaraderie Contest"
+    },
+    "65": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "No Pain, No Game"
+    },
+    "66": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Going Bananas"
+    },
+    "67": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Homecoming Duel, Part 1"
+    },
+    "68": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Homecoming Duel, Part 2"
+    },
+    "69": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Dormitory Demolition"
+    },
+    "7": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Duel and Unusual Punishment"
+    },
+    "70": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "Obelisk White?"
+    },
+    "71": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "DuelFellas"
+    },
+    "72": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Not Playing with a Full Deck"
+    },
+    "73": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "Source of Strength"
+    },
+    "74": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Happily Never After"
+    },
+    "75": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "Taken by Storm, Part 1"
+    },
+    "76": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "Taken by Storm, Part 2"
+    },
+    "77": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "J-Dawg and T-Bone"
+    },
+    "78": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "Mirror Mirror, Part 1"
+    },
+    "79": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "Mirror Mirror, Part 2"
+    },
+    "8": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "For the Sake of Syrus"
+    },
+    "80": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "What a Doll!"
+    },
+    "81": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Let's Make a Duel!"
+    },
+    "82": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "Magnetic Personality"
+    },
+    "83": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Schooling the Master"
+    },
+    "84": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Generation Next"
+    },
+    "85": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Rah, Rah, Rah!"
+    },
+    "86": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "The Art of the Duel"
+    },
+    "87": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "Blinded by the Light, Part 1"
+    },
+    "88": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "Blinded by the Light, Part 2"
+    },
+    "89": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "The Darkness Within"
+    },
+    "9": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Family Business"
+    },
+    "90": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Pro-Dueling"
+    },
+    "91": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Don't Fear the Reaper"
+    },
+    "92": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Duel For Hire"
+    },
+    "93": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Heart of Ice, Part 1"
+    },
+    "94": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Heart of Ice, Part 2"
+    },
+    "95": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Tough Love"
+    },
+    "96": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "It's All Relative"
+    },
+    "97": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Dark Light"
+    },
+    "98": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Ultimate Destiny"
+    },
+    "99": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "The Key Factor"
+    }
+  },
+  "kitsu_id": "443",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 482,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:11:12Z",
+      "url": "https://www.animefillerlist.com/shows/yu-gi-oh-gx"
+    }
+  ],
+  "title": "Yu\u2606Gi\u2606Oh! Duel Monsters GX",
+  "title_english": "Yu\u2606Gi\u2606Oh! Duel Monsters GX",
+  "total_episodes": 180
+}

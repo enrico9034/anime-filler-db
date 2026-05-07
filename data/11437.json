@@ -1,0 +1,80 @@
+{
+  "anidb_id": 11692,
+  "anilist_id": 21421,
+  "episodes": {
+    "1": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Sometimes, a Bond Can Bloom from the First Day Eye Contact Is Made"
+    },
+    "10": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "You Knew Very Well That Your Romantic Feelings Might Be Unrequited, Right?"
+    },
+    "11": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "We Have To Contact Each Other And Confirm Our Feelings. Because We're Friends!"
+    },
+    "12": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "If The Kizna System Spread Throughout The World"
+    },
+    "2": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "If You Can Swallow a Bizarre Situation Like This So Easily, Two Buckets of Barium Shouldn't Be a Problem"
+    },
+    "3": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Depending on How You Look At It, I Think We Could Get Through Anything... Right?"
+    },
+    "4": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Now That We're All Connected, Let's All Get to Know Each Other Better, 'Kay?"
+    },
+    "5": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Wahoo, It's a Training Camp! Let's Step in Deer Poop and Have Pillow Fights! Go, Go!"
+    },
+    "6": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Nothing Good Comes From Being Around All Of You"
+    },
+    "7": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "A Battle Touching Upon the Identity of the Pain that's Seven Times the Pain of One-Seventh of a Pain"
+    },
+    "8": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Happy Times Don't Tend to Last Very Long"
+    },
+    "9": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Everything's All Over......I Think"
+    }
+  },
+  "kitsu_id": "11437",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 31798,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:10:49Z",
+      "url": "https://www.animefillerlist.com/shows/kiznaiver"
+    }
+  ],
+  "title": "Kiznaiver",
+  "title_english": "Kiznaiver",
+  "total_episodes": 12
+}

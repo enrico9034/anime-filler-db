@@ -1,0 +1,270 @@
+{
+  "anidb_id": 2926,
+  "anilist_id": 282,
+  "episodes": {
+    "1": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Glass Heart"
+    },
+    "10": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Angel Smile"
+    },
+    "11": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "A Father and Daughter's Time"
+    },
+    "12": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "A Meeting and Farewell On Board a Ship"
+    },
+    "13": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "A Present from Master Li"
+    },
+    "14": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Revival, City Hunter !"
+    },
+    "15": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Find Papa !"
+    },
+    "16": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Qualifications as C.H. (City Hunter)"
+    },
+    "17": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Meeting in a Dream"
+    },
+    "18": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Familial Ties"
+    },
+    "19": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Old Man Chin's Place"
+    },
+    "2": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Kaori has Returned"
+    },
+    "20": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Prelude of Destiny"
+    },
+    "21": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Sorrowful Guardian"
+    },
+    "22": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Unfair Happiness"
+    },
+    "23": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Melody of a Journey's Beginning"
+    },
+    "24": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Together with The Beat..."
+    },
+    "25": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "A Client's Death Wish"
+    },
+    "26": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Once again, to that moment"
+    },
+    "27": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Me, in love !?"
+    },
+    "28": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "A Promise"
+    },
+    "29": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "My Sister...Kaori"
+    },
+    "3": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "City of XYZ"
+    },
+    "30": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "This City is Everything to Me"
+    },
+    "31": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "A Miracle Seen on the Final Night"
+    },
+    "32": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Woman from the Syndicate"
+    },
+    "33": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Child who is a Gift from Heaven"
+    },
+    "34": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Two Determinations"
+    },
+    "35": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Towards the Future"
+    },
+    "36": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Girl That Brings Happiness"
+    },
+    "37": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "An Unblemished Heart"
+    },
+    "38": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Be My Eyes"
+    },
+    "39": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Client is a Famous Actress"
+    },
+    "4": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Wandering Heart"
+    },
+    "40": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Miki's Hidden Secret"
+    },
+    "41": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Place where I Belong"
+    },
+    "42": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Secret Sign Between the Two"
+    },
+    "43": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "A Day in My Life"
+    },
+    "44": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "For Our Children"
+    },
+    "45": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Walking Nuclear Warhead, Yang"
+    },
+    "46": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Mother Heart"
+    },
+    "47": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "A Bright Future ?!"
+    },
+    "48": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Drawn towards Fate"
+    },
+    "49": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Get My Life"
+    },
+    "5": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Farewell... Kaori"
+    },
+    "50": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Last Present"
+    },
+    "6": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Reunion"
+    },
+    "7": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "My Beloved City"
+    },
+    "8": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "True Friends"
+    },
+    "9": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Xiang Ying, Her Lost Name"
+    }
+  },
+  "kitsu_id": "257",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 282,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:10:25Z",
+      "url": "https://www.animefillerlist.com/shows/angel-heart"
+    }
+  ],
+  "title": "Angel Heart",
+  "title_english": "Angel Heart",
+  "total_episodes": 50
+}

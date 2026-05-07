@@ -1,0 +1,150 @@
+{
+  "anidb_id": 6716,
+  "anilist_id": 6811,
+  "episodes": {
+    "1": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Girl Who Overcame Time...and the Boy Who Was Just Overcome"
+    },
+    "10": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Phantom Showdown: The Thunder Brothers Vs. Tetsusaiga"
+    },
+    "11": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Terror of the Ancient Noh Mask"
+    },
+    "12": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Soul Piper and the Mischievous Little Soul"
+    },
+    "13": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Mystery of the New Moon and the Black-haired Inuyasha"
+    },
+    "14": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Kikyo's Stolen Ashes"
+    },
+    "15": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Return of the Tragic Priestess, Kikyo"
+    },
+    "16": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Mystical Hand of the Amorous Monk, Miroku"
+    },
+    "17": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Cursed Ink of the Hell-Painter"
+    },
+    "18": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Naraku and Sesshomaru Join Forces"
+    },
+    "19": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Go Back to Your Own Time, Kagome!"
+    },
+    "2": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Seekers of the Sacred Jewel"
+    },
+    "20": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Despicable Villain! The Mystery of Onigumo!"
+    },
+    "21": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Naraku's True Identity Unveiled"
+    },
+    "22": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "A Wicked Smile: Kikyo's Wandering Soul"
+    },
+    "23": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Kagome's Voice and Kikyo's Kiss"
+    },
+    "24": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Enter Sango, the Demon Slayer"
+    },
+    "25": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Naraku's Insidious Plot"
+    },
+    "26": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "The Secret of the Sacred Jewel Revealed!"
+    },
+    "3": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Down the Rabbit Hole and Back Again"
+    },
+    "4": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Yura of the Demon-Hair"
+    },
+    "5": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Aristocratic Assassin, Sesshomaru"
+    },
+    "6": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Tetsusaiga, the Phantom Sword"
+    },
+    "7": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Showdown! Inuyasha Vs. Sesshomaru"
+    },
+    "8": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Toad Who Would Be Prince"
+    },
+    "9": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Shippo and the Thunder Brothers"
+    }
+  },
+  "kitsu_id": "4726",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 6811,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:10:47Z",
+      "url": "https://www.animefillerlist.com/shows/inuyasha"
+    }
+  ],
+  "title": "InuYasha: Kanketsu-hen",
+  "title_english": "InuYasha: Kanketsu-hen",
+  "total_episodes": 26
+}

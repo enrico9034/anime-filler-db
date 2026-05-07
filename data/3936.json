@@ -1,0 +1,340 @@
+{
+  "anidb_id": 6107,
+  "anilist_id": 5114,
+  "episodes": {
+    "1": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Fullmetal Alchemist"
+    },
+    "10": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Separate Destinations"
+    },
+    "11": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Miracle at Rush Valley"
+    },
+    "12": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "One is All, All is One"
+    },
+    "13": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "Beasts of Dublith"
+    },
+    "14": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "Those Who Lurk Underground"
+    },
+    "15": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Envoy From the East"
+    },
+    "16": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Footsteps of a Comrade-in-Arms"
+    },
+    "17": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Cold Flame"
+    },
+    "18": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Arrogant Palm of a Small Human"
+    },
+    "19": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Death of the Undying"
+    },
+    "2": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The First Day"
+    },
+    "20": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Father Before the Grave"
+    },
+    "21": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Advance of the Fool"
+    },
+    "22": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Backs in the Distance"
+    },
+    "23": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Girl on the Battlefield"
+    },
+    "24": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Inside the Belly"
+    },
+    "25": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Doorway of Darkness"
+    },
+    "26": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Reunion"
+    },
+    "27": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Interlude Party"
+    },
+    "28": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Father"
+    },
+    "29": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Struggle of the Fool"
+    },
+    "3": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "City of Heresy"
+    },
+    "30": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Ishvalan War of Extermination"
+    },
+    "31": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The 520 Cens Promise"
+    },
+    "32": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Fuhrer's Son"
+    },
+    "33": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Northern Wall of Briggs"
+    },
+    "34": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Ice Queen"
+    },
+    "35": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Shape of This Country"
+    },
+    "36": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Family Portrait"
+    },
+    "37": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The First Homunculus"
+    },
+    "38": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Conflict at Baschool"
+    },
+    "39": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Daydream"
+    },
+    "4": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "An Alchemist's Anguish"
+    },
+    "40": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Homunculus (The Dwarf in the Flask)"
+    },
+    "41": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Abyss"
+    },
+    "42": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Signs of a Counteroffensive"
+    },
+    "43": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Bite of the Ant"
+    },
+    "44": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Revving at Full Throttle"
+    },
+    "45": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Promised Day"
+    },
+    "46": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Looming Shadows"
+    },
+    "47": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Emissary of Darkness"
+    },
+    "48": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Oath in the Tunnel"
+    },
+    "49": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Filial Affection"
+    },
+    "5": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Rain of Sorrows"
+    },
+    "50": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Upheaval in Central"
+    },
+    "51": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Immortal Legion"
+    },
+    "52": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Combined Strength"
+    },
+    "53": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Flame of Vengeance"
+    },
+    "54": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Beyond the Inferno"
+    },
+    "55": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Adults' Way of Life"
+    },
+    "56": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Return of the Fuhrer"
+    },
+    "57": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Eternal Leave"
+    },
+    "58": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Sacrifices"
+    },
+    "59": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Lost Light"
+    },
+    "6": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Road of Hope"
+    },
+    "60": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Eye of Heaven, Gateway of Earth"
+    },
+    "61": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "He Who Would Swallow God"
+    },
+    "62": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "A Fierce Counterattack"
+    },
+    "63": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Other Side of the Gateway"
+    },
+    "64": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Journey's End"
+    },
+    "7": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Hidden Truths"
+    },
+    "8": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Fifth Laboratory"
+    },
+    "9": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "Created Feelings"
+    }
+  },
+  "kitsu_id": "3936",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 5114,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:10:41Z",
+      "url": "https://www.animefillerlist.com/shows/fullmetal-alchemist-brotherhood"
+    }
+  ],
+  "title": "Fullmetal Alchemist: Brotherhood",
+  "title_english": "Fullmetal Alchemist: Brotherhood",
+  "total_episodes": 64
+}

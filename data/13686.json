@@ -1,0 +1,135 @@
+{
+  "anidb_id": 13336,
+  "anilist_id": 99727,
+  "episodes": {
+    "1": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Hoshin List"
+    },
+    "10": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Rain of Blood"
+    },
+    "11": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Insect"
+    },
+    "12": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "New Romantic"
+    },
+    "13": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Mirror"
+    },
+    "14": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Parasite"
+    },
+    "15": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Shadow and Light"
+    },
+    "16": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Tsuten Kyoshu"
+    },
+    "17": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Fugen Shinjin"
+    },
+    "18": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Battle to the Death"
+    },
+    "19": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Bunchu"
+    },
+    "2": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Nataku"
+    },
+    "20": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "When the Stars Rain Down"
+    },
+    "21": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Blinding Light, Deafening Silence, and Then..."
+    },
+    "22": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Brave Warrior's Soul Is Released"
+    },
+    "23": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Aged Symbols and Diverging Winds"
+    },
+    "3": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Yozen"
+    },
+    "4": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Buseioh's Rebellion"
+    },
+    "5": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Two Paths"
+    },
+    "6": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Curtain Falls on the Aging Wise Man"
+    },
+    "7": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Great Sennin World War Begins!!"
+    },
+    "8": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Juzetsujin Battle"
+    },
+    "9": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Concentration"
+    }
+  },
+  "kitsu_id": "13686",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 36029,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:10:44Z",
+      "url": "https://www.animefillerlist.com/shows/hakyu-hoshin-engi"
+    }
+  ],
+  "title": "Hakyuu Houshin Engi",
+  "title_english": "Hakyuu Houshin Engi",
+  "total_episodes": 23
+}

@@ -1,0 +1,275 @@
+{
+  "anidb_id": 979,
+  "anilist_id": 121,
+  "episodes": {
+    "1": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Those Who Challenge the Sun"
+    },
+    "10": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "The Phantom Thief"
+    },
+    "11": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "The Other Brothers Elric: Part 1"
+    },
+    "12": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "The Other Brothers Elric: Part 2"
+    },
+    "13": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Fullmetal VS Flame"
+    },
+    "14": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Destruction's Right Hand"
+    },
+    "15": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Ishbal Massacre"
+    },
+    "16": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "That Which Is Lost"
+    },
+    "17": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "House of the Waiting Family"
+    },
+    "18": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Marcoh's Notes"
+    },
+    "19": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Truth Behind Truths"
+    },
+    "2": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Body of the Sanctioned"
+    },
+    "20": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Soul of the Guardian"
+    },
+    "21": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "The Red Glow"
+    },
+    "22": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Created Human"
+    },
+    "23": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Fullmetal Heart"
+    },
+    "24": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Bonding Memories"
+    },
+    "25": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Words of Farewell"
+    },
+    "26": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Her Reason"
+    },
+    "27": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Teacher"
+    },
+    "28": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "All is One, One is All"
+    },
+    "29": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "The Untainted Child"
+    },
+    "3": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Mother"
+    },
+    "30": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Assault on South Headquarters"
+    },
+    "31": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Sin"
+    },
+    "32": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Dante of the Deep Forest"
+    },
+    "33": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Al, Captured"
+    },
+    "34": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Theory of Avarice"
+    },
+    "35": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Reunion of the Fallen"
+    },
+    "36": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "The Sinner Within"
+    },
+    "37": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "The Flame Alchemist, The Bachelor Lieutenant & The Mystery of Warehouse 13"
+    },
+    "38": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "With the River's Flow"
+    },
+    "39": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Secret of Ishbal"
+    },
+    "4": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "A Forger's Love"
+    },
+    "40": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "The Scar"
+    },
+    "41": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Holy Mother"
+    },
+    "42": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "His Name is Unknown"
+    },
+    "43": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "The Stray Dog"
+    },
+    "44": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Hohenheim of Light"
+    },
+    "45": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "A Rotted Heart"
+    },
+    "46": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Human Transmutation"
+    },
+    "47": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Sealing the Homunculus"
+    },
+    "48": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Goodbye"
+    },
+    "49": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "The Other Side of the Gate"
+    },
+    "5": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Man with the Mechanical Arm"
+    },
+    "50": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Death"
+    },
+    "51": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Laws and Promises"
+    },
+    "6": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Alchemy Exam"
+    },
+    "7": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Night of the Chimera's Cry"
+    },
+    "8": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "The Philosopher's Stone"
+    },
+    "9": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Be Thou for the People"
+    }
+  },
+  "kitsu_id": "100",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 121,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:10:41Z",
+      "url": "https://www.animefillerlist.com/shows/fullmetal-alchemist"
+    }
+  ],
+  "title": "Fullmetal Alchemist",
+  "title_english": "Fullmetal Alchemist",
+  "total_episodes": 51
+}

@@ -1,0 +1,150 @@
+{
+  "anidb_id": 4516,
+  "anilist_id": 1536,
+  "episodes": {
+    "1": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "A New Life"
+    },
+    "10": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "It Seems We're Well Matched"
+    },
+    "11": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Til Death Do Us Part"
+    },
+    "12": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Carnival"
+    },
+    "13": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Signs Of Death"
+    },
+    "14": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Who Are You?"
+    },
+    "15": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "An Intermediate Existence"
+    },
+    "16": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "New Strength"
+    },
+    "17": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "When Dawn Comes"
+    },
+    "18": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Escape"
+    },
+    "19": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "As Long As I Can Protect You"
+    },
+    "2": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The True Form Homunculus"
+    },
+    "20": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "With Strength and Power"
+    },
+    "21": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Gone Into Flame"
+    },
+    "22": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "A Decision Is Required"
+    },
+    "23": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Boy meets Battle Girl"
+    },
+    "24": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "When You Die, I'll Die With You"
+    },
+    "25": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "No One Could Ever Take His Place"
+    },
+    "26": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Period"
+    },
+    "3": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "You've Become A Little Stronger"
+    },
+    "4": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Another New Life"
+    },
+    "5": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "To Protect Someone"
+    },
+    "6": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Butterfly of Black Death"
+    },
+    "7": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Whether or not You're a Hypocrite"
+    },
+    "8": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "A Night in the Dorm"
+    },
+    "9": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Hayasaka Twins"
+    }
+  },
+  "kitsu_id": "1377",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 1536,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:10:30Z",
+      "url": "https://www.animefillerlist.com/shows/buso-renkin"
+    }
+  ],
+  "title": "Busou Renkin",
+  "title_english": "Busou Renkin",
+  "total_episodes": 26
+}

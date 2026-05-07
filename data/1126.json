@@ -1,0 +1,215 @@
+{
+  "anidb_id": 40,
+  "anilist_id": 1251,
+  "episodes": {
+    "1": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "The Girl at the Eiffel Tower"
+    },
+    "10": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "A Crowning Performance by the Gratan"
+    },
+    "11": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "New Recruits for the Nautilus"
+    },
+    "12": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Grandis and Her First Love"
+    },
+    "13": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Run, Marie, Run!"
+    },
+    "14": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "The Valley of Dinicthys"
+    },
+    "15": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "The Nautilus Faces Its Biggest Crisis"
+    },
+    "16": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "The Mystery of the Lost Continent"
+    },
+    "17": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Jean's New Invention"
+    },
+    "18": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Nautilus vs. Nautilus"
+    },
+    "19": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Nemo's Best Friend"
+    },
+    "2": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "The Little Fugitives"
+    },
+    "20": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Jean Makes a Mistake"
+    },
+    "21": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Farewell... Nautilus"
+    },
+    "22": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Electra the Traitor"
+    },
+    "23": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Young Drifters"
+    },
+    "24": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Lincoln Island"
+    },
+    "25": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "The First Kiss"
+    },
+    "26": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "The Lonely King"
+    },
+    "27": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "The Island of the Witch"
+    },
+    "28": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "The Floating Island"
+    },
+    "29": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "King vs. King"
+    },
+    "3": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "The Riddle of the Giant Sea Monsters"
+    },
+    "30": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "Labyrinth in the Earth"
+    },
+    "31": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Farewell, Red Noah"
+    },
+    "32": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Nadia's First Love...?"
+    },
+    "33": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "King's Rescue"
+    },
+    "34": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "My Darling Nadia \u2665 (Series Recap)"
+    },
+    "35": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "The Secret of Blue Water"
+    },
+    "36": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "The New Nautilus"
+    },
+    "37": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Emperor Neo"
+    },
+    "38": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "To the Sky..."
+    },
+    "39": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Successor to the Stars..."
+    },
+    "4": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Nautilus, The Fantastic Submarine"
+    },
+    "5": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Marie's Island"
+    },
+    "6": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Infiltration of the Secret Base"
+    },
+    "7": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "The Tower of Babel"
+    },
+    "8": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Mission to Rescue Nadia"
+    },
+    "9": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Nemo's Secret"
+    }
+  },
+  "kitsu_id": "1126",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 1251,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:10:53Z",
+      "url": "https://www.animefillerlist.com/shows/nadia-secret-blue-water"
+    }
+  ],
+  "title": "Fushigi no Umi no Nadia",
+  "title_english": "Fushigi no Umi no Nadia",
+  "total_episodes": 39
+}

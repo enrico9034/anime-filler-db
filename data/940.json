@@ -1,0 +1,400 @@
+{
+  "anidb_id": 1180,
+  "anilist_id": 1050,
+  "episodes": {
+    "1": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Bo-nafide Soulful Bo-tector of Hair"
+    },
+    "10": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Protect the Environment...Something Stinks in Here!"
+    },
+    "11": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "A Bird in the Hand Can Play Chicken But Still Smell Fowl!"
+    },
+    "12": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Weally Wobbly World of Bo-bobo's Foe: General Jelly Jiggler!"
+    },
+    "13": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Bo-bobo's Rappin' Roller Coaster Ride"
+    },
+    "14": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Haunted HollowBo-bobo"
+    },
+    "15": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "General Jelly Jiggler: Supreme Hair Enemy or Dastardly Dessert?"
+    },
+    "16": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Snot in My Neighborhood!"
+    },
+    "17": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Ducktail Versus Afro Showdown"
+    },
+    "18": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Beauty is in the Eye of her Holder"
+    },
+    "19": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Entangled Nose Hair of Destiny: Who Will Pass the Test?"
+    },
+    "2": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Let's Get Wiggy With It"
+    },
+    "20": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "World of Blabs-a-Lot: The Sappiest Place on Earth"
+    },
+    "21": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Good-bye Bo-bobo! The Final Showdown?"
+    },
+    "22": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Hatenko the Hunk Has the Key to Your Heart"
+    },
+    "23": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Weddings, Wiggins and Water Torture"
+    },
+    "24": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Terrifying Z-Block Is Here!"
+    },
+    "25": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The New Bo-bobo with the Old Bo-bobody"
+    },
+    "26": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Dengaku Man, Pixie or Pit Bull--He'll Love You or Hate You!"
+    },
+    "27": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Luck Let a Wiggin See...How Nice a Hanky Can Be!"
+    },
+    "28": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Mortal Match! Fist of Nose Hair vs. Fist of Rice!"
+    },
+    "29": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Instant Rice - Ready in Half an Hour?"
+    },
+    "3": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Wacky Quacker Cooks His Own Goose"
+    },
+    "30": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Revenge is a Dish Best Served Cold with Shiitake Mushroom Sauce"
+    },
+    "31": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Ultimate Five Assassins vs. Bo-bobo All-Stars!"
+    },
+    "32": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Enter BoboPatchiggler! Is That How It's Spelled?"
+    },
+    "33": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "It Ain't OVER 'Til the Fat Lady Sings"
+    },
+    "34": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Torpedo Girl: Man or Myth? Or Mythes?"
+    },
+    "35": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "King Nose Hair Presents: \"The Follicle Follies of the Future\""
+    },
+    "36": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Next Stop...Holy Guacamole Land!"
+    },
+    "37": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Holy Guacamole Land Isn't Just For Breakfast Anymore"
+    },
+    "38": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Money Castle! Cash Only Please. Credit Cards Not Accepted"
+    },
+    "39": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Terrible Triplets Versus the Wiggin' Trio!"
+    },
+    "4": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Bababa-ba Ba-baba! The Honorable King Nosehair"
+    },
+    "40": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Fall of Halekulani! And the Winter of Discontent!"
+    },
+    "41": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Magical Battle Against Halekulani!"
+    },
+    "42": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Bo-bobo Braves the Board Game that's Berry, Berry Bothersome"
+    },
+    "43": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Ha-le Oo-pu Ah-ah!"
+    },
+    "44": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Seriously Circular Skirmish in Cyber City"
+    },
+    "45": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Begin the Bungie Battle! Last One Down is a Rotten Egg!"
+    },
+    "46": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Libraries and Driving Tests!"
+    },
+    "47": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "A Battle of Skills and Wills with One Green Onion. Or Is It Garlic?"
+    },
+    "48": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Silly Singing Saves the Show from a Sinister Scoundrel"
+    },
+    "49": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Battle of Brains Begins!"
+    },
+    "5": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "To Be or Snot to Be"
+    },
+    "50": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Giga Goes Gaga! Alarming Attacks with Impressive Art"
+    },
+    "51": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Art of Art and the Fist of All Fists!"
+    },
+    "52": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Gasser's Back! A Whole New Season, Same Old Stench!"
+    },
+    "53": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "A Rose by Any Other Name Would Be Called Something Else!"
+    },
+    "54": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The War of the Roses...or Lilacs...or Daffodils"
+    },
+    "55": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Gang's All Here! And Boy, Are They Weird!"
+    },
+    "56": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "All Aboard! The Nightmare Tour is About to Begin!"
+    },
+    "57": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Our Torpedo Hero Fights a Commando Like a Tornado!"
+    },
+    "58": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Face the Cold Hard Facts! It's Freezing in Here!"
+    },
+    "59": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Enemy Crusin' for a Brusin? Then Just Try Fusion"
+    },
+    "6": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Pasta...the Perfect Food!"
+    },
+    "60": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Blowing Your Savings on Bubbles, Is It Worth It?"
+    },
+    "61": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "United We Stand, Divided We Also Stand, Just Further Apart!"
+    },
+    "62": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Good Night! Sleep Tight! And Don't Let the Bedbugs Bug Ya!"
+    },
+    "63": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Our Dream Team Turns Bad Dreams to Bad Guys' Screams!"
+    },
+    "64": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Geometry 101: Painful, Perplexing and Pungent Polygons"
+    },
+    "65": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Unreal Meal That's a Major Ordeal For Real"
+    },
+    "66": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Fishcake Frenzy: Freeze Dried, French Fried, Freaked Out Fracas"
+    },
+    "67": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Pacifist That Packs a Punch Like a Pugilist"
+    },
+    "68": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Battle of Baldy Bald: Buckle Up and Brace Yourself"
+    },
+    "69": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Yummy, Yummy, Yummy! Bo-bobo's in My Tummy!"
+    },
+    "7": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Queen Chicken Level and the Video Store of Dumb"
+    },
+    "70": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Baldy Bald Bottoms Out! Best of Luck, Be Well and Bye-Bye!"
+    },
+    "71": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Funneled into a Tunnel and Bamboozled By Noodles"
+    },
+    "72": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Swiftly Run! Bo-bobo TV Channel! It's Here~The Meanacing Ratings!!"
+    },
+    "73": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Take a Stance Against the Dance, Mr. Smarty Pants!"
+    },
+    "74": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Bigger the Gasser --- The Smellier the Gas!"
+    },
+    "75": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Finally! The Final Fight of Finality! Except the Final One!"
+    },
+    "76": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Finally! The Final Fight of Finality! This Time We Mean It!"
+    },
+    "8": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "We All Scream for Ice Cream!"
+    },
+    "9": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Gasser Up! I'm Ready to Drive!"
+    }
+  },
+  "kitsu_id": "940",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 1050,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:10:29Z",
+      "url": "https://www.animefillerlist.com/shows/bobobo-bo-bobo"
+    }
+  ],
+  "title": "Bobobo-bo Bo-bobo",
+  "title_english": "Bobobo-bo Bo-bobo",
+  "total_episodes": 76
+}

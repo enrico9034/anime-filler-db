@@ -1,0 +1,150 @@
+{
+  "anidb_id": 19089,
+  "anilist_id": 166062,
+  "episodes": {
+    "1": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Erupting! Thunderous! Element Power!"
+    },
+    "10": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Demon King vs. Unmatched!!"
+    },
+    "11": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Sparking! Big Clash at the Battle Camp!"
+    },
+    "12": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "The Third Element! Blasting Wind, Twister Pandora!!"
+    },
+    "13": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Great Revolution! Tag Battle!!"
+    },
+    "14": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Super Z! Zest Achilles!"
+    },
+    "15": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Knight of the Wind, Wind Knight!!"
+    },
+    "16": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Explosive Dash! Battle Marathon!!"
+    },
+    "17": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Crimson Battle, Aether Stadium!!"
+    },
+    "18": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Explosive and Blasting!!"
+    },
+    "19": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Champion's Challenge! Decisive Battle in the Sky!!"
+    },
+    "2": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Explosive Birth! Divine Belial!"
+    },
+    "20": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Super Z Strongest Aiga vs. Demon King Bell!!"
+    },
+    "21": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Banmaden! Ruin Pandemonium!!"
+    },
+    "22": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Shining Stars! Element Battle Tournament!!"
+    },
+    "23": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Aim to be a Hero! Vroom-vroom Revolution!!"
+    },
+    "24": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Cho-Z vs. Purgatory's Black Flame!!"
+    },
+    "25": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Resonance vs. Elemental!"
+    },
+    "26": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Bursting with Intense Heat! Element Battle!!"
+    },
+    "3": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "GT is Here! Gatling Dragon!!"
+    },
+    "4": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Let's Do It, Heck Tournament!!"
+    },
+    "5": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Roaring! Dragon vs. Pandora!!"
+    },
+    "6": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Kerbeus! The Guard Dog Returns!!"
+    },
+    "7": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Demon King's Hell Mission Theater!!"
+    },
+    "8": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Peerless! Xiphoid Xcalibur!!"
+    },
+    "9": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Shakuenji Dojo! Ferocious Battle!!"
+    }
+  },
+  "kitsu_id": "47464",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 66148,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:10:27Z",
+      "url": "https://www.animefillerlist.com/shows/beyblade-burst-quadstrike"
+    }
+  ],
+  "title": "Beyblade Burst QuadStrike",
+  "title_english": "Beyblade Burst QuadStrike",
+  "total_episodes": 26
+}

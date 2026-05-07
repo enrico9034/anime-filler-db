@@ -1,0 +1,785 @@
+{
+  "anidb_id": 231,
+  "anilist_id": 223,
+  "episodes": {
+    "1": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Secret of the Dragon Balls"
+    },
+    "10": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Dragon Balls are Stolen!"
+    },
+    "100": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Spirit Cannon"
+    },
+    "101": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Fallen"
+    },
+    "102": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Enter King Piccolo"
+    },
+    "103": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Tambourine Attacks!"
+    },
+    "104": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Mark of the Demon"
+    },
+    "105": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Here Comes Yajirobe"
+    },
+    "106": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Terrible Tambourine"
+    },
+    "107": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Tien's Atonement"
+    },
+    "108": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Goku's Revenge"
+    },
+    "109": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Goku vs. King Piccolo"
+    },
+    "11": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Penalty is Pinball"
+    },
+    "110": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Piccolo Closes In"
+    },
+    "111": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Roshi's Gambit"
+    },
+    "112": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "King Piccolo's Wish"
+    },
+    "113": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Siege on Chow Castle"
+    },
+    "114": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Conquest and Power"
+    },
+    "115": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Awaken Darkness"
+    },
+    "116": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "A Taste of Destiny"
+    },
+    "117": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Ultimate Sacrifice"
+    },
+    "118": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Prelude to Vengeance"
+    },
+    "119": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Battle Cry"
+    },
+    "12": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "A Wish to the Eternal Dragon"
+    },
+    "120": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Goku Strikes Back"
+    },
+    "121": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Biggest Crisis"
+    },
+    "122": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Final Showdown"
+    },
+    "123": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Lost and Found"
+    },
+    "124": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Temple Above the Clouds"
+    },
+    "125": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Earth's Guardian Emerges"
+    },
+    "126": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Eternal Dragon Resurrected"
+    },
+    "127": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Quicker than Lightning"
+    },
+    "128": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Secret of the Woods"
+    },
+    "129": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "The Time Room"
+    },
+    "13": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Legend of Goku"
+    },
+    "130": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Goku's Doll"
+    },
+    "131": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Walking Their Own Ways"
+    },
+    "132": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Hotter than Lava"
+    },
+    "133": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Changes"
+    },
+    "134": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Preliminary Peril"
+    },
+    "135": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Battle of the Eight"
+    },
+    "136": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Tien Shinhan vs. Mercenary Tao"
+    },
+    "137": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Anonymous Proposal"
+    },
+    "138": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Mysterious Hero"
+    },
+    "139": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Rematch"
+    },
+    "14": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Goku's Rival"
+    },
+    "140": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Goku Gains Speed"
+    },
+    "141": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Four Faces of Tien"
+    },
+    "142": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Kami vs. Piccolo"
+    },
+    "143": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Battle for the Future"
+    },
+    "144": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Super Kamehameha"
+    },
+    "145": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Junior No More"
+    },
+    "146": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Goku's Trap"
+    },
+    "147": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Goku Hangs On"
+    },
+    "148": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Victor"
+    },
+    "149": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Dress in Flames"
+    },
+    "15": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Look Out for Launch"
+    },
+    "150": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "The Fire-Eater"
+    },
+    "151": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Outrageous Octagon"
+    },
+    "152": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Mystery of the Dark World"
+    },
+    "153": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "The End, The Beginning"
+    },
+    "16": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Find That Stone!"
+    },
+    "17": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Milk Delivery"
+    },
+    "18": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Turtle Hermit Way"
+    },
+    "19": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Tournament Begins"
+    },
+    "2": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Emperor's Quest"
+    },
+    "20": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Elimination Round"
+    },
+    "21": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Smells Like Trouble"
+    },
+    "22": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Quarterfinals Begin"
+    },
+    "23": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Monster Beast Giran"
+    },
+    "24": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Krillin's Frantic Attack!"
+    },
+    "25": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Danger From Above"
+    },
+    "26": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Grand Finals"
+    },
+    "27": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Number One Under the Moon?"
+    },
+    "28": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Final Blow"
+    },
+    "29": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "The Roaming Lake"
+    },
+    "3": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Nimbus Cloud of Roshi"
+    },
+    "30": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Pilaf and the Mystery Force"
+    },
+    "31": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Wedding Plans?"
+    },
+    "32": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "The Flying Fortress - Vanished!"
+    },
+    "33": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "The Legend of a Dragon"
+    },
+    "34": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Cruel General Red"
+    },
+    "35": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Cold Reception"
+    },
+    "36": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Major Metallitron"
+    },
+    "37": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Ninja Murasaki is Coming!"
+    },
+    "38": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Five Murasakis"
+    },
+    "39": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Mysterious Android No. 8"
+    },
+    "4": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Oolong the Terrible"
+    },
+    "40": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Horrifying Buyon"
+    },
+    "41": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Fall of Muscle Tower"
+    },
+    "42": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "The Secret of Dr. Flappe"
+    },
+    "43": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "A Trip to the City"
+    },
+    "44": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "Master Thief, Hasky"
+    },
+    "45": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Danger in the Air"
+    },
+    "46": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Bulma's Bad Day"
+    },
+    "47": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Kame House - Found!"
+    },
+    "48": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Deep Blue Sea"
+    },
+    "49": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Roshi Surprise"
+    },
+    "5": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Yamcha the Desert Bandit"
+    },
+    "50": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Trap is Sprung!"
+    },
+    "51": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Beware of Robot"
+    },
+    "52": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Pirate Treasure"
+    },
+    "53": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Blue, Black and Blue"
+    },
+    "54": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Escape From Pirate Cave"
+    },
+    "55": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Penguin Village"
+    },
+    "56": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Strange Visitor"
+    },
+    "57": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Arale vs. Blue"
+    },
+    "58": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Land of Korin"
+    },
+    "59": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Notorious Mercenary"
+    },
+    "6": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Keep an Eye on the Dragon Balls"
+    },
+    "60": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Tao Attacks!"
+    },
+    "61": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Korin Tower"
+    },
+    "62": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Sacred Water"
+    },
+    "63": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Return of Goku"
+    },
+    "64": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Last of Mercenary Tao"
+    },
+    "65": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Confront the Red Ribbon Army"
+    },
+    "66": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "A Real Bind"
+    },
+    "67": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The End of Commander Red"
+    },
+    "68": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Last Dragon Ball"
+    },
+    "69": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Who is Fortuneteller Baba?"
+    },
+    "7": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Ox King on Fire Mountain"
+    },
+    "70": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "We Are the Five Warriors"
+    },
+    "71": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Deadly Battle"
+    },
+    "72": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Goku's Turn"
+    },
+    "73": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Devilmite Beam"
+    },
+    "74": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Mysterious Fifth Man"
+    },
+    "75": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Strong Ones"
+    },
+    "76": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "True Colors of the Masked Man"
+    },
+    "77": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Pilaf's Tactics"
+    },
+    "78": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Eternal Dragon Rises"
+    },
+    "79": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Terror and Plague"
+    },
+    "8": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Kamehameha Wave"
+    },
+    "80": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Goku vs. Sky Dragon"
+    },
+    "81": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Goku Goes to Demon Land"
+    },
+    "82": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "The Rampage of InoShikaCho"
+    },
+    "83": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Which Way To Papaya Island?"
+    },
+    "84": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Rivals and Arrivals"
+    },
+    "85": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Preliminary Peril"
+    },
+    "86": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Then There Were Eight"
+    },
+    "87": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Yamcha vs. Tien"
+    },
+    "88": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Yamcha's Big Break"
+    },
+    "89": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Full-Moon Vengeance"
+    },
+    "9": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Boss Rabbit\u2019s Magic Touch"
+    },
+    "90": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Dodon Wave"
+    },
+    "91": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Counting Controversy!!"
+    },
+    "92": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Goku Enters the Ring"
+    },
+    "93": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Tien Shinhan vs. Jackie Chun"
+    },
+    "94": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Stepping Down"
+    },
+    "95": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Goku vs. Krillin"
+    },
+    "96": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Tail's Tale"
+    },
+    "97": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Final Match: Goku vs. Tien"
+    },
+    "98": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Victory's Edge"
+    },
+    "99": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Tien's Insurrection"
+    }
+  },
+  "kitsu_id": "199",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 223,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:10:35Z",
+      "url": "https://www.animefillerlist.com/shows/dragon-ball"
+    }
+  ],
+  "title": "Dragon Ball",
+  "title_english": "Dragon Ball",
+  "total_episodes": 153
+}

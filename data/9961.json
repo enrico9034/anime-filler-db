@@ -1,0 +1,40 @@
+{
+  "anidb_id": 10891,
+  "anilist_id": 20918,
+  "episodes": {
+    "1": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Yotsugi Doll, Part One"
+    },
+    "2": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Yotsugi Doll, Part Two"
+    },
+    "3": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Yotsugi Doll, Part Three"
+    },
+    "4": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Yotsugi Doll, Part Four"
+    }
+  },
+  "kitsu_id": "9961",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 28025,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:11:09Z",
+      "url": "https://www.animefillerlist.com/shows/tsukimonogatari"
+    }
+  ],
+  "title": "Tsukimonogatari",
+  "title_english": "Tsukimonogatari",
+  "total_episodes": 4
+}

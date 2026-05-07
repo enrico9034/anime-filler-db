@@ -1,5 +1,7342 @@
 {
   "schema_version": 1,
-  "last_updated": "1970-01-01T00:00:00Z",
-  "entries": []
+  "last_updated": "2026-05-07T10:10:22Z",
+  "entries": [
+    {
+      "slug": "86-eighty-six",
+      "url": "https://www.animefillerlist.com/shows/86-eighty-six",
+      "candidates": [
+        {
+          "kitsu_id": "43066",
+          "title": "86",
+          "score": 1.0,
+          "chain_length": 2,
+          "sum_chain": 23
+        },
+        {
+          "kitsu_id": "44398",
+          "title": "86 Part 2",
+          "score": 1.0,
+          "chain_length": 2,
+          "sum_chain": 23
+        },
+        {
+          "kitsu_id": "45545",
+          "title": "86 Part 2 Recaps",
+          "score": 0.422,
+          "chain_length": 1,
+          "sum_chain": 2
+        }
+      ],
+      "reason": "ambiguous_match"
+    },
+    {
+      "slug": "certain-magical-index",
+      "url": "https://www.animefillerlist.com/shows/certain-magical-index",
+      "candidates": [
+        {
+          "kitsu_id": "3725",
+          "title": "Toaru Majutsu no Index",
+          "score": 0.973,
+          "chain_length": 3,
+          "sum_chain": 74
+        },
+        {
+          "kitsu_id": "5541",
+          "title": "Toaru Majutsu no Index II",
+          "score": 0.948,
+          "chain_length": 3,
+          "sum_chain": 74
+        },
+        {
+          "kitsu_id": "13880",
+          "title": "Toaru Majutsu no Index III",
+          "score": 0.925,
+          "chain_length": 3,
+          "sum_chain": 74
+        }
+      ],
+      "reason": "ambiguous_match"
+    },
+    {
+      "slug": "sh%C5%8Dnan-pure-love-gang",
+      "url": "https://www.animefillerlist.com/shows/sh%C5%8Dnan-pure-love-gang",
+      "candidates": [
+        {
+          "kitsu_id": "1723",
+          "title": "Shonan Junai Gumi!",
+          "score": 0.408,
+          "chain_length": 1,
+          "sum_chain": 5
+        },
+        {
+          "kitsu_id": "44503",
+          "title": "Shiguang Dailiren",
+          "score": 0.391,
+          "chain_length": 3,
+          "sum_chain": 29
+        },
+        {
+          "kitsu_id": "45504",
+          "title": "Shiguang Dailiren II",
+          "score": 0.375,
+          "chain_length": 3,
+          "sum_chain": 29
+        }
+      ],
+      "reason": "low_confidence"
+    },
+    {
+      "slug": "a-certain-scientific-railgun",
+      "url": "https://www.animefillerlist.com/shows/a-certain-scientific-railgun",
+      "candidates": [
+        {
+          "kitsu_id": "4478",
+          "title": "Toaru Kagaku no Railgun",
+          "score": 1.0,
+          "chain_length": 3,
+          "sum_chain": 73
+        },
+        {
+          "kitsu_id": "41979",
+          "title": "Toaru Kagaku no Railgun T",
+          "score": 1.0,
+          "chain_length": 3,
+          "sum_chain": 73
+        },
+        {
+          "kitsu_id": "7366",
+          "title": "Toaru Kagaku no Railgun S",
+          "score": 0.979,
+          "chain_length": 3,
+          "sum_chain": 73
+        }
+      ],
+      "reason": "ambiguous_match"
+    },
+    {
+      "slug": "ace-attorney",
+      "url": "https://www.animefillerlist.com/shows/ace-attorney",
+      "candidates": [
+        {
+          "kitsu_id": "11375",
+          "title": "Gyakuten Saiban: Sono \"Shinjitsu\", Igi Ari!",
+          "score": 1.0,
+          "chain_length": 2,
+          "sum_chain": 47
+        },
+        {
+          "kitsu_id": "41069",
+          "title": "Gyakuten Saiban: Sono \"Shinjitsu\", Igi Ari! Season 2",
+          "score": 0.933,
+          "chain_length": 2,
+          "sum_chain": 47
+        },
+        {
+          "kitsu_id": "12242",
+          "title": "Gyakuten Saiban 6 Prologue",
+          "score": 0.411,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "ambiguous_match"
+    },
+    {
+      "slug": "ace-diamond",
+      "url": "https://www.animefillerlist.com/shows/ace-diamond",
+      "candidates": [
+        {
+          "kitsu_id": "7699",
+          "title": "Diamond no Ace",
+          "score": 0.528,
+          "chain_length": 4,
+          "sum_chain": 190
+        },
+        {
+          "kitsu_id": "8792",
+          "title": "Diamond no Ace OVA",
+          "score": 0.528,
+          "chain_length": 1,
+          "sum_chain": 3
+        },
+        {
+          "kitsu_id": "1788",
+          "title": "Wakusei Robo Danguard Ace",
+          "score": 0.436,
+          "chain_length": 1,
+          "sum_chain": 56
+        }
+      ],
+      "reason": "low_confidence"
+    },
+    {
+      "slug": "ace-diamond-act-ii",
+      "url": "https://www.animefillerlist.com/shows/ace-diamond-act-ii",
+      "candidates": [
+        {
+          "kitsu_id": "42160",
+          "title": "Diamond no Ace: Act II",
+          "score": 0.554,
+          "chain_length": 4,
+          "sum_chain": 190
+        },
+        {
+          "kitsu_id": "7699",
+          "title": "Diamond no Ace",
+          "score": 0.45,
+          "chain_length": 4,
+          "sum_chain": 190
+        },
+        {
+          "kitsu_id": "8792",
+          "title": "Diamond no Ace OVA",
+          "score": 0.45,
+          "chain_length": 1,
+          "sum_chain": 3
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "ajin-demi-human",
+      "url": "https://www.animefillerlist.com/shows/ajin-demi-human",
+      "candidates": [
+        {
+          "kitsu_id": "11368",
+          "title": "Ajin",
+          "score": 1.0,
+          "chain_length": 2,
+          "sum_chain": 26
+        },
+        {
+          "kitsu_id": "12115",
+          "title": "Ajin Part 2",
+          "score": 0.963,
+          "chain_length": 2,
+          "sum_chain": 26
+        },
+        {
+          "kitsu_id": "10949",
+          "title": "Ajin Part 1: Shoudou",
+          "score": 0.486,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "ambiguous_match"
+    },
+    {
+      "slug": "akame-ga-kill",
+      "url": "https://www.animefillerlist.com/shows/akame-ga-kill",
+      "candidates": [
+        {
+          "kitsu_id": "8270",
+          "title": "Akame ga Kill!",
+          "score": 1.0,
+          "chain_length": 1,
+          "sum_chain": 24
+        },
+        {
+          "kitsu_id": "8579",
+          "title": "AkaKill! Gekijou",
+          "score": 0.873,
+          "chain_length": 1,
+          "sum_chain": 24
+        },
+        {
+          "kitsu_id": "8949",
+          "title": "Akame ga Kill! Recap",
+          "score": 0.487,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "ambiguous_match"
+    },
+    {
+      "slug": "angel-beats",
+      "url": "https://www.animefillerlist.com/shows/angel-beats",
+      "candidates": [
+        {
+          "kitsu_id": "4604",
+          "title": "Angel Beats!",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 13
+        },
+        {
+          "kitsu_id": "257",
+          "title": "Angel Heart",
+          "score": 0.491,
+          "chain_length": 1,
+          "sum_chain": 50
+        },
+        {
+          "kitsu_id": "906",
+          "title": "Gunnm",
+          "score": 0.47,
+          "chain_length": 1,
+          "sum_chain": 2
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "another",
+      "url": "https://www.animefillerlist.com/shows/another",
+      "candidates": [
+        {
+          "kitsu_id": "6462",
+          "title": "Another",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 12
+        },
+        {
+          "kitsu_id": "6569",
+          "title": "Another: The Other - Inga",
+          "score": 0.494,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "49865",
+          "title": "Antihero",
+          "score": 0.48,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "ansatsu-kyoushitsu-assassination-classroom",
+      "url": "https://www.animefillerlist.com/shows/ansatsu-kyoushitsu-assassination-classroom",
+      "candidates": [
+        {
+          "kitsu_id": "10877",
+          "title": "Ansatsu Kyoushitsu 2nd Season",
+          "score": 0.454,
+          "chain_length": 2,
+          "sum_chain": 47
+        },
+        {
+          "kitsu_id": "50568",
+          "title": "Ansatsu Kyoushitsu Movie: Minna no Jikan",
+          "score": 0.444,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "12292",
+          "title": "Ansatsu Kyoushitsu: 365-nichi no Jikan",
+          "score": 0.438,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "low_confidence"
+    },
+    {
+      "slug": "attack-titan",
+      "url": "https://www.animefillerlist.com/shows/attack-titan",
+      "candidates": [
+        {
+          "kitsu_id": "7442",
+          "title": "Shingeki no Kyojin",
+          "score": 0.933,
+          "chain_length": 7,
+          "sum_chain": 89
+        },
+        {
+          "kitsu_id": "8671",
+          "title": "Shingeki no Kyojin Season 2",
+          "score": 0.933,
+          "chain_length": 7,
+          "sum_chain": 89
+        },
+        {
+          "kitsu_id": "13569",
+          "title": "Shingeki no Kyojin Season 3",
+          "score": 0.933,
+          "chain_length": 7,
+          "sum_chain": 89
+        }
+      ],
+      "reason": "ambiguous_match"
+    },
+    {
+      "slug": "digimon-frontier",
+      "url": "https://www.animefillerlist.com/shows/digimon-frontier",
+      "candidates": [
+        {
+          "kitsu_id": "1014",
+          "title": "Digimon Frontier",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 50
+        },
+        {
+          "kitsu_id": "2737",
+          "title": "Digimon Frontier: Ornismon Fukkatsu!!",
+          "score": 0.505,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "12314",
+          "title": "Digimon Universe: Appli Monsters",
+          "score": 0.45,
+          "chain_length": 1,
+          "sum_chain": 52
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "attack-titan-ova-0",
+      "url": "https://www.animefillerlist.com/shows/attack-titan-ova-0",
+      "candidates": [
+        {
+          "kitsu_id": "7694",
+          "title": "Shingeki no Kyojin OVA",
+          "score": 0.519,
+          "chain_length": 1,
+          "sum_chain": 3
+        },
+        {
+          "kitsu_id": "8671",
+          "title": "Shingeki no Kyojin Season 2",
+          "score": 0.514,
+          "chain_length": 7,
+          "sum_chain": 89
+        },
+        {
+          "kitsu_id": "7442",
+          "title": "Shingeki no Kyojin",
+          "score": 0.509,
+          "chain_length": 7,
+          "sum_chain": 89
+        }
+      ],
+      "reason": "low_confidence"
+    },
+    {
+      "slug": "beastars",
+      "url": "https://www.animefillerlist.com/shows/beastars",
+      "candidates": [
+        {
+          "kitsu_id": "42147",
+          "title": "Beastars",
+          "score": 1.0,
+          "chain_length": 2,
+          "sum_chain": 24
+        },
+        {
+          "kitsu_id": "42904",
+          "title": "Beastars 2nd Season",
+          "score": 1.0,
+          "chain_length": 2,
+          "sum_chain": 24
+        },
+        {
+          "kitsu_id": "5584",
+          "title": "Majuu Sensen",
+          "score": 0.533,
+          "chain_length": 1,
+          "sum_chain": 3
+        }
+      ],
+      "reason": "ambiguous_match"
+    },
+    {
+      "slug": "berserk-2016",
+      "url": "https://www.animefillerlist.com/shows/berserk-2016",
+      "candidates": [
+        {
+          "kitsu_id": "11655",
+          "title": "Berserk",
+          "score": 1.0,
+          "chain_length": 2,
+          "sum_chain": 24
+        },
+        {
+          "kitsu_id": "12569",
+          "title": "Berserk 2nd Season",
+          "score": 0.95,
+          "chain_length": 2,
+          "sum_chain": 24
+        },
+        {
+          "kitsu_id": "13458",
+          "title": "Berserk Recap",
+          "score": 0.48,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "ambiguous_match"
+    },
+    {
+      "slug": "berserk-golden-age-arc",
+      "url": "https://www.animefillerlist.com/shows/berserk-golden-age-arc",
+      "candidates": [
+        {
+          "kitsu_id": "6665",
+          "title": "Berserk: Ougon Jidai-hen III - Kourin",
+          "score": 0.471,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "46323",
+          "title": "Berserk: Ougon Jidai-hen - Memorial Edition",
+          "score": 0.406,
+          "chain_length": 1,
+          "sum_chain": 13
+        },
+        {
+          "kitsu_id": "6084",
+          "title": "Berserk: Ougon Jidai-hen I - Haou no Tamago",
+          "score": 0.4,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "low_confidence"
+    },
+    {
+      "slug": "berserk-golden-age-arc-memorial-edition",
+      "url": "https://www.animefillerlist.com/shows/berserk-golden-age-arc-memorial-edition",
+      "candidates": [
+        {
+          "kitsu_id": "46323",
+          "title": "Berserk: Ougon Jidai-hen - Memorial Edition",
+          "score": 0.571,
+          "chain_length": 1,
+          "sum_chain": 13
+        },
+        {
+          "kitsu_id": "6665",
+          "title": "Berserk: Ougon Jidai-hen III - Kourin",
+          "score": 0.444,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "6084",
+          "title": "Berserk: Ougon Jidai-hen I - Haou no Tamago",
+          "score": 0.382,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "beyblade-burst-god",
+      "url": "https://www.animefillerlist.com/shows/beyblade-burst-god",
+      "candidates": [
+        {
+          "kitsu_id": "13510",
+          "title": "Beyblade Burst God",
+          "score": 0.6,
+          "chain_length": 6,
+          "sum_chain": 309
+        },
+        {
+          "kitsu_id": "44957",
+          "title": "Beyblade Burst Dynamite Battle",
+          "score": 0.549,
+          "chain_length": 6,
+          "sum_chain": 309
+        },
+        {
+          "kitsu_id": "42360",
+          "title": "Beyblade Burst Gachi",
+          "score": 0.549,
+          "chain_length": 6,
+          "sum_chain": 309
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "beyblade-metal-fight",
+      "url": "https://www.animefillerlist.com/shows/beyblade-metal-fight",
+      "candidates": [
+        {
+          "kitsu_id": "4365",
+          "title": "Metal Fight Beyblade",
+          "score": 0.6,
+          "chain_length": 4,
+          "sum_chain": 192
+        },
+        {
+          "kitsu_id": "6152",
+          "title": "Metal Fight Beyblade 4D",
+          "score": 0.571,
+          "chain_length": 4,
+          "sum_chain": 192
+        },
+        {
+          "kitsu_id": "5326",
+          "title": "Metal Fight Beyblade: Baku",
+          "score": 0.571,
+          "chain_length": 4,
+          "sum_chain": 192
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "beyblade-x",
+      "url": "https://www.animefillerlist.com/shows/beyblade-x",
+      "candidates": [
+        {
+          "kitsu_id": "47546",
+          "title": "Beyblade X",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 122
+        },
+        {
+          "kitsu_id": "1498",
+          "title": "Bakuten Shoot Beyblade G Revolution",
+          "score": 0.54,
+          "chain_length": 3,
+          "sum_chain": 154
+        },
+        {
+          "kitsu_id": "263",
+          "title": "Bakuten Shoot Beyblade",
+          "score": 0.533,
+          "chain_length": 3,
+          "sum_chain": 154
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "black-butler",
+      "url": "https://www.animefillerlist.com/shows/black-butler",
+      "candidates": [
+        {
+          "kitsu_id": "3840",
+          "title": "Kuroshitsuji",
+          "score": 0.6,
+          "chain_length": 5,
+          "sum_chain": 70
+        },
+        {
+          "kitsu_id": "11449",
+          "title": "Kuroshitsuji Movie: Book of the Atlantic",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "47688",
+          "title": "Kuroshitsuji: Kishuku Gakkou-hen",
+          "score": 0.6,
+          "chain_length": 5,
+          "sum_chain": 70
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "beyblade-burst-all-seasons",
+      "url": "https://www.animefillerlist.com/shows/beyblade-burst-all-seasons",
+      "candidates": [
+        {
+          "kitsu_id": "41128",
+          "title": "Beyblade Burst Chouzetsu",
+          "score": 0.539,
+          "chain_length": 6,
+          "sum_chain": 309
+        },
+        {
+          "kitsu_id": "44957",
+          "title": "Beyblade Burst Dynamite Battle",
+          "score": 0.539,
+          "chain_length": 6,
+          "sum_chain": 309
+        },
+        {
+          "kitsu_id": "42360",
+          "title": "Beyblade Burst Gachi",
+          "score": 0.539,
+          "chain_length": 6,
+          "sum_chain": 309
+        }
+      ],
+      "reason": "low_confidence"
+    },
+    {
+      "slug": "black-cat",
+      "url": "https://www.animefillerlist.com/shows/black-cat",
+      "candidates": [
+        {
+          "kitsu_id": "49",
+          "title": "Black Cat",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 23
+        },
+        {
+          "kitsu_id": "46591",
+          "title": "Black Cat (Movie)",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "2353",
+          "title": "Black Cat: Toozakaru Neko",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "blue-lock",
+      "url": "https://www.animefillerlist.com/shows/blue-lock",
+      "candidates": [
+        {
+          "kitsu_id": "47244",
+          "title": "Blue Lock: Episode Nagi",
+          "score": 0.85,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "44973",
+          "title": "Blue Lock",
+          "score": 0.6,
+          "chain_length": 2,
+          "sum_chain": 38
+        },
+        {
+          "kitsu_id": "47245",
+          "title": "Blue Lock vs. U-20 Japan",
+          "score": 0.54,
+          "chain_length": 2,
+          "sum_chain": 38
+        }
+      ],
+      "reason": "low_confidence"
+    },
+    {
+      "slug": "food-wars-fifth-plate",
+      "url": "https://www.animefillerlist.com/shows/food-wars-fifth-plate",
+      "candidates": [
+        {
+          "kitsu_id": "11353",
+          "title": "Shokugeki no Souma OVA",
+          "score": 0.788,
+          "chain_length": 1,
+          "sum_chain": 2
+        },
+        {
+          "kitsu_id": "42921",
+          "title": "Shokugeki no Souma: Gou no Sara",
+          "score": 0.6,
+          "chain_length": 6,
+          "sum_chain": 86
+        },
+        {
+          "kitsu_id": "9967",
+          "title": "Shokugeki no Souma",
+          "score": 0.496,
+          "chain_length": 6,
+          "sum_chain": 86
+        }
+      ],
+      "reason": "low_confidence"
+    },
+    {
+      "slug": "black-lagoon",
+      "url": "https://www.animefillerlist.com/shows/black-lagoon",
+      "candidates": [
+        {
+          "kitsu_id": "789",
+          "title": "Black Lagoon",
+          "score": 0.6,
+          "chain_length": 2,
+          "sum_chain": 24
+        },
+        {
+          "kitsu_id": "3841",
+          "title": "Black Lagoon: Roberta's Blood Trail",
+          "score": 0.554,
+          "chain_length": 1,
+          "sum_chain": 5
+        },
+        {
+          "kitsu_id": "49127",
+          "title": "Black Lagoon CM",
+          "score": 0.533,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "bleach",
+      "url": "https://www.animefillerlist.com/shows/bleach",
+      "candidates": [
+        {
+          "kitsu_id": "244",
+          "title": "Bleach",
+          "score": 0.6,
+          "chain_length": 4,
+          "sum_chain": 406
+        },
+        {
+          "kitsu_id": "43078",
+          "title": "Bleach: Sennen Kessen-hen",
+          "score": 0.554,
+          "chain_length": 4,
+          "sum_chain": 406
+        },
+        {
+          "kitsu_id": "46903",
+          "title": "Bleach: Sennen Kessen-hen - Ketsubetsu-tan",
+          "score": 0.554,
+          "chain_length": 4,
+          "sum_chain": 406
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "pok%C3%A9mon-journeys",
+      "url": "https://www.animefillerlist.com/shows/pok%C3%A9mon-journeys",
+      "candidates": [
+        {
+          "kitsu_id": "42534",
+          "title": "Pokemon (2019)",
+          "score": 0.389,
+          "chain_length": 12,
+          "sum_chain": 1355
+        },
+        {
+          "kitsu_id": "4215",
+          "title": "Tabidachi: Ami Shuushou",
+          "score": 0.388,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "47112",
+          "title": "Tong Meng Zhi Lu",
+          "score": 0.379,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "low_confidence"
+    },
+    {
+      "slug": "food-wars-fourth-plate",
+      "url": "https://www.animefillerlist.com/shows/food-wars-fourth-plate",
+      "candidates": [
+        {
+          "kitsu_id": "11353",
+          "title": "Shokugeki no Souma OVA",
+          "score": 0.811,
+          "chain_length": 1,
+          "sum_chain": 2
+        },
+        {
+          "kitsu_id": "13508",
+          "title": "Shokugeki no Souma: Ni no Sara OVA",
+          "score": 0.792,
+          "chain_length": 1,
+          "sum_chain": 2
+        },
+        {
+          "kitsu_id": "42390",
+          "title": "Shokugeki no Souma: Shin no Sara",
+          "score": 0.55,
+          "chain_length": 6,
+          "sum_chain": 86
+        }
+      ],
+      "reason": "low_confidence"
+    },
+    {
+      "slug": "bleach-thousand-year-blood-war",
+      "url": "https://www.animefillerlist.com/shows/bleach-thousand-year-blood-war",
+      "candidates": [
+        {
+          "kitsu_id": "43078",
+          "title": "Bleach: Sennen Kessen-hen",
+          "score": 0.6,
+          "chain_length": 4,
+          "sum_chain": 406
+        },
+        {
+          "kitsu_id": "46903",
+          "title": "Bleach: Sennen Kessen-hen - Ketsubetsu-tan",
+          "score": 0.6,
+          "chain_length": 4,
+          "sum_chain": 406
+        },
+        {
+          "kitsu_id": "49444",
+          "title": "Bleach: Sennen Kessen-hen - Kashin-tan",
+          "score": 0.537,
+          "chain_length": 1,
+          "sum_chain": 12
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "blood-blockade-battlefront",
+      "url": "https://www.animefillerlist.com/shows/blood-blockade-battlefront",
+      "candidates": [
+        {
+          "kitsu_id": "8646",
+          "title": "Kekkai Sensen",
+          "score": 1.0,
+          "chain_length": 2,
+          "sum_chain": 24
+        },
+        {
+          "kitsu_id": "12770",
+          "title": "Kekkai Sensen & Beyond",
+          "score": 0.929,
+          "chain_length": 2,
+          "sum_chain": 24
+        },
+        {
+          "kitsu_id": "11772",
+          "title": "Kekkai Sensen: Ousama no Restaurant no Ousama",
+          "score": 0.557,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "ambiguous_match"
+    },
+    {
+      "slug": "blue-exorcist",
+      "url": "https://www.animefillerlist.com/shows/blue-exorcist",
+      "candidates": [
+        {
+          "kitsu_id": "5940",
+          "title": "Ao no Exorcist",
+          "score": 0.6,
+          "chain_length": 5,
+          "sum_chain": 73
+        },
+        {
+          "kitsu_id": "12275",
+          "title": "Ao no Exorcist: Kyoto Fujouou-hen",
+          "score": 0.557,
+          "chain_length": 5,
+          "sum_chain": 73
+        },
+        {
+          "kitsu_id": "46875",
+          "title": "Ao no Exorcist: Shimane Illuminati-hen",
+          "score": 0.557,
+          "chain_length": 5,
+          "sum_chain": 73
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "blue-lock-0",
+      "url": "https://www.animefillerlist.com/shows/blue-lock-0",
+      "candidates": [
+        {
+          "kitsu_id": "47245",
+          "title": "Blue Lock vs. U-20 Japan",
+          "score": 0.545,
+          "chain_length": 2,
+          "sum_chain": 38
+        },
+        {
+          "kitsu_id": "44973",
+          "title": "Blue Lock",
+          "score": 0.54,
+          "chain_length": 2,
+          "sum_chain": 38
+        },
+        {
+          "kitsu_id": "47244",
+          "title": "Blue Lock: Episode Nagi",
+          "score": 0.415,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "boruto-naruto-next-generations-definitive-filler-list",
+      "url": "https://www.animefillerlist.com/shows/boruto-naruto-next-generations-definitive-filler-list",
+      "candidates": [
+        {
+          "kitsu_id": "13051",
+          "title": "Boruto: Naruto Next Generations",
+          "score": 0.834,
+          "chain_length": 1,
+          "sum_chain": 293
+        },
+        {
+          "kitsu_id": "47181",
+          "title": "Boruto: Naruto Next Generations Part 2",
+          "score": 0.426,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "40971",
+          "title": "Kamiusagi Rope x Boruto: Naruto Next Generations",
+          "score": 0.396,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "low_confidence"
+    },
+    {
+      "slug": "bungo-stray-dogs",
+      "url": "https://www.animefillerlist.com/shows/bungo-stray-dogs",
+      "candidates": [
+        {
+          "kitsu_id": "11339",
+          "title": "Bungou Stray Dogs",
+          "score": 0.6,
+          "chain_length": 5,
+          "sum_chain": 60
+        },
+        {
+          "kitsu_id": "41984",
+          "title": "Bungou Stray Dogs 3rd Season",
+          "score": 0.6,
+          "chain_length": 5,
+          "sum_chain": 60
+        },
+        {
+          "kitsu_id": "45460",
+          "title": "Bungou Stray Dogs 4th Season",
+          "score": 0.6,
+          "chain_length": 5,
+          "sum_chain": 60
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "cardcaptor-sakura",
+      "url": "https://www.animefillerlist.com/shows/cardcaptor-sakura",
+      "candidates": [
+        {
+          "kitsu_id": "207",
+          "title": "Cardcaptor Sakura",
+          "score": 0.6,
+          "chain_length": 2,
+          "sum_chain": 92
+        },
+        {
+          "kitsu_id": "338",
+          "title": "Cardcaptor Sakura Movie 1",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "2200",
+          "title": "Suteki desu wa, Sakura-chan! Tomoyo no Cardcaptor Sakura Katsuyaku Video Nikki!",
+          "score": 0.474,
+          "chain_length": 1,
+          "sum_chain": 3
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "clannad",
+      "url": "https://www.animefillerlist.com/shows/clannad",
+      "candidates": [
+        {
+          "kitsu_id": "1962",
+          "title": "Clannad",
+          "score": 0.6,
+          "chain_length": 2,
+          "sum_chain": 47
+        },
+        {
+          "kitsu_id": "3505",
+          "title": "Clannad: After Story",
+          "score": 0.56,
+          "chain_length": 2,
+          "sum_chain": 47
+        },
+        {
+          "kitsu_id": "1544",
+          "title": "Clannad Movie",
+          "score": 0.467,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "clannad-after-story",
+      "url": "https://www.animefillerlist.com/shows/clannad-after-story",
+      "candidates": [
+        {
+          "kitsu_id": "3505",
+          "title": "Clannad: After Story",
+          "score": 0.6,
+          "chain_length": 2,
+          "sum_chain": 47
+        },
+        {
+          "kitsu_id": "4529",
+          "title": "Clannad: After Story - Mou Hitotsu no Sekai, Kyou-hen",
+          "score": 0.543,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "3438",
+          "title": "Clannad: Mou Hitotsu no Sekai, Tomoyo-hen",
+          "score": 0.45,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "classroom-elite",
+      "url": "https://www.animefillerlist.com/shows/classroom-elite",
+      "candidates": [
+        {
+          "kitsu_id": "2773",
+          "title": "Tondera House no Daibouken",
+          "score": 0.497,
+          "chain_length": 1,
+          "sum_chain": 52
+        },
+        {
+          "kitsu_id": "13503",
+          "title": "Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e",
+          "score": 0.486,
+          "chain_length": 4,
+          "sum_chain": 50
+        },
+        {
+          "kitsu_id": "11001",
+          "title": "Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e PV",
+          "score": 0.486,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "low_confidence"
+    },
+    {
+      "slug": "cobra-animation",
+      "url": "https://www.animefillerlist.com/shows/cobra-animation",
+      "candidates": [
+        {
+          "kitsu_id": "5159",
+          "title": "Animation!",
+          "score": 0.85,
+          "chain_length": 1,
+          "sum_chain": 13
+        },
+        {
+          "kitsu_id": "819",
+          "title": "Ray The Animation",
+          "score": 0.85,
+          "chain_length": 1,
+          "sum_chain": 13
+        },
+        {
+          "kitsu_id": "3895",
+          "title": "Cobra The Animation",
+          "score": 0.529,
+          "chain_length": 2,
+          "sum_chain": 15
+        }
+      ],
+      "reason": "low_confidence"
+    },
+    {
+      "slug": "digimon-adventure-02",
+      "url": "https://www.animefillerlist.com/shows/digimon-adventure-02",
+      "candidates": [
+        {
+          "kitsu_id": "1178",
+          "title": "Digimon Adventure 02",
+          "score": 0.6,
+          "chain_length": 2,
+          "sum_chain": 104
+        },
+        {
+          "kitsu_id": "42954",
+          "title": "Digimon Adventure:",
+          "score": 0.571,
+          "chain_length": 1,
+          "sum_chain": 67
+        },
+        {
+          "kitsu_id": "509",
+          "title": "Digimon Adventure",
+          "score": 0.57,
+          "chain_length": 2,
+          "sum_chain": 104
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "code-geass",
+      "url": "https://www.animefillerlist.com/shows/code-geass",
+      "candidates": [
+        {
+          "kitsu_id": "1415",
+          "title": "Code Geass: Hangyaku no Lelouch",
+          "score": 1.0,
+          "chain_length": 2,
+          "sum_chain": 50
+        },
+        {
+          "kitsu_id": "2634",
+          "title": "Code Geass: Hangyaku no Lelouch R2",
+          "score": 0.945,
+          "chain_length": 2,
+          "sum_chain": 50
+        },
+        {
+          "kitsu_id": "43855",
+          "title": "Code Geass: Dakkan no Roz\u00e9",
+          "score": 0.462,
+          "chain_length": 1,
+          "sum_chain": 12
+        }
+      ],
+      "reason": "ambiguous_match"
+    },
+    {
+      "slug": "cells-work-code-black",
+      "url": "https://www.animefillerlist.com/shows/cells-work-code-black",
+      "candidates": [
+        {
+          "kitsu_id": "43167",
+          "title": "Hataraku Saibou Black",
+          "score": 0.56,
+          "chain_length": 1,
+          "sum_chain": 13
+        },
+        {
+          "kitsu_id": "43373",
+          "title": "Hataraku Saibou Black CM",
+          "score": 0.525,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "14175",
+          "title": "Hataraku Saibou CM",
+          "score": 0.454,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "cells-work",
+      "url": "https://www.animefillerlist.com/shows/cells-work",
+      "candidates": [
+        {
+          "kitsu_id": "14212",
+          "title": "Hataraku Saibou",
+          "score": 0.522,
+          "chain_length": 2,
+          "sum_chain": 21
+        },
+        {
+          "kitsu_id": "14175",
+          "title": "Hataraku Saibou CM",
+          "score": 0.522,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "42202",
+          "title": "Hataraku Saibou!!",
+          "score": 0.522,
+          "chain_length": 2,
+          "sum_chain": 21
+        }
+      ],
+      "reason": "low_confidence"
+    },
+    {
+      "slug": "cowboy-bebop",
+      "url": "https://www.animefillerlist.com/shows/cowboy-bebop",
+      "candidates": [
+        {
+          "kitsu_id": "1",
+          "title": "Cowboy Bebop",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 26
+        },
+        {
+          "kitsu_id": "2",
+          "title": "Cowboy Bebop: Tengoku no Tobira",
+          "score": 0.5,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "7604",
+          "title": "Cowboy Bebop: Ein no Natsuyasumi",
+          "score": 0.45,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "d-gray-man",
+      "url": "https://www.animefillerlist.com/shows/d-gray-man",
+      "candidates": [
+        {
+          "kitsu_id": "1328",
+          "title": "D.Gray-man",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 103
+        },
+        {
+          "kitsu_id": "11654",
+          "title": "D.Gray-man Hallow",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 13
+        },
+        {
+          "kitsu_id": "2559",
+          "title": "Densetsu no Yuusha da Garn",
+          "score": 0.424,
+          "chain_length": 1,
+          "sum_chain": 46
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "dagashi-kashi",
+      "url": "https://www.animefillerlist.com/shows/dagashi-kashi",
+      "candidates": [
+        {
+          "kitsu_id": "11381",
+          "title": "Dagashi Kashi",
+          "score": 1.0,
+          "chain_length": 2,
+          "sum_chain": 24
+        },
+        {
+          "kitsu_id": "13701",
+          "title": "Dagashi Kashi 2",
+          "score": 0.976,
+          "chain_length": 2,
+          "sum_chain": 24
+        },
+        {
+          "kitsu_id": "1427",
+          "title": "Tenpou Ibun: Ayakashi Ayashi",
+          "score": 0.471,
+          "chain_length": 1,
+          "sum_chain": 25
+        }
+      ],
+      "reason": "ambiguous_match"
+    },
+    {
+      "slug": "dandadan",
+      "url": "https://www.animefillerlist.com/shows/dandadan",
+      "candidates": [
+        {
+          "kitsu_id": "48269",
+          "title": "Dandadan",
+          "score": 0.6,
+          "chain_length": 2,
+          "sum_chain": 24
+        },
+        {
+          "kitsu_id": "49425",
+          "title": "Dandadan 2nd Season",
+          "score": 0.6,
+          "chain_length": 2,
+          "sum_chain": 24
+        },
+        {
+          "kitsu_id": "2345",
+          "title": "Tsukuyomi: Moon Phase Special",
+          "score": 0.48,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "darling-franxx",
+      "url": "https://www.animefillerlist.com/shows/darling-franxx",
+      "candidates": [
+        {
+          "kitsu_id": "13600",
+          "title": "Darling in the FranXX",
+          "score": 0.88,
+          "chain_length": 1,
+          "sum_chain": 24
+        },
+        {
+          "kitsu_id": "1034",
+          "title": "Crying Freeman",
+          "score": 0.386,
+          "chain_length": 1,
+          "sum_chain": 6
+        },
+        {
+          "kitsu_id": "43800",
+          "title": "HoneyWorks: Mister Darling",
+          "score": 0.386,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "low_confidence"
+    },
+    {
+      "slug": "darwins-game",
+      "url": "https://www.animefillerlist.com/shows/darwins-game",
+      "candidates": [
+        {
+          "kitsu_id": "42260",
+          "title": "Darwin's Game",
+          "score": 0.528,
+          "chain_length": 1,
+          "sum_chain": 11
+        },
+        {
+          "kitsu_id": "45401",
+          "title": "Tomodachi Game",
+          "score": 0.45,
+          "chain_length": 1,
+          "sum_chain": 12
+        },
+        {
+          "kitsu_id": "42982",
+          "title": "Darwin's Game: Log Line",
+          "score": 0.426,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "low_confidence"
+    },
+    {
+      "slug": "deadman-wonderland",
+      "url": "https://www.animefillerlist.com/shows/deadman-wonderland",
+      "candidates": [
+        {
+          "kitsu_id": "4765",
+          "title": "Deadman Wonderland",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 12
+        },
+        {
+          "kitsu_id": "6172",
+          "title": "Deadman Wonderland: Akai Knife Tsukai",
+          "score": 0.54,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "49505",
+          "title": "Fushigi no Kuni de Alice to: Dive in Wonderland",
+          "score": 0.467,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "food-wars-second-plate-1",
+      "url": "https://www.animefillerlist.com/shows/food-wars-second-plate-1",
+      "candidates": [
+        {
+          "kitsu_id": "13508",
+          "title": "Shokugeki no Souma: Ni no Sara OVA",
+          "score": 0.889,
+          "chain_length": 1,
+          "sum_chain": 2
+        },
+        {
+          "kitsu_id": "11612",
+          "title": "Shokugeki no Souma: Ni no Sara",
+          "score": 0.528,
+          "chain_length": 6,
+          "sum_chain": 86
+        },
+        {
+          "kitsu_id": "9967",
+          "title": "Shokugeki no Souma",
+          "score": 0.441,
+          "chain_length": 6,
+          "sum_chain": 86
+        }
+      ],
+      "reason": "low_confidence"
+    },
+    {
+      "slug": "demon-slayer-kimetsu-no-yaiba",
+      "url": "https://www.animefillerlist.com/shows/demon-slayer-kimetsu-no-yaiba",
+      "candidates": [
+        {
+          "kitsu_id": "41370",
+          "title": "Kimetsu no Yaiba",
+          "score": 1.0,
+          "chain_length": 5,
+          "sum_chain": 63
+        },
+        {
+          "kitsu_id": "45866",
+          "title": "Kimetsu no Yaiba: Katanakaji no Sato-hen",
+          "score": 0.919,
+          "chain_length": 5,
+          "sum_chain": 63
+        },
+        {
+          "kitsu_id": "45249",
+          "title": "Kimetsu no Yaiba: Mugen Ressha-hen",
+          "score": 0.919,
+          "chain_length": 5,
+          "sum_chain": 63
+        }
+      ],
+      "reason": "ambiguous_match"
+    },
+    {
+      "slug": "demon-slayer-kimetsu-no-yaiba-movie-mugen-train",
+      "url": "https://www.animefillerlist.com/shows/demon-slayer-kimetsu-no-yaiba-movie-mugen-train",
+      "candidates": [
+        {
+          "kitsu_id": "42586",
+          "title": "Kimetsu no Yaiba Movie: Mugen Ressha-hen",
+          "score": 1.0,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "49645",
+          "title": "Kimetsu no Yaiba x MLB",
+          "score": 0.868,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "49001",
+          "title": "Kimetsu no Yaiba Movie 1: Mugenjou-hen - Akaza Sairai",
+          "score": 0.858,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "ambiguous_match"
+    },
+    {
+      "slug": "dennou-coil",
+      "url": "https://www.animefillerlist.com/shows/dennou-coil",
+      "candidates": [
+        {
+          "kitsu_id": "1959",
+          "title": "Dennou Coil",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 26
+        },
+        {
+          "kitsu_id": "7059",
+          "title": "Dennou Coil Recaps",
+          "score": 0.455,
+          "chain_length": 1,
+          "sum_chain": 2
+        },
+        {
+          "kitsu_id": "44862",
+          "title": "Dennou",
+          "score": 0.424,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "detective-conan",
+      "url": "https://www.animefillerlist.com/shows/detective-conan",
+      "candidates": [
+        {
+          "kitsu_id": "210",
+          "title": "Meitantei Conan",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 1195
+        },
+        {
+          "kitsu_id": "696",
+          "title": "Meitantei Conan Movie 01: Tokei Jikake no Matenrou",
+          "score": 0.579,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "42581",
+          "title": "Shounen Sunday CM: Meitantei Conan",
+          "score": 0.545,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "detective-school-q",
+      "url": "https://www.animefillerlist.com/shows/detective-school-q",
+      "candidates": [
+        {
+          "kitsu_id": "374",
+          "title": "Tantei Gakuen Q",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 45
+        },
+        {
+          "kitsu_id": "1856",
+          "title": "Ojousama Sousamou",
+          "score": 0.51,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "44100",
+          "title": "Inou no AICis: ESP & High School Detective",
+          "score": 0.474,
+          "chain_length": 1,
+          "sum_chain": 15
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "digimon-adventure",
+      "url": "https://www.animefillerlist.com/shows/digimon-adventure",
+      "candidates": [
+        {
+          "kitsu_id": "509",
+          "title": "Digimon Adventure",
+          "score": 0.6,
+          "chain_length": 2,
+          "sum_chain": 104
+        },
+        {
+          "kitsu_id": "42954",
+          "title": "Digimon Adventure:",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 67
+        },
+        {
+          "kitsu_id": "1178",
+          "title": "Digimon Adventure 02",
+          "score": 0.551,
+          "chain_length": 2,
+          "sum_chain": 104
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "digimon-adventure-tri",
+      "url": "https://www.animefillerlist.com/shows/digimon-adventure-tri",
+      "candidates": [
+        {
+          "kitsu_id": "8684",
+          "title": "Digimon Adventure tri. 1: Saikai",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "42954",
+          "title": "Digimon Adventure:",
+          "score": 0.556,
+          "chain_length": 1,
+          "sum_chain": 67
+        },
+        {
+          "kitsu_id": "509",
+          "title": "Digimon Adventure",
+          "score": 0.537,
+          "chain_length": 2,
+          "sum_chain": 104
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "digimon-adventure-2020",
+      "url": "https://www.animefillerlist.com/shows/digimon-adventure-2020",
+      "candidates": [
+        {
+          "kitsu_id": "42954",
+          "title": "Digimon Adventure:",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 67
+        },
+        {
+          "kitsu_id": "1178",
+          "title": "Digimon Adventure 02",
+          "score": 0.571,
+          "chain_length": 2,
+          "sum_chain": 104
+        },
+        {
+          "kitsu_id": "509",
+          "title": "Digimon Adventure",
+          "score": 0.543,
+          "chain_length": 2,
+          "sum_chain": 104
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "don%E2%80%99t-toy-me-miss-nagatoro",
+      "url": "https://www.animefillerlist.com/shows/don%E2%80%99t-toy-me-miss-nagatoro",
+      "candidates": [
+        {
+          "kitsu_id": "48920",
+          "title": "Ijiranaide, Nagatoro-san 2nd Attack Mini Anime",
+          "score": 0.815,
+          "chain_length": 1,
+          "sum_chain": 12
+        },
+        {
+          "kitsu_id": "45355",
+          "title": "Ijiranaide, Nagatoro-san 2nd Attack",
+          "score": 0.448,
+          "chain_length": 2,
+          "sum_chain": 24
+        },
+        {
+          "kitsu_id": "43271",
+          "title": "Ijiranaide, Nagatoro-san",
+          "score": 0.443,
+          "chain_length": 2,
+          "sum_chain": 24
+        }
+      ],
+      "reason": "low_confidence"
+    },
+    {
+      "slug": "dragon-ball-super-broly",
+      "url": "https://www.animefillerlist.com/shows/dragon-ball-super-broly",
+      "candidates": [
+        {
+          "kitsu_id": "41046",
+          "title": "Dragon Ball Super: Broly",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "801",
+          "title": "Dragon Ball Z Movie 08: Moetsukiro!! Nessen, Ressen, Chougekisen",
+          "score": 0.514,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "50497",
+          "title": "Dragon Ball Super: Beerus",
+          "score": 0.511,
+          "chain_length": 1,
+          "sum_chain": 0
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "dororo",
+      "url": "https://www.animefillerlist.com/shows/dororo",
+      "candidates": [
+        {
+          "kitsu_id": "41083",
+          "title": "Dororo",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 24
+        },
+        {
+          "kitsu_id": "6516",
+          "title": "Dororo Pilot",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "4266",
+          "title": "Dororo to Hyakkimaru",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 26
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "dr-stone",
+      "url": "https://www.animefillerlist.com/shows/dr-stone",
+      "candidates": [
+        {
+          "kitsu_id": "42080",
+          "title": "Dr. Stone",
+          "score": 0.6,
+          "chain_length": 7,
+          "sum_chain": 93
+        },
+        {
+          "kitsu_id": "44289",
+          "title": "Dr. Stone: New World",
+          "score": 0.6,
+          "chain_length": 7,
+          "sum_chain": 93
+        },
+        {
+          "kitsu_id": "42867",
+          "title": "Dr. Stone: Stone Wars",
+          "score": 0.533,
+          "chain_length": 7,
+          "sum_chain": 93
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "kakegurui",
+      "url": "https://www.animefillerlist.com/shows/kakegurui",
+      "candidates": [
+        {
+          "kitsu_id": "13252",
+          "title": "Kakegurui",
+          "score": 0.6,
+          "chain_length": 2,
+          "sum_chain": 24
+        },
+        {
+          "kitsu_id": "14172",
+          "title": "Kakegurui\u00d7\u00d7",
+          "score": 0.6,
+          "chain_length": 2,
+          "sum_chain": 24
+        },
+        {
+          "kitsu_id": "45471",
+          "title": "Kakegurui Twin",
+          "score": 0.47,
+          "chain_length": 1,
+          "sum_chain": 6
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "dragon-ball-gt",
+      "url": "https://www.animefillerlist.com/shows/dragon-ball-gt",
+      "candidates": [
+        {
+          "kitsu_id": "200",
+          "title": "Dragon Ball GT",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 64
+        },
+        {
+          "kitsu_id": "720",
+          "title": "Dragon Ball Z",
+          "score": 0.533,
+          "chain_length": 1,
+          "sum_chain": 291
+        },
+        {
+          "kitsu_id": "794",
+          "title": "Dragon Ball Z Movie 01: Ora no Gohan wo Kaese!!",
+          "score": 0.533,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "ranking-kings",
+      "url": "https://www.animefillerlist.com/shows/ranking-kings",
+      "candidates": [
+        {
+          "kitsu_id": "43849",
+          "title": "Ousama Ranking",
+          "score": 0.576,
+          "chain_length": 1,
+          "sum_chain": 23
+        },
+        {
+          "kitsu_id": "47650",
+          "title": "Ousama Ranking Movie",
+          "score": 0.446,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "9388",
+          "title": "King Kong: 001/7 Tom Thumb",
+          "score": 0.436,
+          "chain_length": 1,
+          "sum_chain": 26
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "dragon-ball-super-broly-0",
+      "url": "https://www.animefillerlist.com/shows/dragon-ball-super-broly-0",
+      "candidates": [
+        {
+          "kitsu_id": "41046",
+          "title": "Dragon Ball Super: Broly",
+          "score": 0.575,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "801",
+          "title": "Dragon Ball Z Movie 08: Moetsukiro!! Nessen, Ressen, Chougekisen",
+          "score": 0.491,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "50497",
+          "title": "Dragon Ball Super: Beerus",
+          "score": 0.49,
+          "chain_length": 1,
+          "sum_chain": 0
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "dragon-ball-z-kai",
+      "url": "https://www.animefillerlist.com/shows/dragon-ball-z-kai",
+      "candidates": [
+        {
+          "kitsu_id": "4394",
+          "title": "Dragon Ball Kai",
+          "score": 0.6,
+          "chain_length": 2,
+          "sum_chain": 158
+        },
+        {
+          "kitsu_id": "8351",
+          "title": "Dragon Ball Kai (2014)",
+          "score": 0.562,
+          "chain_length": 2,
+          "sum_chain": 158
+        },
+        {
+          "kitsu_id": "47306",
+          "title": "Dragon Ball Z x Kao",
+          "score": 0.533,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "dragon-quest-adventure-dai",
+      "url": "https://www.animefillerlist.com/shows/dragon-quest-adventure-dai",
+      "candidates": [
+        {
+          "kitsu_id": "42900",
+          "title": "Dragon Quest: Dai no Daibouken (2020)",
+          "score": 0.567,
+          "chain_length": 1,
+          "sum_chain": 100
+        },
+        {
+          "kitsu_id": "2020",
+          "title": "Dragon Quest: Dai no Daibouken (TV)",
+          "score": 0.567,
+          "chain_length": 2,
+          "sum_chain": 89
+        },
+        {
+          "kitsu_id": "4970",
+          "title": "Dragon Quest: Dai no Daibouken",
+          "score": 0.52,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "durarara",
+      "url": "https://www.animefillerlist.com/shows/durarara",
+      "candidates": [
+        {
+          "kitsu_id": "4696",
+          "title": "Durarara!!",
+          "score": 0.6,
+          "chain_length": 4,
+          "sum_chain": 60
+        },
+        {
+          "kitsu_id": "5324",
+          "title": "Durarara!! Specials",
+          "score": 0.565,
+          "chain_length": 1,
+          "sum_chain": 2
+        },
+        {
+          "kitsu_id": "9725",
+          "title": "Durarara!!x2 Ketsu",
+          "score": 0.565,
+          "chain_length": 4,
+          "sum_chain": 60
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "happy-go-lucky-days",
+      "url": "https://www.animefillerlist.com/shows/happy-go-lucky-days",
+      "candidates": [
+        {
+          "kitsu_id": "42733",
+          "title": "Dounika Naru Hibi",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "44037",
+          "title": "Happy Days!",
+          "score": 0.414,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "13071",
+          "title": "Hibi no Awa",
+          "score": 0.414,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "edens-zero",
+      "url": "https://www.animefillerlist.com/shows/edens-zero",
+      "candidates": [
+        {
+          "kitsu_id": "43521",
+          "title": "Edens Zero",
+          "score": 1.0,
+          "chain_length": 2,
+          "sum_chain": 50
+        },
+        {
+          "kitsu_id": "45847",
+          "title": "Edens Zero 2nd Season",
+          "score": 1.0,
+          "chain_length": 2,
+          "sum_chain": 50
+        },
+        {
+          "kitsu_id": "47061",
+          "title": "0 Man",
+          "score": 0.467,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "ambiguous_match"
+    },
+    {
+      "slug": "emma-victorian-romance",
+      "url": "https://www.animefillerlist.com/shows/emma-victorian-romance",
+      "candidates": [
+        {
+          "kitsu_id": "312",
+          "title": "Eikoku Koi Monogatari Emma",
+          "score": 1.0,
+          "chain_length": 2,
+          "sum_chain": 24
+        },
+        {
+          "kitsu_id": "1834",
+          "title": "Eikoku Koi Monogatari Emma: Molders-hen",
+          "score": 0.88,
+          "chain_length": 2,
+          "sum_chain": 24
+        },
+        {
+          "kitsu_id": "2283",
+          "title": "Eikoku Koi Monogatari Emma: Intermission",
+          "score": 0.447,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "ambiguous_match"
+    },
+    {
+      "slug": "erased",
+      "url": "https://www.animefillerlist.com/shows/erased",
+      "candidates": [
+        {
+          "kitsu_id": "11110",
+          "title": "Boku dake ga Inai Machi",
+          "score": 1.0,
+          "chain_length": 1,
+          "sum_chain": 12
+        },
+        {
+          "kitsu_id": "48423",
+          "title": "Elf-san wa Yaserarenai.",
+          "score": 0.862,
+          "chain_length": 1,
+          "sum_chain": 12
+        },
+        {
+          "kitsu_id": "11914",
+          "title": "Eromanga-sensei",
+          "score": 0.8,
+          "chain_length": 1,
+          "sum_chain": 12
+        }
+      ],
+      "reason": "ambiguous_match"
+    },
+    {
+      "slug": "fairy-tail",
+      "url": "https://www.animefillerlist.com/shows/fairy-tail",
+      "candidates": [
+        {
+          "kitsu_id": "4676",
+          "title": "Fairy Tail",
+          "score": 1.0,
+          "chain_length": 3,
+          "sum_chain": 328
+        },
+        {
+          "kitsu_id": "8203",
+          "title": "Fairy Tail (2014)",
+          "score": 1.0,
+          "chain_length": 3,
+          "sum_chain": 328
+        },
+        {
+          "kitsu_id": "13658",
+          "title": "Fairy Tail: Final Series",
+          "score": 1.0,
+          "chain_length": 3,
+          "sum_chain": 328
+        }
+      ],
+      "reason": "ambiguous_match"
+    },
+    {
+      "slug": "lupin-third-part-i",
+      "url": "https://www.animefillerlist.com/shows/lupin-third-part-i",
+      "candidates": [
+        {
+          "kitsu_id": "1265",
+          "title": "Lupin III",
+          "score": 0.54,
+          "chain_length": 6,
+          "sum_chain": 300
+        },
+        {
+          "kitsu_id": "9958",
+          "title": "Lupin III (2015)",
+          "score": 0.527,
+          "chain_length": 6,
+          "sum_chain": 300
+        },
+        {
+          "kitsu_id": "1278",
+          "title": "Lupin III: Part II",
+          "score": 0.527,
+          "chain_length": 6,
+          "sum_chain": 300
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "kinnikuman",
+      "url": "https://www.animefillerlist.com/shows/kinnikuman",
+      "candidates": [
+        {
+          "kitsu_id": "2898",
+          "title": "Kinnikuman",
+          "score": 0.6,
+          "chain_length": 2,
+          "sum_chain": 183
+        },
+        {
+          "kitsu_id": "2899",
+          "title": "Kinnikuman (Movie)",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "1532",
+          "title": "Kinnikuman II Sei",
+          "score": 0.522,
+          "chain_length": 3,
+          "sum_chain": 77
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "elemental-gelade",
+      "url": "https://www.animefillerlist.com/shows/elemental-gelade",
+      "candidates": [
+        {
+          "kitsu_id": "1125",
+          "title": "Erementar Gerad",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 26
+        },
+        {
+          "kitsu_id": "8830",
+          "title": "Erementar Gerad: Aozora no Senki",
+          "score": 0.436,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "1683",
+          "title": "Seirei Tsukai",
+          "score": 0.4,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "fatekaleid-liner-prisma-illya",
+      "url": "https://www.animefillerlist.com/shows/fatekaleid-liner-prisma-illya",
+      "candidates": [
+        {
+          "kitsu_id": "7173",
+          "title": "Fate/kaleid liner Prisma\u2606Illya",
+          "score": 0.469,
+          "chain_length": 4,
+          "sum_chain": 42
+        },
+        {
+          "kitsu_id": "45068",
+          "title": "Fate/kaleid liner Prisma\u2606Illya (Zoku-hen)",
+          "score": 0.438,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "42223",
+          "title": "Fate/kaleid liner Prisma\u2606Illya: Prisma\u2606Phantasm",
+          "score": 0.438,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "low_confidence"
+    },
+    {
+      "slug": "fatestay-night",
+      "url": "https://www.animefillerlist.com/shows/fatestay-night",
+      "candidates": [
+        {
+          "kitsu_id": "323",
+          "title": "Fate/stay night",
+          "score": 0.814,
+          "chain_length": 1,
+          "sum_chain": 24
+        },
+        {
+          "kitsu_id": "44507",
+          "title": "Yoru wa Honoka",
+          "score": 0.429,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "12215",
+          "title": "Fr/day Night",
+          "score": 0.415,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "low_confidence"
+    },
+    {
+      "slug": "fatestay-night-unlimited-blade-works",
+      "url": "https://www.animefillerlist.com/shows/fatestay-night-unlimited-blade-works",
+      "candidates": [
+        {
+          "kitsu_id": "4788",
+          "title": "Fate/stay night Movie: Unlimited Blade Works",
+          "score": 0.526,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "7882",
+          "title": "Fate/stay night: Unlimited Blade Works",
+          "score": 0.526,
+          "chain_length": 2,
+          "sum_chain": 25
+        },
+        {
+          "kitsu_id": "10052",
+          "title": "Fate/stay night: Unlimited Blade Works 2nd Season",
+          "score": 0.526,
+          "chain_length": 2,
+          "sum_chain": 25
+        }
+      ],
+      "reason": "low_confidence"
+    },
+    {
+      "slug": "fate-zero",
+      "url": "https://www.animefillerlist.com/shows/fate-zero",
+      "candidates": [
+        {
+          "kitsu_id": "6028",
+          "title": "Fate/Zero",
+          "score": 1.0,
+          "chain_length": 2,
+          "sum_chain": 25
+        },
+        {
+          "kitsu_id": "7658",
+          "title": "Fate/Zero 2nd Season",
+          "score": 1.0,
+          "chain_length": 2,
+          "sum_chain": 25
+        },
+        {
+          "kitsu_id": "2795",
+          "title": "F-Zero: Falcon Densetsu",
+          "score": 0.48,
+          "chain_length": 1,
+          "sum_chain": 51
+        }
+      ],
+      "reason": "ambiguous_match"
+    },
+    {
+      "slug": "fire-force",
+      "url": "https://www.animefillerlist.com/shows/fire-force",
+      "candidates": [
+        {
+          "kitsu_id": "42068",
+          "title": "Enen no Shouboutai",
+          "score": 0.6,
+          "chain_length": 4,
+          "sum_chain": 73
+        },
+        {
+          "kitsu_id": "42909",
+          "title": "Enen no Shouboutai: Ni no Shou",
+          "score": 0.6,
+          "chain_length": 4,
+          "sum_chain": 73
+        },
+        {
+          "kitsu_id": "49016",
+          "title": "Enen no Shouboutai: San no Shou Part 2",
+          "score": 0.6,
+          "chain_length": 4,
+          "sum_chain": 73
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "fist-of-the-blue-sky",
+      "url": "https://www.animefillerlist.com/shows/fist-of-the-blue-sky",
+      "candidates": [
+        {
+          "kitsu_id": "1382",
+          "title": "Souten no Ken",
+          "score": 0.6,
+          "chain_length": 3,
+          "sum_chain": 46
+        },
+        {
+          "kitsu_id": "3308",
+          "title": "Souten no Ken Specials",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 4
+        },
+        {
+          "kitsu_id": "55",
+          "title": "Soukyuu no Fafner: Dead Aggressor",
+          "score": 0.486,
+          "chain_length": 3,
+          "sum_chain": 51
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "fist-of-the-blue-sky-regenesis",
+      "url": "https://www.animefillerlist.com/shows/fist-of-the-blue-sky-regenesis",
+      "candidates": [
+        {
+          "kitsu_id": "13983",
+          "title": "Souten no Ken: Regenesis",
+          "score": 0.6,
+          "chain_length": 3,
+          "sum_chain": 46
+        },
+        {
+          "kitsu_id": "41953",
+          "title": "Souten no Ken: Regenesis 2nd Season",
+          "score": 0.6,
+          "chain_length": 3,
+          "sum_chain": 46
+        },
+        {
+          "kitsu_id": "1382",
+          "title": "Souten no Ken",
+          "score": 0.48,
+          "chain_length": 3,
+          "sum_chain": 46
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "hokuto-no-ken",
+      "url": "https://www.animefillerlist.com/shows/hokuto-no-ken",
+      "candidates": [
+        {
+          "kitsu_id": "857",
+          "title": "Hokuto no Ken",
+          "score": 1.0,
+          "chain_length": 2,
+          "sum_chain": 152
+        },
+        {
+          "kitsu_id": "1210",
+          "title": "Hokuto no Ken 2",
+          "score": 0.957,
+          "chain_length": 2,
+          "sum_chain": 152
+        },
+        {
+          "kitsu_id": "47934",
+          "title": "Hokuto no Ken: Fist of the North Star",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 12
+        }
+      ],
+      "reason": "ambiguous_match"
+    },
+    {
+      "slug": "shokugeki-no-soma",
+      "url": "https://www.animefillerlist.com/shows/shokugeki-no-soma",
+      "candidates": [
+        {
+          "kitsu_id": "9967",
+          "title": "Shokugeki no Souma",
+          "score": 1.0,
+          "chain_length": 6,
+          "sum_chain": 86
+        },
+        {
+          "kitsu_id": "11612",
+          "title": "Shokugeki no Souma: Ni no Sara",
+          "score": 0.967,
+          "chain_length": 6,
+          "sum_chain": 86
+        },
+        {
+          "kitsu_id": "13581",
+          "title": "Shokugeki no Souma: San no Sara",
+          "score": 0.967,
+          "chain_length": 6,
+          "sum_chain": 86
+        }
+      ],
+      "reason": "ambiguous_match"
+    },
+    {
+      "slug": "bakemonogatari",
+      "url": "https://www.animefillerlist.com/shows/bakemonogatari",
+      "candidates": [
+        {
+          "kitsu_id": "3919",
+          "title": "Bakemonogatari",
+          "score": 0.6,
+          "chain_length": 6,
+          "sum_chain": 85
+        },
+        {
+          "kitsu_id": "4800",
+          "title": "Bakemonogatari Recap",
+          "score": 0.542,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "45896",
+          "title": "Manga \"Bakemonogatari\" Shaft Seisaku Tokubetsu PV",
+          "score": 0.542,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "boruto-naruto-next-generations-manga-canon",
+      "url": "https://www.animefillerlist.com/shows/boruto-naruto-next-generations-manga-canon",
+      "candidates": [
+        {
+          "kitsu_id": "13051",
+          "title": "Boruto: Naruto Next Generations",
+          "score": 0.5,
+          "chain_length": 1,
+          "sum_chain": 293
+        },
+        {
+          "kitsu_id": "47181",
+          "title": "Boruto: Naruto Next Generations Part 2",
+          "score": 0.474,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "40971",
+          "title": "Kamiusagi Rope x Boruto: Naruto Next Generations",
+          "score": 0.458,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "low_confidence"
+    },
+    {
+      "slug": "fruits-basket-2019",
+      "url": "https://www.animefillerlist.com/shows/fruits-basket-2019",
+      "candidates": [
+        {
+          "kitsu_id": "41995",
+          "title": "Fruits Basket 1st Season",
+          "score": 1.0,
+          "chain_length": 3,
+          "sum_chain": 63
+        },
+        {
+          "kitsu_id": "42554",
+          "title": "Fruits Basket 2nd Season",
+          "score": 0.968,
+          "chain_length": 3,
+          "sum_chain": 63
+        },
+        {
+          "kitsu_id": "43578",
+          "title": "Fruits Basket: The Final",
+          "score": 0.86,
+          "chain_length": 3,
+          "sum_chain": 63
+        }
+      ],
+      "reason": "ambiguous_match"
+    },
+    {
+      "slug": "full-metal-panic",
+      "url": "https://www.animefillerlist.com/shows/full-metal-panic",
+      "candidates": [
+        {
+          "kitsu_id": "51",
+          "title": "Full Metal Panic!",
+          "score": 0.6,
+          "chain_length": 4,
+          "sum_chain": 61
+        },
+        {
+          "kitsu_id": "11460",
+          "title": "Full Metal Panic! Invisible Victory",
+          "score": 0.549,
+          "chain_length": 4,
+          "sum_chain": 61
+        },
+        {
+          "kitsu_id": "53",
+          "title": "Full Metal Panic! The Second Raid",
+          "score": 0.533,
+          "chain_length": 4,
+          "sum_chain": 61
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "pok%C3%A9mon-sun-and-moon",
+      "url": "https://www.animefillerlist.com/shows/pok%C3%A9mon-sun-and-moon",
+      "candidates": [
+        {
+          "kitsu_id": "12533",
+          "title": "Pokemon Sun & Moon",
+          "score": 0.392,
+          "chain_length": 12,
+          "sum_chain": 1355
+        },
+        {
+          "kitsu_id": "49218",
+          "title": "Dan Yuan Meng Changjiu",
+          "score": 0.346,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "43537",
+          "title": "Ai no Utagoe wo Kikasete",
+          "score": 0.343,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "low_confidence"
+    },
+    {
+      "slug": "pok%C3%A9mon-black-and-white",
+      "url": "https://www.animefillerlist.com/shows/pok%C3%A9mon-black-and-white",
+      "candidates": [
+        {
+          "kitsu_id": "5605",
+          "title": "Pokemon Best Wishes!",
+          "score": 0.447,
+          "chain_length": 12,
+          "sum_chain": 1355
+        },
+        {
+          "kitsu_id": "13996",
+          "title": "Heibai Wushuang 2nd Season",
+          "score": 0.4,
+          "chain_length": 1,
+          "sum_chain": 12
+        },
+        {
+          "kitsu_id": "44781",
+          "title": "Heibai Wushuang 3rd Season",
+          "score": 0.4,
+          "chain_length": 1,
+          "sum_chain": 12
+        }
+      ],
+      "reason": "low_confidence"
+    },
+    {
+      "slug": "pok%C3%A9mon-x-and-y",
+      "url": "https://www.animefillerlist.com/shows/pok%C3%A9mon-x-and-y",
+      "candidates": [
+        {
+          "kitsu_id": "8447",
+          "title": "Pokemon XY SP: Road to Kalos",
+          "score": 0.332,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "11607",
+          "title": "Ainone",
+          "score": 0.33,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "45858",
+          "title": "A Ripple in Time",
+          "score": 0.327,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "low_confidence"
+    },
+    {
+      "slug": "gachiakuta",
+      "url": "https://www.animefillerlist.com/shows/gachiakuta",
+      "candidates": [
+        {
+          "kitsu_id": "48946",
+          "title": "Gachiakuta",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 24
+        },
+        {
+          "kitsu_id": "50407",
+          "title": "Gachiakuta 2nd Season",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 12
+        },
+        {
+          "kitsu_id": "46997",
+          "title": "ChikuTaku",
+          "score": 0.442,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "gantz",
+      "url": "https://www.animefillerlist.com/shows/gantz",
+      "candidates": [
+        {
+          "kitsu_id": "351",
+          "title": "Gantz",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 13
+        },
+        {
+          "kitsu_id": "362",
+          "title": "Gantz 2nd Stage",
+          "score": 0.5,
+          "chain_length": 1,
+          "sum_chain": 13
+        },
+        {
+          "kitsu_id": "11498",
+          "title": "Gantz:O",
+          "score": 0.5,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "ghost-shell-arise",
+      "url": "https://www.animefillerlist.com/shows/ghost-shell-arise",
+      "candidates": [
+        {
+          "kitsu_id": "10229",
+          "title": "Koukaku Kidoutai Arise: Alternative Architecture",
+          "score": 0.898,
+          "chain_length": 1,
+          "sum_chain": 10
+        },
+        {
+          "kitsu_id": "42861",
+          "title": "Her Ghost Friend: Houkago no Thesaurus",
+          "score": 0.436,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "8247",
+          "title": "Koukaku Kidoutai Nyuumon Arise",
+          "score": 0.416,
+          "chain_length": 1,
+          "sum_chain": 26
+        }
+      ],
+      "reason": "low_confidence"
+    },
+    {
+      "slug": "ghost-shell-stand-alone-complex",
+      "url": "https://www.animefillerlist.com/shows/ghost-shell-stand-alone-complex",
+      "candidates": [
+        {
+          "kitsu_id": "429",
+          "title": "Koukaku Kidoutai: Stand Alone Complex",
+          "score": 0.539,
+          "chain_length": 4,
+          "sum_chain": 76
+        },
+        {
+          "kitsu_id": "42036",
+          "title": "Koukaku Kidoutai: SAC_2045",
+          "score": 0.503,
+          "chain_length": 4,
+          "sum_chain": 76
+        },
+        {
+          "kitsu_id": "45150",
+          "title": "Koukaku Kidoutai: SAC_2045 - Jizoku Kanou Sensou",
+          "score": 0.503,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "low_confidence"
+    },
+    {
+      "slug": "devilman-birth",
+      "url": "https://www.animefillerlist.com/shows/devilman-birth",
+      "candidates": [
+        {
+          "kitsu_id": "2133",
+          "title": "Devilman: Tanjou-hen",
+          "score": 0.525,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "2040",
+          "title": "Devilman",
+          "score": 0.436,
+          "chain_length": 1,
+          "sum_chain": 39
+        },
+        {
+          "kitsu_id": "2134",
+          "title": "Devilman: Youchou Sirene-hen",
+          "score": 0.436,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "low_confidence"
+    },
+    {
+      "slug": "gintama",
+      "url": "https://www.animefillerlist.com/shows/gintama",
+      "candidates": [
+        {
+          "kitsu_id": "818",
+          "title": "Gintama",
+          "score": 0.6,
+          "chain_length": 6,
+          "sum_chain": 342
+        },
+        {
+          "kitsu_id": "5971",
+          "title": "Gintama'",
+          "score": 0.6,
+          "chain_length": 6,
+          "sum_chain": 342
+        },
+        {
+          "kitsu_id": "8627",
+          "title": "Gintama': Futon ni Haitte kara Buki Nokoshi ni Kizuite Neru ni Nerenai Toki mo Aru",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "seirei-tsukai-no-blade-dance",
+      "url": "https://www.animefillerlist.com/shows/seirei-tsukai-no-blade-dance",
+      "candidates": [
+        {
+          "kitsu_id": "7878",
+          "title": "Seireitsukai no Blade Dance",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 12
+        },
+        {
+          "kitsu_id": "8662",
+          "title": "Seireitsukai no Blade Dance Specials",
+          "score": 0.517,
+          "chain_length": 1,
+          "sum_chain": 6
+        },
+        {
+          "kitsu_id": "45350",
+          "title": "Seiken Gakuin no Makentsukai",
+          "score": 0.4,
+          "chain_length": 1,
+          "sum_chain": 12
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "girlfriend-girlfriend",
+      "url": "https://www.animefillerlist.com/shows/girlfriend-girlfriend",
+      "candidates": [
+        {
+          "kitsu_id": "44165",
+          "title": "Kanojo mo Kanojo",
+          "score": 0.6,
+          "chain_length": 2,
+          "sum_chain": 24
+        },
+        {
+          "kitsu_id": "46486",
+          "title": "Kanojo mo Kanojo Season 2",
+          "score": 0.6,
+          "chain_length": 2,
+          "sum_chain": 24
+        },
+        {
+          "kitsu_id": "43028",
+          "title": "Kanojo, Okarishimasu",
+          "score": 0.442,
+          "chain_length": 5,
+          "sum_chain": 60
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "goblin-slayer",
+      "url": "https://www.animefillerlist.com/shows/goblin-slayer",
+      "candidates": [
+        {
+          "kitsu_id": "40597",
+          "title": "Goblin Slayer",
+          "score": 0.6,
+          "chain_length": 2,
+          "sum_chain": 24
+        },
+        {
+          "kitsu_id": "44010",
+          "title": "Goblin Slayer II",
+          "score": 0.557,
+          "chain_length": 2,
+          "sum_chain": 24
+        },
+        {
+          "kitsu_id": "42023",
+          "title": "Goblin Slayer: Adventure Sheet",
+          "score": 0.487,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "golden-kamuy",
+      "url": "https://www.animefillerlist.com/shows/golden-kamuy",
+      "candidates": [
+        {
+          "kitsu_id": "13689",
+          "title": "Golden Kamuy",
+          "score": 0.6,
+          "chain_length": 5,
+          "sum_chain": 62
+        },
+        {
+          "kitsu_id": "41442",
+          "title": "Golden Kamuy 2nd Season",
+          "score": 0.6,
+          "chain_length": 5,
+          "sum_chain": 62
+        },
+        {
+          "kitsu_id": "42435",
+          "title": "Golden Kamuy 3rd Season",
+          "score": 0.6,
+          "chain_length": 5,
+          "sum_chain": 62
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "haikyuu",
+      "url": "https://www.animefillerlist.com/shows/haikyuu",
+      "candidates": [
+        {
+          "kitsu_id": "8133",
+          "title": "Haikyuu!!",
+          "score": 0.6,
+          "chain_length": 5,
+          "sum_chain": 85
+        },
+        {
+          "kitsu_id": "11935",
+          "title": "Haikyuu!! Karasuno Koukou vs. Shiratorizawa Gakuen Koukou",
+          "score": 0.56,
+          "chain_length": 5,
+          "sum_chain": 85
+        },
+        {
+          "kitsu_id": "10076",
+          "title": "Haikyuu!! Second Season",
+          "score": 0.56,
+          "chain_length": 5,
+          "sum_chain": 85
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "hajime-no-ippo-mashiba-vs-kimura-execution",
+      "url": "https://www.animefillerlist.com/shows/hajime-no-ippo-mashiba-vs-kimura-execution",
+      "candidates": [
+        {
+          "kitsu_id": "240",
+          "title": "Hajime no Ippo: Mashiba vs. Kimura",
+          "score": 0.919,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "6660",
+          "title": "Hajime no Ippo: Boxer no Kobushi",
+          "score": 0.795,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "5307",
+          "title": "Crayon Shin-chan Movie 01: Action Kamen vs. Haigure Maou",
+          "score": 0.745,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "ambiguous_match"
+    },
+    {
+      "slug": "fighting-spirit",
+      "url": "https://www.animefillerlist.com/shows/fighting-spirit",
+      "candidates": [
+        {
+          "kitsu_id": "238",
+          "title": "Hajime no Ippo",
+          "score": 0.6,
+          "chain_length": 3,
+          "sum_chain": 126
+        },
+        {
+          "kitsu_id": "2360",
+          "title": "Shinreigari",
+          "score": 0.497,
+          "chain_length": 1,
+          "sum_chain": 22
+        },
+        {
+          "kitsu_id": "7855",
+          "title": "Hajime no Ippo: Rising",
+          "score": 0.486,
+          "chain_length": 3,
+          "sum_chain": 126
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "hayate-combat-butler",
+      "url": "https://www.animefillerlist.com/shows/hayate-combat-butler",
+      "candidates": [
+        {
+          "kitsu_id": "1825",
+          "title": "Hayate no Gotoku!",
+          "score": 0.545,
+          "chain_length": 4,
+          "sum_chain": 101
+        },
+        {
+          "kitsu_id": "3514",
+          "title": "Hayate no Gotoku!!",
+          "score": 0.545,
+          "chain_length": 4,
+          "sum_chain": 101
+        },
+        {
+          "kitsu_id": "8451",
+          "title": "Hayate no Gotoku! OVA",
+          "score": 0.5,
+          "chain_length": 1,
+          "sum_chain": 3
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "heavens-lost-property",
+      "url": "https://www.animefillerlist.com/shows/heavens-lost-property",
+      "candidates": [
+        {
+          "kitsu_id": "4363",
+          "title": "Sora no Otoshimono",
+          "score": 0.558,
+          "chain_length": 2,
+          "sum_chain": 25
+        },
+        {
+          "kitsu_id": "6812",
+          "title": "Sora no Otoshimono Final: Eternal My Master",
+          "score": 0.533,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "5323",
+          "title": "Sora no Otoshimono Forte",
+          "score": 0.533,
+          "chain_length": 2,
+          "sum_chain": 25
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "hell-girl",
+      "url": "https://www.animefillerlist.com/shows/hell-girl",
+      "candidates": [
+        {
+          "kitsu_id": "203",
+          "title": "Jigoku Shoujo",
+          "score": 0.6,
+          "chain_length": 4,
+          "sum_chain": 84
+        },
+        {
+          "kitsu_id": "1434",
+          "title": "Jigoku Shoujo Futakomori",
+          "score": 0.54,
+          "chain_length": 4,
+          "sum_chain": 84
+        },
+        {
+          "kitsu_id": "3210",
+          "title": "Jigoku Shoujo Mitsuganae",
+          "score": 0.54,
+          "chain_length": 4,
+          "sum_chain": 84
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "hell%E2%80%99s-paradise",
+      "url": "https://www.animefillerlist.com/shows/hell%E2%80%99s-paradise",
+      "candidates": [
+        {
+          "kitsu_id": "44012",
+          "title": "Jigokuraku",
+          "score": 0.411,
+          "chain_length": 2,
+          "sum_chain": 25
+        },
+        {
+          "kitsu_id": "47679",
+          "title": "Jigokuraku 2nd Season",
+          "score": 0.383,
+          "chain_length": 2,
+          "sum_chain": 25
+        },
+        {
+          "kitsu_id": "2490",
+          "title": "1+2=Paradise",
+          "score": 0.377,
+          "chain_length": 1,
+          "sum_chain": 2
+        }
+      ],
+      "reason": "low_confidence"
+    },
+    {
+      "slug": "high-school-dxd",
+      "url": "https://www.animefillerlist.com/shows/high-school-dxd",
+      "candidates": [
+        {
+          "kitsu_id": "6550",
+          "title": "High School DxD",
+          "score": 0.6,
+          "chain_length": 4,
+          "sum_chain": 48
+        },
+        {
+          "kitsu_id": "7258",
+          "title": "High School DxD New",
+          "score": 0.562,
+          "chain_length": 4,
+          "sum_chain": 48
+        },
+        {
+          "kitsu_id": "8514",
+          "title": "High School DxD BorN",
+          "score": 0.542,
+          "chain_length": 4,
+          "sum_chain": 48
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "highschoool-dead",
+      "url": "https://www.animefillerlist.com/shows/highschoool-dead",
+      "candidates": [
+        {
+          "kitsu_id": "6550",
+          "title": "High School DxD",
+          "score": 0.52,
+          "chain_length": 4,
+          "sum_chain": 48
+        },
+        {
+          "kitsu_id": "8514",
+          "title": "High School DxD BorN",
+          "score": 0.487,
+          "chain_length": 4,
+          "sum_chain": 48
+        },
+        {
+          "kitsu_id": "7258",
+          "title": "High School DxD New",
+          "score": 0.487,
+          "chain_length": 4,
+          "sum_chain": 48
+        }
+      ],
+      "reason": "low_confidence"
+    },
+    {
+      "slug": "when-they-cry",
+      "url": "https://www.animefillerlist.com/shows/when-they-cry",
+      "candidates": [
+        {
+          "kitsu_id": "831",
+          "title": "Higurashi no Naku Koro ni",
+          "score": 0.6,
+          "chain_length": 3,
+          "sum_chain": 55
+        },
+        {
+          "kitsu_id": "42935",
+          "title": "Higurashi no Naku Koro ni Gou",
+          "score": 0.6,
+          "chain_length": 2,
+          "sum_chain": 39
+        },
+        {
+          "kitsu_id": "1699",
+          "title": "Higurashi no Naku Koro ni Kai",
+          "score": 0.557,
+          "chain_length": 3,
+          "sum_chain": 55
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "hunter-x-hunter-2011-films",
+      "url": "https://www.animefillerlist.com/shows/hunter-x-hunter-2011-films",
+      "candidates": [
+        {
+          "kitsu_id": "6448",
+          "title": "Hunter x Hunter (2011)",
+          "score": 0.522,
+          "chain_length": 1,
+          "sum_chain": 148
+        },
+        {
+          "kitsu_id": "118",
+          "title": "Hunter x Hunter: Greed Island Final",
+          "score": 0.447,
+          "chain_length": 4,
+          "sum_chain": 92
+        },
+        {
+          "kitsu_id": "115",
+          "title": "Hunter x Hunter",
+          "score": 0.443,
+          "chain_length": 4,
+          "sum_chain": 92
+        }
+      ],
+      "reason": "low_confidence"
+    },
+    {
+      "slug": "hunter-x-hunter-1999",
+      "url": "https://www.animefillerlist.com/shows/hunter-x-hunter-1999",
+      "candidates": [
+        {
+          "kitsu_id": "115",
+          "title": "Hunter x Hunter",
+          "score": 1.0,
+          "chain_length": 4,
+          "sum_chain": 92
+        },
+        {
+          "kitsu_id": "116",
+          "title": "Hunter x Hunter: Original Video Animation",
+          "score": 0.898,
+          "chain_length": 4,
+          "sum_chain": 92
+        },
+        {
+          "kitsu_id": "117",
+          "title": "Hunter x Hunter: Greed Island",
+          "score": 0.868,
+          "chain_length": 4,
+          "sum_chain": 92
+        }
+      ],
+      "reason": "ambiguous_match"
+    },
+    {
+      "slug": "initial-d",
+      "url": "https://www.animefillerlist.com/shows/initial-d",
+      "candidates": [
+        {
+          "kitsu_id": "162",
+          "title": "Initial D First Stage",
+          "score": 0.6,
+          "chain_length": 7,
+          "sum_chain": 83
+        },
+        {
+          "kitsu_id": "6799",
+          "title": "Initial D: Project D to the Next Stage - Project D e Mukete",
+          "score": 0.491,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "7204",
+          "title": "Initial D Fifth Stage",
+          "score": 0.467,
+          "chain_length": 7,
+          "sum_chain": 83
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "it-wrong-try-pick-girls-dungeon",
+      "url": "https://www.animefillerlist.com/shows/it-wrong-try-pick-girls-dungeon",
+      "candidates": [
+        {
+          "kitsu_id": "9962",
+          "title": "Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka",
+          "score": 0.471,
+          "chain_length": 6,
+          "sum_chain": 74
+        },
+        {
+          "kitsu_id": "42584",
+          "title": "Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka II OVA",
+          "score": 0.471,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "11851",
+          "title": "Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka OVA",
+          "score": 0.471,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "low_confidence"
+    },
+    {
+      "slug": "it-wrong-try-pick-girls-dungeon-side-sword-oratoria",
+      "url": "https://www.animefillerlist.com/shows/it-wrong-try-pick-girls-dungeon-side-sword-oratoria",
+      "candidates": [
+        {
+          "kitsu_id": "11902",
+          "title": "Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka Gaiden: Sword Oratoria",
+          "score": 0.886,
+          "chain_length": 1,
+          "sum_chain": 12
+        },
+        {
+          "kitsu_id": "11851",
+          "title": "Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka OVA",
+          "score": 0.431,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "9962",
+          "title": "Dungeon ni Deai wo Motomeru no wa Machigatteiru Darou ka",
+          "score": 0.424,
+          "chain_length": 6,
+          "sum_chain": 74
+        }
+      ],
+      "reason": "low_confidence"
+    },
+    {
+      "slug": "jojos-bizarre-adventure-tv",
+      "url": "https://www.animefillerlist.com/shows/jojos-bizarre-adventure-tv",
+      "candidates": [
+        {
+          "kitsu_id": "7158",
+          "title": "JoJo no Kimyou na Bouken (TV)",
+          "score": 0.589,
+          "chain_length": 9,
+          "sum_chain": 202
+        },
+        {
+          "kitsu_id": "610",
+          "title": "JoJo no Kimyou na Bouken",
+          "score": 0.552,
+          "chain_length": 2,
+          "sum_chain": 13
+        },
+        {
+          "kitsu_id": "7730",
+          "title": "JoJo no Kimyou na Bouken: Adventure",
+          "score": 0.552,
+          "chain_length": 2,
+          "sum_chain": 13
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "jojos-biarre-adenture-ova",
+      "url": "https://www.animefillerlist.com/shows/jojos-biarre-adenture-ova",
+      "candidates": [
+        {
+          "kitsu_id": "7730",
+          "title": "JoJo no Kimyou na Bouken: Adventure",
+          "score": 0.943,
+          "chain_length": 2,
+          "sum_chain": 13
+        },
+        {
+          "kitsu_id": "610",
+          "title": "JoJo no Kimyou na Bouken",
+          "score": 0.924,
+          "chain_length": 2,
+          "sum_chain": 13
+        },
+        {
+          "kitsu_id": "7158",
+          "title": "JoJo no Kimyou na Bouken (TV)",
+          "score": 0.531,
+          "chain_length": 9,
+          "sum_chain": 202
+        }
+      ],
+      "reason": "ambiguous_match"
+    },
+    {
+      "slug": "jujutsu-kaisen",
+      "url": "https://www.animefillerlist.com/shows/jujutsu-kaisen",
+      "candidates": [
+        {
+          "kitsu_id": "42765",
+          "title": "Jujutsu Kaisen",
+          "score": 0.6,
+          "chain_length": 3,
+          "sum_chain": 59
+        },
+        {
+          "kitsu_id": "45857",
+          "title": "Jujutsu Kaisen 2nd Season",
+          "score": 0.6,
+          "chain_length": 3,
+          "sum_chain": 59
+        },
+        {
+          "kitsu_id": "43748",
+          "title": "Jujutsu Kaisen Official PVs",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 3
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "jujutsu-kaisen-0-movie",
+      "url": "https://www.animefillerlist.com/shows/jujutsu-kaisen-0-movie",
+      "candidates": [
+        {
+          "kitsu_id": "44212",
+          "title": "Jujutsu Kaisen 0 Movie",
+          "score": 1.0,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "49148",
+          "title": "Jujutsu Kaisen: Kaigyoku/Gyokusetsu",
+          "score": 0.867,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "43748",
+          "title": "Jujutsu Kaisen Official PVs",
+          "score": 0.492,
+          "chain_length": 1,
+          "sum_chain": 3
+        }
+      ],
+      "reason": "ambiguous_match"
+    },
+    {
+      "slug": "k",
+      "url": "https://www.animefillerlist.com/shows/k",
+      "candidates": [
+        {
+          "kitsu_id": "7125",
+          "title": "K",
+          "score": 1.0,
+          "chain_length": 2,
+          "sum_chain": 26
+        },
+        {
+          "kitsu_id": "9964",
+          "title": "K: Return of Kings",
+          "score": 1.0,
+          "chain_length": 2,
+          "sum_chain": 26
+        },
+        {
+          "kitsu_id": "7546",
+          "title": "K: Missing Kings",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "ambiguous_match"
+    },
+    {
+      "slug": "k-seven-stories",
+      "url": "https://www.animefillerlist.com/shows/k-seven-stories",
+      "candidates": [
+        {
+          "kitsu_id": "41773",
+          "title": "K: Seven Stories - The Idol K",
+          "score": 0.874,
+          "chain_length": 1,
+          "sum_chain": 6
+        },
+        {
+          "kitsu_id": "12116",
+          "title": "K: Seven Stories Movie 1 - R:B - Blaze",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "2164",
+          "title": "Ai Monogatari: 9 Love Stories",
+          "score": 0.455,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "low_confidence"
+    },
+    {
+      "slug": "kaguya-sama-love-war",
+      "url": "https://www.animefillerlist.com/shows/kaguya-sama-love-war",
+      "candidates": [
+        {
+          "kitsu_id": "41373",
+          "title": "Kaguya-sama wa Kokurasetai: Tensai-tachi no Renai Zunousen",
+          "score": 0.558,
+          "chain_length": 3,
+          "sum_chain": 37
+        },
+        {
+          "kitsu_id": "42632",
+          "title": "Kaguya-sama wa Kokurasetai? Tensai-tachi no Renai Zunousen",
+          "score": 0.558,
+          "chain_length": 3,
+          "sum_chain": 37
+        },
+        {
+          "kitsu_id": "43691",
+          "title": "Kaguya-sama wa Kokurasetai: Ultra Romantic",
+          "score": 0.533,
+          "chain_length": 3,
+          "sum_chain": 37
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "kaguya-sama-love-war-ovas",
+      "url": "https://www.animefillerlist.com/shows/kaguya-sama-love-war-ovas",
+      "candidates": [
+        {
+          "kitsu_id": "43731",
+          "title": "Kaguya-sama wa Kokurasetai? Tensai-tachi no Renai Zunousen OVA",
+          "score": 0.554,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "50446",
+          "title": "Kaguya-sama wa Kokurasetai Movie",
+          "score": 0.511,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "46206",
+          "title": "Kaguya-sama wa Kokurasetai: First Kiss wa Owaranai",
+          "score": 0.511,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "kaiju-no8",
+      "url": "https://www.animefillerlist.com/shows/kaiju-no8",
+      "candidates": [
+        {
+          "kitsu_id": "46300",
+          "title": "Kaijuu 8-gou",
+          "score": 0.505,
+          "chain_length": 2,
+          "sum_chain": 23
+        },
+        {
+          "kitsu_id": "48994",
+          "title": "Kaijuu 8-gou 2nd Season",
+          "score": 0.505,
+          "chain_length": 2,
+          "sum_chain": 23
+        },
+        {
+          "kitsu_id": "50400",
+          "title": "Kaijuu 8-gou: Kanketsu-hen",
+          "score": 0.505,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "low_confidence"
+    },
+    {
+      "slug": "kamisama-kiss",
+      "url": "https://www.animefillerlist.com/shows/kamisama-kiss",
+      "candidates": [
+        {
+          "kitsu_id": "7157",
+          "title": "Kamisama Hajimemashita",
+          "score": 0.6,
+          "chain_length": 2,
+          "sum_chain": 25
+        },
+        {
+          "kitsu_id": "8716",
+          "title": "Kamisama Hajimemashita\u25ce",
+          "score": 0.6,
+          "chain_length": 2,
+          "sum_chain": 25
+        },
+        {
+          "kitsu_id": "7901",
+          "title": "Kamisama Hajimemashita OVA",
+          "score": 0.52,
+          "chain_length": 1,
+          "sum_chain": 2
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "kill-la-kill",
+      "url": "https://www.animefillerlist.com/shows/kill-la-kill",
+      "candidates": [
+        {
+          "kitsu_id": "7712",
+          "title": "Kill la Kill",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 24
+        },
+        {
+          "kitsu_id": "8130",
+          "title": "Kill la Kill Specials",
+          "score": 0.514,
+          "chain_length": 1,
+          "sum_chain": 2
+        },
+        {
+          "kitsu_id": "46866",
+          "title": "Kira Killer",
+          "score": 0.417,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "kingdom",
+      "url": "https://www.animefillerlist.com/shows/kingdom",
+      "candidates": [
+        {
+          "kitsu_id": "6648",
+          "title": "Kingdom",
+          "score": 0.6,
+          "chain_length": 6,
+          "sum_chain": 155
+        },
+        {
+          "kitsu_id": "7680",
+          "title": "Kingdom 2nd Season",
+          "score": 0.6,
+          "chain_length": 6,
+          "sum_chain": 155
+        },
+        {
+          "kitsu_id": "43037",
+          "title": "Kingdom 3rd Season",
+          "score": 0.525,
+          "chain_length": 6,
+          "sum_chain": 155
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "kizumonogatari",
+      "url": "https://www.animefillerlist.com/shows/kizumonogatari",
+      "candidates": [
+        {
+          "kitsu_id": "11186",
+          "title": "Kuusen Madoushi Kouhosei no Kyoukan: Lecty no, Ikimonogatari",
+          "score": 0.533,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "7573",
+          "title": "Monogatari Series: Second Season",
+          "score": 0.533,
+          "chain_length": 6,
+          "sum_chain": 85
+        },
+        {
+          "kitsu_id": "11719",
+          "title": "Mimizu Monogatari",
+          "score": 0.503,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "low_confidence"
+    },
+    {
+      "slug": "komi-cant-communicate",
+      "url": "https://www.animefillerlist.com/shows/komi-cant-communicate",
+      "candidates": [
+        {
+          "kitsu_id": "44551",
+          "title": "Komi-san wa, Comyushou desu.",
+          "score": 0.958,
+          "chain_length": 2,
+          "sum_chain": 24
+        },
+        {
+          "kitsu_id": "45641",
+          "title": "Komi-san wa, Comyushou desu. 2nd Season",
+          "score": 0.958,
+          "chain_length": 2,
+          "sum_chain": 24
+        },
+        {
+          "kitsu_id": "46221",
+          "title": "Discomyu Seijin",
+          "score": 0.391,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "ambiguous_match"
+    },
+    {
+      "slug": "konosuba-gods-blessing-wonderful-world",
+      "url": "https://www.animefillerlist.com/shows/konosuba-gods-blessing-wonderful-world",
+      "candidates": [
+        {
+          "kitsu_id": "10941",
+          "title": "Kono Subarashii Sekai ni Shukufuku wo!",
+          "score": 0.522,
+          "chain_length": 3,
+          "sum_chain": 31
+        },
+        {
+          "kitsu_id": "41440",
+          "title": "Kono Subarashii Sekai ni Shukufuku wo! Movie: Kurenai Densetsu",
+          "score": 0.522,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "11937",
+          "title": "Kono Subarashii Sekai ni Shukufuku wo! 2",
+          "score": 0.51,
+          "chain_length": 3,
+          "sum_chain": 31
+        }
+      ],
+      "reason": "low_confidence"
+    },
+    {
+      "slug": "kuroko%E2%80%99s-basketball",
+      "url": "https://www.animefillerlist.com/shows/kuroko%E2%80%99s-basketball",
+      "candidates": [
+        {
+          "kitsu_id": "7545",
+          "title": "Kuroko no Basket 2nd Season",
+          "score": 0.85,
+          "chain_length": 3,
+          "sum_chain": 75
+        },
+        {
+          "kitsu_id": "8524",
+          "title": "Kuroko no Basket 3rd Season",
+          "score": 0.85,
+          "chain_length": 3,
+          "sum_chain": 75
+        },
+        {
+          "kitsu_id": "6595",
+          "title": "Kuroko no Basket",
+          "score": 0.843,
+          "chain_length": 3,
+          "sum_chain": 75
+        }
+      ],
+      "reason": "low_confidence"
+    },
+    {
+      "slug": "land-lustrous",
+      "url": "https://www.animefillerlist.com/shows/land-lustrous",
+      "candidates": [
+        {
+          "kitsu_id": "13521",
+          "title": "Houseki no Kuni",
+          "score": 0.873,
+          "chain_length": 1,
+          "sum_chain": 12
+        },
+        {
+          "kitsu_id": "8774",
+          "title": "Houseki no Kuni PV",
+          "score": 0.473,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "41004",
+          "title": "Douluo Dalu",
+          "score": 0.436,
+          "chain_length": 1,
+          "sum_chain": 26
+        }
+      ],
+      "reason": "low_confidence"
+    },
+    {
+      "slug": "madan-no-ou-vanadis-lord-marksman-and-vanadis",
+      "url": "https://www.animefillerlist.com/shows/madan-no-ou-vanadis-lord-marksman-and-vanadis",
+      "candidates": [
+        {
+          "kitsu_id": "9728",
+          "title": "Madan no Ou to Vanadis: Tigre-kun to Vanadi-chu",
+          "score": 0.858,
+          "chain_length": 1,
+          "sum_chain": 13
+        },
+        {
+          "kitsu_id": "8630",
+          "title": "Madan no Ou to Vanadis",
+          "score": 0.829,
+          "chain_length": 1,
+          "sum_chain": 13
+        },
+        {
+          "kitsu_id": "4864",
+          "title": "Madou King Granzort: Saigo no Magical Taisen",
+          "score": 0.349,
+          "chain_length": 1,
+          "sum_chain": 2
+        }
+      ],
+      "reason": "low_confidence"
+    },
+    {
+      "slug": "made-abyss",
+      "url": "https://www.animefillerlist.com/shows/made-abyss",
+      "candidates": [
+        {
+          "kitsu_id": "13273",
+          "title": "Made in Abyss",
+          "score": 0.522,
+          "chain_length": 2,
+          "sum_chain": 25
+        },
+        {
+          "kitsu_id": "47017",
+          "title": "Made in Abyss: Mezameru Shinpi",
+          "score": 0.522,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "3292",
+          "title": "Crystal Blaze",
+          "score": 0.436,
+          "chain_length": 1,
+          "sum_chain": 12
+        }
+      ],
+      "reason": "low_confidence"
+    },
+    {
+      "slug": "magi-labyrinth-magic",
+      "url": "https://www.animefillerlist.com/shows/magi-labyrinth-magic",
+      "candidates": [
+        {
+          "kitsu_id": "7129",
+          "title": "Magi: The Labyrinth of Magic",
+          "score": 0.911,
+          "chain_length": 2,
+          "sum_chain": 50
+        },
+        {
+          "kitsu_id": "7696",
+          "title": "Magi: The Kingdom of Magic",
+          "score": 0.89,
+          "chain_length": 2,
+          "sum_chain": 50
+        },
+        {
+          "kitsu_id": "1757",
+          "title": "Manie-Manie: Meikyuu Monogatari",
+          "score": 0.434,
+          "chain_length": 1,
+          "sum_chain": 3
+        }
+      ],
+      "reason": "ambiguous_match"
+    },
+    {
+      "slug": "magic-knight-rayearth",
+      "url": "https://www.animefillerlist.com/shows/magic-knight-rayearth",
+      "candidates": [
+        {
+          "kitsu_id": "399",
+          "title": "Magic Knight Rayearth",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 20
+        },
+        {
+          "kitsu_id": "49008",
+          "title": "Magic Knight Rayearth (2026)",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 12
+        },
+        {
+          "kitsu_id": "1760",
+          "title": "Rayearth",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 3
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "masamune-kuns-revenge",
+      "url": "https://www.animefillerlist.com/shows/masamune-kuns-revenge",
+      "candidates": [
+        {
+          "kitsu_id": "12267",
+          "title": "Masamune-kun no Revenge",
+          "score": 0.558,
+          "chain_length": 2,
+          "sum_chain": 24
+        },
+        {
+          "kitsu_id": "41264",
+          "title": "Masamune-kun no Revenge: Uchi no Mama ni Kagitte/Tsunade Shima, Futatabi./12-Ji wo Sugita Cinderella",
+          "score": 0.558,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "46031",
+          "title": "Masamune-kun no Revenge R",
+          "score": 0.533,
+          "chain_length": 2,
+          "sum_chain": 24
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "mashle-magic-and-muscles",
+      "url": "https://www.animefillerlist.com/shows/mashle-magic-and-muscles",
+      "candidates": [
+        {
+          "kitsu_id": "46229",
+          "title": "Mashle",
+          "score": 0.6,
+          "chain_length": 2,
+          "sum_chain": 24
+        },
+        {
+          "kitsu_id": "48903",
+          "title": "Mashle: Sanma Taisou Shinkakusha Saishuu Shiken-hen",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "47671",
+          "title": "Mashle: Shinkakusha Kouho Senbatsu Shiken-hen",
+          "score": 0.6,
+          "chain_length": 2,
+          "sum_chain": 24
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "mf-ghost",
+      "url": "https://www.animefillerlist.com/shows/mf-ghost",
+      "candidates": [
+        {
+          "kitsu_id": "45713",
+          "title": "MF Ghost",
+          "score": 0.6,
+          "chain_length": 3,
+          "sum_chain": 37
+        },
+        {
+          "kitsu_id": "48337",
+          "title": "MF Ghost 2nd Season",
+          "score": 0.6,
+          "chain_length": 3,
+          "sum_chain": 37
+        },
+        {
+          "kitsu_id": "49990",
+          "title": "Ghost",
+          "score": 0.48,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "miss-kobayashis-dragon-maid",
+      "url": "https://www.animefillerlist.com/shows/miss-kobayashis-dragon-maid",
+      "candidates": [
+        {
+          "kitsu_id": "12243",
+          "title": "Kobayashi-san Chi no Maid Dragon",
+          "score": 0.567,
+          "chain_length": 2,
+          "sum_chain": 25
+        },
+        {
+          "kitsu_id": "42149",
+          "title": "Kobayashi-san Chi no Maid Dragon S",
+          "score": 0.547,
+          "chain_length": 2,
+          "sum_chain": 25
+        },
+        {
+          "kitsu_id": "13861",
+          "title": "Kobayashi-san Chi no Maid Dragon: Valentine, Soshite Onsen! - Amari Kitai Shinaide Kudasai",
+          "score": 0.529,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "mob-psycho-100",
+      "url": "https://www.animefillerlist.com/shows/mob-psycho-100",
+      "candidates": [
+        {
+          "kitsu_id": "11578",
+          "title": "Mob Psycho 100",
+          "score": 1.0,
+          "chain_length": 3,
+          "sum_chain": 37
+        },
+        {
+          "kitsu_id": "41071",
+          "title": "Mob Psycho 100 II",
+          "score": 0.942,
+          "chain_length": 3,
+          "sum_chain": 37
+        },
+        {
+          "kitsu_id": "45338",
+          "title": "Mob Psycho 100 III",
+          "score": 0.942,
+          "chain_length": 3,
+          "sum_chain": 37
+        }
+      ],
+      "reason": "ambiguous_match"
+    },
+    {
+      "slug": "monogatari-series",
+      "url": "https://www.animefillerlist.com/shows/monogatari-series",
+      "candidates": [
+        {
+          "kitsu_id": "2067",
+          "title": "Tezuka Osamu no Kyuuyaku Seisho Monogatari: In the Beginning",
+          "score": 0.529,
+          "chain_length": 1,
+          "sum_chain": 26
+        },
+        {
+          "kitsu_id": "7573",
+          "title": "Monogatari Series: Second Season",
+          "score": 0.52,
+          "chain_length": 6,
+          "sum_chain": 85
+        },
+        {
+          "kitsu_id": "2314",
+          "title": "Perrine Monogatari",
+          "score": 0.514,
+          "chain_length": 1,
+          "sum_chain": 53
+        }
+      ],
+      "reason": "low_confidence"
+    },
+    {
+      "slug": "monogatari-series-second-season",
+      "url": "https://www.animefillerlist.com/shows/monogatari-series-second-season",
+      "candidates": [
+        {
+          "kitsu_id": "7573",
+          "title": "Monogatari Series: Second Season",
+          "score": 0.6,
+          "chain_length": 6,
+          "sum_chain": 85
+        },
+        {
+          "kitsu_id": "8032",
+          "title": "Hanamonogatari",
+          "score": 0.581,
+          "chain_length": 1,
+          "sum_chain": 5
+        },
+        {
+          "kitsu_id": "1724",
+          "title": "Saiunkoku Monogatari 2nd Season",
+          "score": 0.517,
+          "chain_length": 2,
+          "sum_chain": 78
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "my-dress-darling",
+      "url": "https://www.animefillerlist.com/shows/my-dress-darling",
+      "candidates": [
+        {
+          "kitsu_id": "44382",
+          "title": "Sono Bisque Doll wa Koi wo Suru",
+          "score": 0.549,
+          "chain_length": 2,
+          "sum_chain": 24
+        },
+        {
+          "kitsu_id": "46492",
+          "title": "Sono Bisque Doll wa Koi wo Suru Season 2",
+          "score": 0.549,
+          "chain_length": 2,
+          "sum_chain": 24
+        },
+        {
+          "kitsu_id": "42891",
+          "title": "Yumemi no E",
+          "score": 0.377,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "my-hero-academia",
+      "url": "https://www.animefillerlist.com/shows/my-hero-academia",
+      "candidates": [
+        {
+          "kitsu_id": "11469",
+          "title": "Boku no Hero Academia",
+          "score": 1.0,
+          "chain_length": 8,
+          "sum_chain": 170
+        },
+        {
+          "kitsu_id": "12268",
+          "title": "Boku no Hero Academia 2nd Season",
+          "score": 1.0,
+          "chain_length": 8,
+          "sum_chain": 170
+        },
+        {
+          "kitsu_id": "13881",
+          "title": "Boku no Hero Academia 3rd Season",
+          "score": 1.0,
+          "chain_length": 8,
+          "sum_chain": 170
+        }
+      ],
+      "reason": "ambiguous_match"
+    },
+    {
+      "slug": "my-hero-academia-movies",
+      "url": "https://www.animefillerlist.com/shows/my-hero-academia-movies",
+      "candidates": [
+        {
+          "kitsu_id": "44209",
+          "title": "Boku no Hero Academia the Movie 3: World Heroes' Mission",
+          "score": 0.562,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "47844",
+          "title": "Boku no Hero Academia the Movie 4: You're Next",
+          "score": 0.562,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "48700",
+          "title": "Boku no Hero Academia: Memories",
+          "score": 0.55,
+          "chain_length": 1,
+          "sum_chain": 4
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "pok%C3%A9mon-series-xyz",
+      "url": "https://www.animefillerlist.com/shows/pok%C3%A9mon-series-xyz",
+      "candidates": [
+        {
+          "kitsu_id": "11367",
+          "title": "Pokemon XY&Z",
+          "score": 0.4,
+          "chain_length": 12,
+          "sum_chain": 1355
+        },
+        {
+          "kitsu_id": "10304",
+          "title": "Pinky Wakuwaku Tabi Stroll",
+          "score": 0.371,
+          "chain_length": 1,
+          "sum_chain": 7
+        },
+        {
+          "kitsu_id": "7850",
+          "title": "Pokemon XY",
+          "score": 0.371,
+          "chain_length": 12,
+          "sum_chain": 1355
+        }
+      ],
+      "reason": "low_confidence"
+    },
+    {
+      "slug": "my-hero-academia-vigilantes",
+      "url": "https://www.animefillerlist.com/shows/my-hero-academia-vigilantes",
+      "candidates": [
+        {
+          "kitsu_id": "49435",
+          "title": "Vigilante: Boku no Hero Academia Illegals",
+          "score": 0.6,
+          "chain_length": 2,
+          "sum_chain": 26
+        },
+        {
+          "kitsu_id": "50007",
+          "title": "Vigilante: Boku no Hero Academia Illegals 2nd Season",
+          "score": 0.6,
+          "chain_length": 2,
+          "sum_chain": 26
+        },
+        {
+          "kitsu_id": "12511",
+          "title": "Boku no Hero Academia: Sukue! Kyuujo Kunren!",
+          "score": 0.485,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "my-next-life-villainess-all-routes-lead-doom",
+      "url": "https://www.animefillerlist.com/shows/my-next-life-villainess-all-routes-lead-doom",
+      "candidates": [
+        {
+          "kitsu_id": "42277",
+          "title": "Otome Game no Hametsu Flag shika Nai Akuyaku Reijou ni Tensei shiteshimatta...",
+          "score": 0.95,
+          "chain_length": 2,
+          "sum_chain": 24
+        },
+        {
+          "kitsu_id": "43238",
+          "title": "Otome Game no Hametsu Flag shika Nai Akuyaku Reijou ni Tensei shiteshimatta... X",
+          "score": 0.95,
+          "chain_length": 2,
+          "sum_chain": 24
+        },
+        {
+          "kitsu_id": "44910",
+          "title": "Otome Game no Hametsu Flag shika Nai Akuyaku Reijou ni Tensei shiteshimatta... OVA",
+          "score": 0.528,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "ambiguous_match"
+    },
+    {
+      "slug": "boruto-naruto-movie",
+      "url": "https://www.animefillerlist.com/shows/boruto-naruto-movie",
+      "candidates": [
+        {
+          "kitsu_id": "10089",
+          "title": "Boruto: Naruto the Movie",
+          "score": 0.543,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "405",
+          "title": "Naruto Movie 1: Dai Katsugeki!! Yuki Hime Ninpouchou Dattebayo!",
+          "score": 0.473,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "833",
+          "title": "Naruto Movie 2: Dai Gekitotsu! Maboroshi no Chiteiiseki Dattebayo!",
+          "score": 0.473,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "mobile-suit-gundam-zz",
+      "url": "https://www.animefillerlist.com/shows/mobile-suit-gundam-zz",
+      "candidates": [
+        {
+          "kitsu_id": "65",
+          "title": "Kidou Senshi Gundam ZZ",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 47
+        },
+        {
+          "kitsu_id": "64",
+          "title": "Kidou Senshi Zeta Gundam",
+          "score": 0.585,
+          "chain_length": 1,
+          "sum_chain": 50
+        },
+        {
+          "kitsu_id": "68",
+          "title": "Kidou Senshi Victory Gundam",
+          "score": 0.556,
+          "chain_length": 1,
+          "sum_chain": 51
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "magister-negi-magi",
+      "url": "https://www.animefillerlist.com/shows/magister-negi-magi",
+      "candidates": [
+        {
+          "kitsu_id": "135",
+          "title": "Mahou Sensei Negima!",
+          "score": 1.0,
+          "chain_length": 1,
+          "sum_chain": 26
+        },
+        {
+          "kitsu_id": "1387",
+          "title": "Negima!?",
+          "score": 0.94,
+          "chain_length": 1,
+          "sum_chain": 26
+        },
+        {
+          "kitsu_id": "3510",
+          "title": "Mahou Sensei Negima!: Shiroki Tsubasa Ala Alba",
+          "score": 0.48,
+          "chain_length": 1,
+          "sum_chain": 3
+        }
+      ],
+      "reason": "ambiguous_match"
+    },
+    {
+      "slug": "negima-ovaoad",
+      "url": "https://www.animefillerlist.com/shows/negima-ovaoad",
+      "candidates": [
+        {
+          "kitsu_id": "1454",
+          "title": "Negima!? Haru Special!?",
+          "score": 0.522,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "4399",
+          "title": "Mahou Sensei Negima!: Mou Hitotsu no Sekai",
+          "score": 0.48,
+          "chain_length": 1,
+          "sum_chain": 4
+        },
+        {
+          "kitsu_id": "3510",
+          "title": "Mahou Sensei Negima!: Shiroki Tsubasa Ala Alba",
+          "score": 0.48,
+          "chain_length": 1,
+          "sum_chain": 3
+        }
+      ],
+      "reason": "low_confidence"
+    },
+    {
+      "slug": "noragami-aragoto",
+      "url": "https://www.animefillerlist.com/shows/noragami-aragoto",
+      "candidates": [
+        {
+          "kitsu_id": "10800",
+          "title": "Noragami Aragoto",
+          "score": 0.6,
+          "chain_length": 2,
+          "sum_chain": 25
+        },
+        {
+          "kitsu_id": "11791",
+          "title": "Nirvana",
+          "score": 0.549,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "11243",
+          "title": "Noragami Aragoto OVA",
+          "score": 0.533,
+          "chain_length": 1,
+          "sum_chain": 2
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "neon-genesis-evangelion-films",
+      "url": "https://www.animefillerlist.com/shows/neon-genesis-evangelion-films",
+      "candidates": [
+        {
+          "kitsu_id": "23",
+          "title": "Shinseiki Evangelion Movie: Air/Magokoro wo, Kimi ni",
+          "score": 0.538,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "21",
+          "title": "Shinseiki Evangelion",
+          "score": 0.531,
+          "chain_length": 1,
+          "sum_chain": 26
+        },
+        {
+          "kitsu_id": "3481",
+          "title": "Petit Eva: Evangelion@School",
+          "score": 0.468,
+          "chain_length": 1,
+          "sum_chain": 24
+        }
+      ],
+      "reason": "low_confidence"
+    },
+    {
+      "slug": "nisekoi-false-love",
+      "url": "https://www.animefillerlist.com/shows/nisekoi-false-love",
+      "candidates": [
+        {
+          "kitsu_id": "7821",
+          "title": "Nisekoi",
+          "score": 1.0,
+          "chain_length": 2,
+          "sum_chain": 32
+        },
+        {
+          "kitsu_id": "9178",
+          "title": "Nisekoi:",
+          "score": 1.0,
+          "chain_length": 2,
+          "sum_chain": 32
+        },
+        {
+          "kitsu_id": "10848",
+          "title": "Nisekoi: Four Seasons",
+          "score": 0.388,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "ambiguous_match"
+    },
+    {
+      "slug": "nisemonogatari",
+      "url": "https://www.animefillerlist.com/shows/nisemonogatari",
+      "candidates": [
+        {
+          "kitsu_id": "6546",
+          "title": "Nisemonogatari",
+          "score": 0.6,
+          "chain_length": 6,
+          "sum_chain": 85
+        },
+        {
+          "kitsu_id": "10802",
+          "title": "Nisekoimonogatari",
+          "score": 0.542,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "7573",
+          "title": "Monogatari Series: Second Season",
+          "score": 0.533,
+          "chain_length": 6,
+          "sum_chain": 85
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "no-game-no-life",
+      "url": "https://www.animefillerlist.com/shows/no-game-no-life",
+      "candidates": [
+        {
+          "kitsu_id": "7880",
+          "title": "No Game No Life",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 12
+        },
+        {
+          "kitsu_id": "12325",
+          "title": "No Game No Life: Zero",
+          "score": 0.562,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "8534",
+          "title": "No Game No Life Specials",
+          "score": 0.514,
+          "chain_length": 1,
+          "sum_chain": 6
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "noragami",
+      "url": "https://www.animefillerlist.com/shows/noragami",
+      "candidates": [
+        {
+          "kitsu_id": "7881",
+          "title": "Noragami",
+          "score": 1.0,
+          "chain_length": 2,
+          "sum_chain": 25
+        },
+        {
+          "kitsu_id": "10800",
+          "title": "Noragami Aragoto",
+          "score": 0.933,
+          "chain_length": 2,
+          "sum_chain": 25
+        },
+        {
+          "kitsu_id": "11843",
+          "title": "Heart Realize",
+          "score": 0.505,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "ambiguous_match"
+    },
+    {
+      "slug": "city-hunter",
+      "url": "https://www.animefillerlist.com/shows/city-hunter",
+      "candidates": [
+        {
+          "kitsu_id": "1316",
+          "title": "City Hunter",
+          "score": 0.6,
+          "chain_length": 4,
+          "sum_chain": 140
+        },
+        {
+          "kitsu_id": "1317",
+          "title": "City Hunter 2",
+          "score": 0.574,
+          "chain_length": 4,
+          "sum_chain": 140
+        },
+        {
+          "kitsu_id": "1318",
+          "title": "City Hunter 3",
+          "score": 0.574,
+          "chain_length": 4,
+          "sum_chain": 140
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "one-pace",
+      "url": "https://www.animefillerlist.com/shows/one-pace",
+      "candidates": [
+        {
+          "kitsu_id": "12",
+          "title": "One Piece",
+          "score": 0.494,
+          "chain_length": 1,
+          "sum_chain": 1174
+        },
+        {
+          "kitsu_id": "421",
+          "title": "One Piece Movie 01",
+          "score": 0.494,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "48322",
+          "title": "The One Piece",
+          "score": 0.494,
+          "chain_length": 1,
+          "sum_chain": 12
+        }
+      ],
+      "reason": "low_confidence"
+    },
+    {
+      "slug": "one-piece",
+      "url": "https://www.animefillerlist.com/shows/one-piece",
+      "candidates": [
+        {
+          "kitsu_id": "12",
+          "title": "One Piece",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 1174
+        },
+        {
+          "kitsu_id": "421",
+          "title": "One Piece Movie 01",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "48322",
+          "title": "The One Piece",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 12
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "one-piece-movies",
+      "url": "https://www.animefillerlist.com/shows/one-piece-movies",
+      "candidates": [
+        {
+          "kitsu_id": "421",
+          "title": "One Piece Movie 01",
+          "score": 0.581,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "422",
+          "title": "One Piece Movie 02: Nejimaki-jima no Daibouken",
+          "score": 0.545,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "423",
+          "title": "One Piece Movie 03: Chinjuu-jima no Chopper Oukoku",
+          "score": 0.545,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "one-piece-log-fish-man-island-saga",
+      "url": "https://www.animefillerlist.com/shows/one-piece-log-fish-man-island-saga",
+      "candidates": [
+        {
+          "kitsu_id": "49281",
+          "title": "One Piece: Gyojin Tou-hen",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 21
+        },
+        {
+          "kitsu_id": "13048",
+          "title": "One Piece: Long Ring Long Land-hen",
+          "score": 0.43,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "41303",
+          "title": "One Piece: Episode of Sorajima",
+          "score": 0.425,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "your-eternity-0",
+      "url": "https://www.animefillerlist.com/shows/your-eternity-0",
+      "candidates": [
+        {
+          "kitsu_id": "45045",
+          "title": "Fumetsu no Anata e Season 2",
+          "score": 0.509,
+          "chain_length": 3,
+          "sum_chain": 62
+        },
+        {
+          "kitsu_id": "47161",
+          "title": "Fumetsu no Anata e Season 3",
+          "score": 0.509,
+          "chain_length": 3,
+          "sum_chain": 62
+        },
+        {
+          "kitsu_id": "43211",
+          "title": "Fumetsu no Anata e",
+          "score": 0.503,
+          "chain_length": 3,
+          "sum_chain": 62
+        }
+      ],
+      "reason": "low_confidence"
+    },
+    {
+      "slug": "mobile-suit-zeta-gundam",
+      "url": "https://www.animefillerlist.com/shows/mobile-suit-zeta-gundam",
+      "candidates": [
+        {
+          "kitsu_id": "64",
+          "title": "Kidou Senshi Zeta Gundam",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 50
+        },
+        {
+          "kitsu_id": "1772",
+          "title": "Kidou Senshi Z Gundam I: Hoshi wo Tsugu Mono",
+          "score": 0.575,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "65",
+          "title": "Kidou Senshi Gundam ZZ",
+          "score": 0.545,
+          "chain_length": 1,
+          "sum_chain": 47
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "one-punch-man",
+      "url": "https://www.animefillerlist.com/shows/one-punch-man",
+      "candidates": [
+        {
+          "kitsu_id": "10740",
+          "title": "One Punch Man",
+          "score": 0.6,
+          "chain_length": 3,
+          "sum_chain": 36
+        },
+        {
+          "kitsu_id": "12566",
+          "title": "One Punch Man 2nd Season",
+          "score": 0.6,
+          "chain_length": 3,
+          "sum_chain": 36
+        },
+        {
+          "kitsu_id": "42703",
+          "title": "One Punch Man 2nd Season Specials",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 6
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "ouran-high-school-host-club",
+      "url": "https://www.animefillerlist.com/shows/ouran-high-school-host-club",
+      "candidates": [
+        {
+          "kitsu_id": "755",
+          "title": "Ouran Koukou Host Club",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 26
+        },
+        {
+          "kitsu_id": "3876",
+          "title": "Asu no Yoichi!",
+          "score": 0.417,
+          "chain_length": 1,
+          "sum_chain": 12
+        },
+        {
+          "kitsu_id": "13592",
+          "title": "Chio-chan no Tsuugakuro",
+          "score": 0.409,
+          "chain_length": 1,
+          "sum_chain": 12
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "outlaw-star",
+      "url": "https://www.animefillerlist.com/shows/outlaw-star",
+      "candidates": [
+        {
+          "kitsu_id": "7726",
+          "title": "Seihou Bukyou Outlaw Star",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 24
+        },
+        {
+          "kitsu_id": "367",
+          "title": "Seihou Bukyou Outlaw Star Pilot",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "12451",
+          "title": "Seihou Bukyou Outlaw Star Specials",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 2
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "overlord",
+      "url": "https://www.animefillerlist.com/shows/overlord",
+      "candidates": [
+        {
+          "kitsu_id": "9965",
+          "title": "Overlord",
+          "score": 1.0,
+          "chain_length": 4,
+          "sum_chain": 52
+        },
+        {
+          "kitsu_id": "13237",
+          "title": "Overlord II",
+          "score": 0.965,
+          "chain_length": 4,
+          "sum_chain": 52
+        },
+        {
+          "kitsu_id": "41174",
+          "title": "Overlord III",
+          "score": 0.933,
+          "chain_length": 4,
+          "sum_chain": 52
+        }
+      ],
+      "reason": "ambiguous_match"
+    },
+    {
+      "slug": "owarimonogatari",
+      "url": "https://www.animefillerlist.com/shows/owarimonogatari",
+      "candidates": [
+        {
+          "kitsu_id": "11182",
+          "title": "Owarimonogatari",
+          "score": 0.6,
+          "chain_length": 6,
+          "sum_chain": 85
+        },
+        {
+          "kitsu_id": "13268",
+          "title": "Owarimonogatari 2nd Season",
+          "score": 0.562,
+          "chain_length": 6,
+          "sum_chain": 85
+        },
+        {
+          "kitsu_id": "14129",
+          "title": "Zoku Owarimonogatari",
+          "score": 0.529,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "pokemon",
+      "url": "https://www.animefillerlist.com/shows/pokemon",
+      "candidates": [
+        {
+          "kitsu_id": "486",
+          "title": "Pokemon",
+          "score": 0.6,
+          "chain_length": 12,
+          "sum_chain": 1355
+        },
+        {
+          "kitsu_id": "1405",
+          "title": "Pokemon Diamond & Pearl",
+          "score": 0.6,
+          "chain_length": 12,
+          "sum_chain": 1355
+        },
+        {
+          "kitsu_id": "42534",
+          "title": "Pokemon (2019)",
+          "score": 0.514,
+          "chain_length": 12,
+          "sum_chain": 1355
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "pok%C3%A9mon-advanced-generation",
+      "url": "https://www.animefillerlist.com/shows/pok%C3%A9mon-advanced-generation",
+      "candidates": [
+        {
+          "kitsu_id": "1404",
+          "title": "Pokemon Advanced Generation",
+          "score": 0.468,
+          "chain_length": 12,
+          "sum_chain": 1355
+        },
+        {
+          "kitsu_id": "1005",
+          "title": "Pokemon Movie 06: Nanayo no Negaiboshi Jirachi",
+          "score": 0.406,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "1006",
+          "title": "Pokemon Movie 07: Rekkuu no Houmonsha Deoxys",
+          "score": 0.394,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "low_confidence"
+    },
+    {
+      "slug": "pok%C3%A9mon-diamond-and-pearl",
+      "url": "https://www.animefillerlist.com/shows/pok%C3%A9mon-diamond-and-pearl",
+      "candidates": [
+        {
+          "kitsu_id": "1405",
+          "title": "Pokemon Diamond & Pearl",
+          "score": 0.458,
+          "chain_length": 12,
+          "sum_chain": 1355
+        },
+        {
+          "kitsu_id": "41675",
+          "title": "Pokemon Diamond & Pearl: Clip Show",
+          "score": 0.425,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "6120",
+          "title": "Pokemon Diamond & Pearl Specials",
+          "score": 0.394,
+          "chain_length": 1,
+          "sum_chain": 2
+        }
+      ],
+      "reason": "low_confidence"
+    },
+    {
+      "slug": "pok%C3%A9mon-origins-0",
+      "url": "https://www.animefillerlist.com/shows/pok%C3%A9mon-origins-0",
+      "candidates": [
+        {
+          "kitsu_id": "7922",
+          "title": "Pokemon: The Origin",
+          "score": 0.8,
+          "chain_length": 1,
+          "sum_chain": 4
+        },
+        {
+          "kitsu_id": "1451",
+          "title": "Captain Tsubasa",
+          "score": 0.343,
+          "chain_length": 3,
+          "sum_chain": 227
+        },
+        {
+          "kitsu_id": "50503",
+          "title": "Momoya Norihei Anime CMs",
+          "score": 0.339,
+          "chain_length": 1,
+          "sum_chain": 120
+        }
+      ],
+      "reason": "low_confidence"
+    },
+    {
+      "slug": "pok%C3%A9mon-original-series",
+      "url": "https://www.animefillerlist.com/shows/pok%C3%A9mon-original-series",
+      "candidates": [
+        {
+          "kitsu_id": "486",
+          "title": "Pokemon",
+          "score": 0.415,
+          "chain_length": 12,
+          "sum_chain": 1355
+        },
+        {
+          "kitsu_id": "1451",
+          "title": "Captain Tsubasa",
+          "score": 0.393,
+          "chain_length": 3,
+          "sum_chain": 227
+        },
+        {
+          "kitsu_id": "1162",
+          "title": "Kidou Keisatsu Patlabor",
+          "score": 0.386,
+          "chain_length": 1,
+          "sum_chain": 7
+        }
+      ],
+      "reason": "low_confidence"
+    },
+    {
+      "slug": "prison-school",
+      "url": "https://www.animefillerlist.com/shows/prison-school",
+      "candidates": [
+        {
+          "kitsu_id": "10734",
+          "title": "Prison School",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 12
+        },
+        {
+          "kitsu_id": "11619",
+          "title": "Prison School: Mad Wax",
+          "score": 0.52,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "8855",
+          "title": "Mission School",
+          "score": 0.489,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "project-arms",
+      "url": "https://www.animefillerlist.com/shows/project-arms",
+      "candidates": [
+        {
+          "kitsu_id": "1338",
+          "title": "Project ARMS",
+          "score": 0.6,
+          "chain_length": 2,
+          "sum_chain": 52
+        },
+        {
+          "kitsu_id": "1339",
+          "title": "Project ARMS: The 2nd Chapter",
+          "score": 0.554,
+          "chain_length": 2,
+          "sum_chain": 52
+        },
+        {
+          "kitsu_id": "6209",
+          "title": "Bannou Yasai Ninninman",
+          "score": 0.514,
+          "chain_length": 14,
+          "sum_chain": 14
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "psycho-pass",
+      "url": "https://www.animefillerlist.com/shows/psycho-pass",
+      "candidates": [
+        {
+          "kitsu_id": "7000",
+          "title": "Psycho-Pass",
+          "score": 0.6,
+          "chain_length": 3,
+          "sum_chain": 41
+        },
+        {
+          "kitsu_id": "7863",
+          "title": "Psycho-Pass 2",
+          "score": 0.55,
+          "chain_length": 3,
+          "sum_chain": 41
+        },
+        {
+          "kitsu_id": "42183",
+          "title": "Psycho-Pass 3",
+          "score": 0.55,
+          "chain_length": 3,
+          "sum_chain": 41
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "blue-period",
+      "url": "https://www.animefillerlist.com/shows/blue-period",
+      "candidates": [
+        {
+          "kitsu_id": "43888",
+          "title": "Blue Period",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 12
+        },
+        {
+          "kitsu_id": "40867",
+          "title": "Aoi Triton",
+          "score": 0.436,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "14168",
+          "title": "Palladium: siroPd Motion Collective",
+          "score": 0.424,
+          "chain_length": 1,
+          "sum_chain": 5
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "food-wars-third-plate-1",
+      "url": "https://www.animefillerlist.com/shows/food-wars-third-plate-1",
+      "candidates": [
+        {
+          "kitsu_id": "13581",
+          "title": "Shokugeki no Souma: San no Sara",
+          "score": 0.525,
+          "chain_length": 6,
+          "sum_chain": 86
+        },
+        {
+          "kitsu_id": "14092",
+          "title": "Shokugeki no Souma: San no Sara - Tootsuki Ressha-hen",
+          "score": 0.525,
+          "chain_length": 6,
+          "sum_chain": 86
+        },
+        {
+          "kitsu_id": "14124",
+          "title": "Shokugeki no Souma: San no Sara - Kyokuseiryou no Erina",
+          "score": 0.485,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "low_confidence"
+    },
+    {
+      "slug": "super-dragon-ball-heroes",
+      "url": "https://www.animefillerlist.com/shows/super-dragon-ball-heroes",
+      "candidates": [
+        {
+          "kitsu_id": "41319",
+          "title": "Super Dragon Ball Heroes",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 56
+        },
+        {
+          "kitsu_id": "44544",
+          "title": "Dragon Ball Super: Super Hero",
+          "score": 0.531,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "795",
+          "title": "Dragon Ball Z Movie 02: Kono Yo de Ichiban Tsuyoi Yatsu",
+          "score": 0.518,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "puella-magi-madoka-magica-films",
+      "url": "https://www.animefillerlist.com/shows/puella-magi-madoka-magica-films",
+      "candidates": [
+        {
+          "kitsu_id": "5853",
+          "title": "Mahou Shoujo Madoka\u2605Magica",
+          "score": 0.536,
+          "chain_length": 1,
+          "sum_chain": 12
+        },
+        {
+          "kitsu_id": "6638",
+          "title": "Mahou Shoujo Madoka\u2605Magica Movie 3: Hangyaku no Monogatari",
+          "score": 0.493,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "44451",
+          "title": "Mahou Shoujo Madoka\u2605Magica Movie 4: Walpurgis no Kaiten",
+          "score": 0.487,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "low_confidence"
+    },
+    {
+      "slug": "ranma-%C2%BD",
+      "url": "https://www.animefillerlist.com/shows/ranma-%C2%BD",
+      "candidates": [
+        {
+          "kitsu_id": "186",
+          "title": "Ranma \u00bd",
+          "score": 0.48,
+          "chain_length": 1,
+          "sum_chain": 143
+        },
+        {
+          "kitsu_id": "48981",
+          "title": "Ranma \u00bd (2024)",
+          "score": 0.48,
+          "chain_length": 2,
+          "sum_chain": 24
+        },
+        {
+          "kitsu_id": "49433",
+          "title": "Ranma \u00bd (2024) 2nd Season",
+          "score": 0.48,
+          "chain_length": 2,
+          "sum_chain": 24
+        }
+      ],
+      "reason": "low_confidence"
+    },
+    {
+      "slug": "re-zero-starting-life-another-world",
+      "url": "https://www.animefillerlist.com/shows/re-zero-starting-life-another-world",
+      "candidates": [
+        {
+          "kitsu_id": "42633",
+          "title": "He Wei Dao x Re:Cong Ling Kaishi de Yi Shijie Shenghuo",
+          "score": 0.575,
+          "chain_length": 1,
+          "sum_chain": 3
+        },
+        {
+          "kitsu_id": "11209",
+          "title": "Re:Zero kara Hajimeru Isekai Seikatsu",
+          "score": 0.575,
+          "chain_length": 5,
+          "sum_chain": 85
+        },
+        {
+          "kitsu_id": "42198",
+          "title": "Re:Zero kara Hajimeru Isekai Seikatsu 2nd Season",
+          "score": 0.575,
+          "chain_length": 5,
+          "sum_chain": 85
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "miraculous-ladybug",
+      "url": "https://www.animefillerlist.com/shows/miraculous-ladybug",
+      "candidates": [
+        {
+          "kitsu_id": "11572",
+          "title": "Miraculous Ladybug",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 26
+        },
+        {
+          "kitsu_id": "11571",
+          "title": "Miraculous Ladybug PV",
+          "score": 0.554,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "11747",
+          "title": "Miraculous Ladybug OVA",
+          "score": 0.54,
+          "chain_length": 1,
+          "sum_chain": 0
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "record-ragnarok",
+      "url": "https://www.animefillerlist.com/shows/record-ragnarok",
+      "candidates": [
+        {
+          "kitsu_id": "44207",
+          "title": "Shuumatsu no Walk\u00fcre",
+          "score": 0.545,
+          "chain_length": 3,
+          "sum_chain": 37
+        },
+        {
+          "kitsu_id": "44988",
+          "title": "Shuumatsu no Walk\u00fcre II",
+          "score": 0.5,
+          "chain_length": 3,
+          "sum_chain": 37
+        },
+        {
+          "kitsu_id": "49669",
+          "title": "Shuumatsu no Walk\u00fcre III",
+          "score": 0.486,
+          "chain_length": 3,
+          "sum_chain": 37
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "redo-healer",
+      "url": "https://www.animefillerlist.com/shows/redo-healer",
+      "candidates": [
+        {
+          "kitsu_id": "48468",
+          "title": "Party kara Tsuihou sareta Sono Chiyushi, Jitsu wa Saikyou ni Tsuki",
+          "score": 0.857,
+          "chain_length": 1,
+          "sum_chain": 12
+        },
+        {
+          "kitsu_id": "44383",
+          "title": "Kono Healer, Mendokusai",
+          "score": 0.836,
+          "chain_length": 1,
+          "sum_chain": 12
+        },
+        {
+          "kitsu_id": "3850",
+          "title": "Akai Hayate",
+          "score": 0.442,
+          "chain_length": 1,
+          "sum_chain": 4
+        }
+      ],
+      "reason": "low_confidence"
+    },
+    {
+      "slug": "relife",
+      "url": "https://www.animefillerlist.com/shows/relife",
+      "candidates": [
+        {
+          "kitsu_id": "10464",
+          "title": "ReLIFE",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 13
+        },
+        {
+          "kitsu_id": "48089",
+          "title": "Relief",
+          "score": 0.5,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "8157",
+          "title": "Jinsei",
+          "score": 0.48,
+          "chain_length": 1,
+          "sum_chain": 13
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "rent-girlfriend",
+      "url": "https://www.animefillerlist.com/shows/rent-girlfriend",
+      "candidates": [
+        {
+          "kitsu_id": "43028",
+          "title": "Kanojo, Okarishimasu",
+          "score": 0.562,
+          "chain_length": 5,
+          "sum_chain": 60
+        },
+        {
+          "kitsu_id": "43588",
+          "title": "Kanojo, Okarishimasu 2nd Season",
+          "score": 0.562,
+          "chain_length": 5,
+          "sum_chain": 60
+        },
+        {
+          "kitsu_id": "46489",
+          "title": "Kanojo, Okarishimasu 3rd Season",
+          "score": 0.562,
+          "chain_length": 5,
+          "sum_chain": 60
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "ron-kamonohashis-forbidden-deductions",
+      "url": "https://www.animefillerlist.com/shows/ron-kamonohashis-forbidden-deductions",
+      "candidates": [
+        {
+          "kitsu_id": "46876",
+          "title": "Kamonohashi Ron no Kindan Suiri",
+          "score": 0.576,
+          "chain_length": 2,
+          "sum_chain": 26
+        },
+        {
+          "kitsu_id": "48399",
+          "title": "Kamonohashi Ron no Kindan Suiri 2nd Season",
+          "score": 0.576,
+          "chain_length": 2,
+          "sum_chain": 26
+        },
+        {
+          "kitsu_id": "13866",
+          "title": "Nissin no Donbei x Kemono Friends",
+          "score": 0.335,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "rosario-vampire",
+      "url": "https://www.animefillerlist.com/shows/rosario-vampire",
+      "candidates": [
+        {
+          "kitsu_id": "2706",
+          "title": "Rosario to Vampire",
+          "score": 1.0,
+          "chain_length": 2,
+          "sum_chain": 26
+        },
+        {
+          "kitsu_id": "3529",
+          "title": "Rosario to Vampire Capu2",
+          "score": 0.9,
+          "chain_length": 2,
+          "sum_chain": 26
+        },
+        {
+          "kitsu_id": "7753",
+          "title": "Vampire Knight",
+          "score": 0.829,
+          "chain_length": 2,
+          "sum_chain": 26
+        }
+      ],
+      "reason": "ambiguous_match"
+    },
+    {
+      "slug": "rurouni-kenshin",
+      "url": "https://www.animefillerlist.com/shows/rurouni-kenshin",
+      "candidates": [
+        {
+          "kitsu_id": "27",
+          "title": "Rurouni Kenshin: Meiji Kenkaku Romantan",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 94
+        },
+        {
+          "kitsu_id": "45616",
+          "title": "Rurouni Kenshin: Meiji Kenkaku Romantan (2023)",
+          "score": 0.6,
+          "chain_length": 2,
+          "sum_chain": 47
+        },
+        {
+          "kitsu_id": "6132",
+          "title": "Rurouni Kenshin Recap",
+          "score": 0.5,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "rurouni-kenshin-2023",
+      "url": "https://www.animefillerlist.com/shows/rurouni-kenshin-2023",
+      "candidates": [
+        {
+          "kitsu_id": "45616",
+          "title": "Rurouni Kenshin: Meiji Kenkaku Romantan (2023)",
+          "score": 0.6,
+          "chain_length": 2,
+          "sum_chain": 47
+        },
+        {
+          "kitsu_id": "27",
+          "title": "Rurouni Kenshin: Meiji Kenkaku Romantan",
+          "score": 0.514,
+          "chain_length": 1,
+          "sum_chain": 94
+        },
+        {
+          "kitsu_id": "368",
+          "title": "Rurouni Kenshin: Meiji Kenkaku Romantan - Seisou-hen",
+          "score": 0.498,
+          "chain_length": 1,
+          "sum_chain": 2
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "rwby",
+      "url": "https://www.animefillerlist.com/shows/rwby",
+      "candidates": [
+        {
+          "kitsu_id": "7929",
+          "title": "RWBY",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 16
+        },
+        {
+          "kitsu_id": "13247",
+          "title": "RWBY V",
+          "score": 0.48,
+          "chain_length": 1,
+          "sum_chain": 14
+        },
+        {
+          "kitsu_id": "8278",
+          "title": "RWBY II",
+          "score": 0.436,
+          "chain_length": 1,
+          "sum_chain": 12
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "sage-tanya-evil",
+      "url": "https://www.animefillerlist.com/shows/sage-tanya-evil",
+      "candidates": [
+        {
+          "kitsu_id": "13215",
+          "title": "Youjo Shenki",
+          "score": 0.854,
+          "chain_length": 1,
+          "sum_chain": 12
+        },
+        {
+          "kitsu_id": "11794",
+          "title": "Youjo Senki",
+          "score": 0.454,
+          "chain_length": 2,
+          "sum_chain": 24
+        },
+        {
+          "kitsu_id": "14173",
+          "title": "Youjo Senki Movie",
+          "score": 0.454,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "low_confidence"
+    },
+    {
+      "slug": "sailor-moon",
+      "url": "https://www.animefillerlist.com/shows/sailor-moon",
+      "candidates": [
+        {
+          "kitsu_id": "489",
+          "title": "Bishoujo Senshi Sailor Moon",
+          "score": 1.0,
+          "chain_length": 5,
+          "sum_chain": 200
+        },
+        {
+          "kitsu_id": "664",
+          "title": "Bishoujo Senshi Sailor Moon R",
+          "score": 0.95,
+          "chain_length": 5,
+          "sum_chain": 200
+        },
+        {
+          "kitsu_id": "491",
+          "title": "Bishoujo Senshi Sailor Moon S",
+          "score": 0.95,
+          "chain_length": 5,
+          "sum_chain": 200
+        }
+      ],
+      "reason": "ambiguous_match"
+    },
+    {
+      "slug": "sailor-moon-crystal",
+      "url": "https://www.animefillerlist.com/shows/sailor-moon-crystal",
+      "candidates": [
+        {
+          "kitsu_id": "7163",
+          "title": "Bishoujo Senshi Sailor Moon Crystal",
+          "score": 1.0,
+          "chain_length": 2,
+          "sum_chain": 39
+        },
+        {
+          "kitsu_id": "11415",
+          "title": "Bishoujo Senshi Sailor Moon Crystal Season III",
+          "score": 1.0,
+          "chain_length": 2,
+          "sum_chain": 39
+        },
+        {
+          "kitsu_id": "5477",
+          "title": "Bishoujo Senshi Sailor Moon Memorial",
+          "score": 0.462,
+          "chain_length": 1,
+          "sum_chain": 5
+        }
+      ],
+      "reason": "ambiguous_match"
+    },
+    {
+      "slug": "tokyo-ghoul-%E2%88%9A-5",
+      "url": "https://www.animefillerlist.com/shows/tokyo-ghoul-%E2%88%9A-5",
+      "candidates": [
+        {
+          "kitsu_id": "9135",
+          "title": "Tokyo Ghoul \u221aA",
+          "score": 0.446,
+          "chain_length": 4,
+          "sum_chain": 48
+        },
+        {
+          "kitsu_id": "41359",
+          "title": "Tokyo Ghoul:re 2nd Season",
+          "score": 0.411,
+          "chain_length": 4,
+          "sum_chain": 48
+        },
+        {
+          "kitsu_id": "8271",
+          "title": "Tokyo Ghoul",
+          "score": 0.4,
+          "chain_length": 4,
+          "sum_chain": 48
+        }
+      ],
+      "reason": "low_confidence"
+    },
+    {
+      "slug": "naruto-movie-ninja-clash-land-snow",
+      "url": "https://www.animefillerlist.com/shows/naruto-movie-ninja-clash-land-snow",
+      "candidates": [
+        {
+          "kitsu_id": "41857",
+          "title": "Naruto:Ninja Katsugeki",
+          "score": 0.786,
+          "chain_length": 1,
+          "sum_chain": 3
+        },
+        {
+          "kitsu_id": "405",
+          "title": "Naruto Movie 1: Dai Katsugeki!! Yuki Hime Ninpouchou Dattebayo!",
+          "score": 0.51,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "7008",
+          "title": "Naruto: Shippuuden Movie 6 - Road to Ninja",
+          "score": 0.411,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "low_confidence"
+    },
+    {
+      "slug": "naruto-movie-legend-stone-gelel",
+      "url": "https://www.animefillerlist.com/shows/naruto-movie-legend-stone-gelel",
+      "candidates": [
+        {
+          "kitsu_id": "833",
+          "title": "Naruto Movie 2: Dai Gekitotsu! Maboroshi no Chiteiiseki Dattebayo!",
+          "score": 0.503,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "1184",
+          "title": "Aoki Densetsu Shoot! (Movie)",
+          "score": 0.4,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "49870",
+          "title": "Shen Yin Wangzuo Movie: Yi Lai Ke Si Chuanqi",
+          "score": 0.395,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "low_confidence"
+    },
+    {
+      "slug": "saint-seiya",
+      "url": "https://www.animefillerlist.com/shows/saint-seiya",
+      "candidates": [
+        {
+          "kitsu_id": "1129",
+          "title": "Saint Seiya",
+          "score": 0.6,
+          "chain_length": 6,
+          "sum_chain": 168
+        },
+        {
+          "kitsu_id": "6850",
+          "title": "Saint Seiya Omega",
+          "score": 0.55,
+          "chain_length": 1,
+          "sum_chain": 97
+        },
+        {
+          "kitsu_id": "13695",
+          "title": "Saint Seiya: Knights of the Zodiac",
+          "score": 0.489,
+          "chain_length": 1,
+          "sum_chain": 12
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "school-days",
+      "url": "https://www.animefillerlist.com/shows/school-days",
+      "candidates": [
+        {
+          "kitsu_id": "2249",
+          "title": "School Days",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 12
+        },
+        {
+          "kitsu_id": "678",
+          "title": "School Days ONA",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "2940",
+          "title": "School Days: Magical Heart Kokoro-chan",
+          "score": 0.508,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "orient",
+      "url": "https://www.animefillerlist.com/shows/orient",
+      "candidates": [
+        {
+          "kitsu_id": "44205",
+          "title": "Orient",
+          "score": 0.6,
+          "chain_length": 2,
+          "sum_chain": 24
+        },
+        {
+          "kitsu_id": "45993",
+          "title": "Orient: Awajishima Gekitou-hen",
+          "score": 0.6,
+          "chain_length": 2,
+          "sum_chain": 24
+        },
+        {
+          "kitsu_id": "5681",
+          "title": "Koi\u2606Sento",
+          "score": 0.462,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "seraph-end",
+      "url": "https://www.animefillerlist.com/shows/seraph-end",
+      "candidates": [
+        {
+          "kitsu_id": "8736",
+          "title": "Owari no Seraph",
+          "score": 0.45,
+          "chain_length": 2,
+          "sum_chain": 24
+        },
+        {
+          "kitsu_id": "10082",
+          "title": "Owari no Seraph: Nagoya Kessen-hen",
+          "score": 0.442,
+          "chain_length": 2,
+          "sum_chain": 24
+        },
+        {
+          "kitsu_id": "11342",
+          "title": "Owari no Seraph: Kyuuketsuki Shahar",
+          "score": 0.42,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "low_confidence"
+    },
+    {
+      "slug": "keroro-gunsou-sgtfrog",
+      "url": "https://www.animefillerlist.com/shows/keroro-gunsou-sgtfrog",
+      "candidates": [
+        {
+          "kitsu_id": "475",
+          "title": "Keroro Gunsou",
+          "score": 0.859,
+          "chain_length": 1,
+          "sum_chain": 358
+        },
+        {
+          "kitsu_id": "8129",
+          "title": "Keroro",
+          "score": 0.462,
+          "chain_length": 1,
+          "sum_chain": 23
+        },
+        {
+          "kitsu_id": "48693",
+          "title": "Keroro Gunsou Movie 6: Fukkatsu shite Sokkou Chikyuu Metsubou no Kiki de Arimasu!",
+          "score": 0.45,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "low_confidence"
+    },
+    {
+      "slug": "shadows-house",
+      "url": "https://www.animefillerlist.com/shows/shadows-house",
+      "candidates": [
+        {
+          "kitsu_id": "43820",
+          "title": "Shadows House",
+          "score": 1.0,
+          "chain_length": 2,
+          "sum_chain": 25
+        },
+        {
+          "kitsu_id": "45155",
+          "title": "Shadows House 2nd Season",
+          "score": 1.0,
+          "chain_length": 2,
+          "sum_chain": 25
+        },
+        {
+          "kitsu_id": "621",
+          "title": "Shadow Skill (1996)",
+          "score": 0.45,
+          "chain_length": 1,
+          "sum_chain": 3
+        }
+      ],
+      "reason": "ambiguous_match"
+    },
+    {
+      "slug": "shaman-king-2021",
+      "url": "https://www.animefillerlist.com/shows/shaman-king-2021",
+      "candidates": [
+        {
+          "kitsu_id": "43222",
+          "title": "Shaman King (2021)",
+          "score": 0.6,
+          "chain_length": 2,
+          "sum_chain": 65
+        },
+        {
+          "kitsu_id": "132",
+          "title": "Shaman King",
+          "score": 0.489,
+          "chain_length": 1,
+          "sum_chain": 64
+        },
+        {
+          "kitsu_id": "46079",
+          "title": "Shaman King: Flowers",
+          "score": 0.44,
+          "chain_length": 2,
+          "sum_chain": 65
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "shaman-kingflowers",
+      "url": "https://www.animefillerlist.com/shows/shaman-kingflowers",
+      "candidates": [
+        {
+          "kitsu_id": "132",
+          "title": "Shaman King",
+          "score": 0.455,
+          "chain_length": 1,
+          "sum_chain": 64
+        },
+        {
+          "kitsu_id": "43222",
+          "title": "Shaman King (2021)",
+          "score": 0.455,
+          "chain_length": 2,
+          "sum_chain": 65
+        },
+        {
+          "kitsu_id": "46079",
+          "title": "Shaman King: Flowers",
+          "score": 0.454,
+          "chain_length": 2,
+          "sum_chain": 65
+        }
+      ],
+      "reason": "low_confidence"
+    },
+    {
+      "slug": "shugo-chara",
+      "url": "https://www.animefillerlist.com/shows/shugo-chara",
+      "candidates": [
+        {
+          "kitsu_id": "2648",
+          "title": "Shugo Chara!",
+          "score": 1.0,
+          "chain_length": 3,
+          "sum_chain": 127
+        },
+        {
+          "kitsu_id": "4019",
+          "title": "Shugo Chara!! Doki",
+          "score": 0.889,
+          "chain_length": 3,
+          "sum_chain": 127
+        },
+        {
+          "kitsu_id": "4861",
+          "title": "Shugo Chara! Party!",
+          "score": 0.871,
+          "chain_length": 3,
+          "sum_chain": 127
+        }
+      ],
+      "reason": "ambiguous_match"
+    },
+    {
+      "slug": "silver-spoon",
+      "url": "https://www.animefillerlist.com/shows/silver-spoon",
+      "candidates": [
+        {
+          "kitsu_id": "7553",
+          "title": "Gin no Saji",
+          "score": 1.0,
+          "chain_length": 2,
+          "sum_chain": 22
+        },
+        {
+          "kitsu_id": "7860",
+          "title": "Gin no Saji 2nd Season",
+          "score": 1.0,
+          "chain_length": 2,
+          "sum_chain": 22
+        },
+        {
+          "kitsu_id": "818",
+          "title": "Gintama",
+          "score": 0.47,
+          "chain_length": 6,
+          "sum_chain": 342
+        }
+      ],
+      "reason": "ambiguous_match"
+    },
+    {
+      "slug": "sket-dance",
+      "url": "https://www.animefillerlist.com/shows/sket-dance",
+      "candidates": [
+        {
+          "kitsu_id": "5908",
+          "title": "SKET Dance",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 77
+        },
+        {
+          "kitsu_id": "7420",
+          "title": "SKET Dance: Imouto no Nayami ni Nayamu Ani ni Nayamu Imouto to Sono Nakama-tachi",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "42283",
+          "title": "Eve: Last Dance",
+          "score": 0.48,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "spy-x-family",
+      "url": "https://www.animefillerlist.com/shows/spy-x-family",
+      "candidates": [
+        {
+          "kitsu_id": "45398",
+          "title": "Spy x Family",
+          "score": 0.6,
+          "chain_length": 4,
+          "sum_chain": 50
+        },
+        {
+          "kitsu_id": "45619",
+          "title": "Spy x Family Part 2",
+          "score": 0.6,
+          "chain_length": 4,
+          "sum_chain": 50
+        },
+        {
+          "kitsu_id": "46873",
+          "title": "Spy x Family Season 2",
+          "score": 0.6,
+          "chain_length": 4,
+          "sum_chain": 50
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "steinsgate",
+      "url": "https://www.animefillerlist.com/shows/steinsgate",
+      "candidates": [
+        {
+          "kitsu_id": "6539",
+          "title": "Steins;Gate Movie: Fuka Ryouiki no D\u00e9j\u00e0 vu",
+          "score": 0.45,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "6389",
+          "title": "Steins;Gate: Oukoubakko no Poriomania",
+          "score": 0.45,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "46296",
+          "title": "Teiketsu Bolt",
+          "score": 0.379,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "low_confidence"
+    },
+    {
+      "slug": "summertime-render",
+      "url": "https://www.animefillerlist.com/shows/summertime-render",
+      "candidates": [
+        {
+          "kitsu_id": "44032",
+          "title": "Summertime Render",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 25
+        },
+        {
+          "kitsu_id": "13607",
+          "title": "Jin: Summertime Record",
+          "score": 0.494,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "13204",
+          "title": "Mekakucity V's",
+          "score": 0.494,
+          "chain_length": 1,
+          "sum_chain": 4
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "dragon-ball-heroes",
+      "url": "https://www.animefillerlist.com/shows/dragon-ball-heroes",
+      "candidates": [
+        {
+          "kitsu_id": "41319",
+          "title": "Super Dragon Ball Heroes",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 56
+        },
+        {
+          "kitsu_id": "10879",
+          "title": "Dragon Ball Super",
+          "score": 0.48,
+          "chain_length": 1,
+          "sum_chain": 131
+        },
+        {
+          "kitsu_id": "44544",
+          "title": "Dragon Ball Super: Super Hero",
+          "score": 0.47,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "sword-art-online",
+      "url": "https://www.animefillerlist.com/shows/sword-art-online",
+      "candidates": [
+        {
+          "kitsu_id": "6589",
+          "title": "Sword Art Online",
+          "score": 0.6,
+          "chain_length": 5,
+          "sum_chain": 96
+        },
+        {
+          "kitsu_id": "8174",
+          "title": "Sword Art Online II",
+          "score": 0.565,
+          "chain_length": 5,
+          "sum_chain": 96
+        },
+        {
+          "kitsu_id": "13893",
+          "title": "Sword Art Online: Alicization",
+          "score": 0.565,
+          "chain_length": 5,
+          "sum_chain": 96
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "sword-art-online-alternative-ggo",
+      "url": "https://www.animefillerlist.com/shows/sword-art-online-alternative-ggo",
+      "candidates": [
+        {
+          "kitsu_id": "13894",
+          "title": "Sword Art Online Alternative: Gun Gale Online",
+          "score": 0.505,
+          "chain_length": 2,
+          "sum_chain": 24
+        },
+        {
+          "kitsu_id": "47748",
+          "title": "Sword Art Online Alternative: Gun Gale Online II",
+          "score": 0.486,
+          "chain_length": 2,
+          "sum_chain": 24
+        },
+        {
+          "kitsu_id": "41273",
+          "title": "Sword Art Online Alternative: Gun Gale Online - Refrain",
+          "score": 0.468,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "low_confidence"
+    },
+    {
+      "slug": "sword-art-online-alicization",
+      "url": "https://www.animefillerlist.com/shows/sword-art-online-alicization",
+      "candidates": [
+        {
+          "kitsu_id": "13893",
+          "title": "Sword Art Online: Alicization",
+          "score": 0.6,
+          "chain_length": 5,
+          "sum_chain": 96
+        },
+        {
+          "kitsu_id": "42213",
+          "title": "Sword Art Online: Alicization - War of Underworld",
+          "score": 0.551,
+          "chain_length": 5,
+          "sum_chain": 96
+        },
+        {
+          "kitsu_id": "42154",
+          "title": "Sword Art Online: Alicization - Recollection",
+          "score": 0.542,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "time-i-got-reincarnated-slime",
+      "url": "https://www.animefillerlist.com/shows/time-i-got-reincarnated-slime",
+      "candidates": [
+        {
+          "kitsu_id": "41024",
+          "title": "Tensei shitara Slime Datta Ken",
+          "score": 0.512,
+          "chain_length": 5,
+          "sum_chain": 96
+        },
+        {
+          "kitsu_id": "42196",
+          "title": "Tensei shitara Slime Datta Ken 2nd Season",
+          "score": 0.512,
+          "chain_length": 5,
+          "sum_chain": 96
+        },
+        {
+          "kitsu_id": "43361",
+          "title": "Tensei shitara Slime Datta Ken 2nd Season Part 2",
+          "score": 0.512,
+          "chain_length": 5,
+          "sum_chain": 96
+        }
+      ],
+      "reason": "low_confidence"
+    },
+    {
+      "slug": "ancient-magus-bride",
+      "url": "https://www.animefillerlist.com/shows/ancient-magus-bride",
+      "candidates": [
+        {
+          "kitsu_id": "13228",
+          "title": "Mahoutsukai no Yome",
+          "score": 0.543,
+          "chain_length": 3,
+          "sum_chain": 48
+        },
+        {
+          "kitsu_id": "46436",
+          "title": "Mahoutsukai no Yome Season 2",
+          "score": 0.543,
+          "chain_length": 3,
+          "sum_chain": 48
+        },
+        {
+          "kitsu_id": "47649",
+          "title": "Mahoutsukai no Yome Season 2 Part 2",
+          "score": 0.543,
+          "chain_length": 3,
+          "sum_chain": 48
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "asterisk-war",
+      "url": "https://www.animefillerlist.com/shows/asterisk-war",
+      "candidates": [
+        {
+          "kitsu_id": "10857",
+          "title": "Gakusen Toshi Asterisk",
+          "score": 1.0,
+          "chain_length": 2,
+          "sum_chain": 24
+        },
+        {
+          "kitsu_id": "11421",
+          "title": "Gakusen Toshi Asterisk 2nd Season",
+          "score": 0.88,
+          "chain_length": 2,
+          "sum_chain": 24
+        },
+        {
+          "kitsu_id": "43957",
+          "title": "Yumeiro Asterisk",
+          "score": 0.429,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "ambiguous_match"
+    },
+    {
+      "slug": "devil-part-timer",
+      "url": "https://www.animefillerlist.com/shows/devil-part-timer",
+      "candidates": [
+        {
+          "kitsu_id": "7314",
+          "title": "Hataraku Maou-sama!",
+          "score": 0.468,
+          "chain_length": 3,
+          "sum_chain": 37
+        },
+        {
+          "kitsu_id": "44113",
+          "title": "Hataraku Maou-sama!!",
+          "score": 0.468,
+          "chain_length": 3,
+          "sum_chain": 37
+        },
+        {
+          "kitsu_id": "46550",
+          "title": "Hataraku Maou-sama!! 2nd Season",
+          "score": 0.468,
+          "chain_length": 3,
+          "sum_chain": 37
+        }
+      ],
+      "reason": "low_confidence"
+    },
+    {
+      "slug": "familiar-zero",
+      "url": "https://www.animefillerlist.com/shows/familiar-zero",
+      "candidates": [
+        {
+          "kitsu_id": "1075",
+          "title": "Zero no Tsukaima",
+          "score": 0.957,
+          "chain_length": 4,
+          "sum_chain": 49
+        },
+        {
+          "kitsu_id": "6493",
+          "title": "Zero no Tsukaima F",
+          "score": 0.903,
+          "chain_length": 4,
+          "sum_chain": 49
+        },
+        {
+          "kitsu_id": "1657",
+          "title": "Zero no Tsukaima: Futatsuki no Kishi",
+          "score": 0.903,
+          "chain_length": 4,
+          "sum_chain": 49
+        }
+      ],
+      "reason": "ambiguous_match"
+    },
+    {
+      "slug": "future-diary",
+      "url": "https://www.animefillerlist.com/shows/future-diary",
+      "candidates": [
+        {
+          "kitsu_id": "5344",
+          "title": "Mirai Nikki",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "6266",
+          "title": "Mirai Nikki (TV)",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 26
+        },
+        {
+          "kitsu_id": "7510",
+          "title": "Mirai Nikki: Redial",
+          "score": 0.465,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "heroic-legend-arslan",
+      "url": "https://www.animefillerlist.com/shows/heroic-legend-arslan",
+      "candidates": [
+        {
+          "kitsu_id": "1582",
+          "title": "Arslan Senki",
+          "score": 0.511,
+          "chain_length": 1,
+          "sum_chain": 6
+        },
+        {
+          "kitsu_id": "9972",
+          "title": "Arslan Senki (TV)",
+          "score": 0.511,
+          "chain_length": 2,
+          "sum_chain": 33
+        },
+        {
+          "kitsu_id": "12134",
+          "title": "Arslan Senki (TV) Gaiden",
+          "score": 0.511,
+          "chain_length": 1,
+          "sum_chain": 2
+        }
+      ],
+      "reason": "low_confidence"
+    },
+    {
+      "slug": "melancholy-haruhi-suzumiya",
+      "url": "https://www.animefillerlist.com/shows/melancholy-haruhi-suzumiya",
+      "candidates": [
+        {
+          "kitsu_id": "751",
+          "title": "Suzumiya Haruhi no Yuuutsu",
+          "score": 0.543,
+          "chain_length": 1,
+          "sum_chain": 14
+        },
+        {
+          "kitsu_id": "3939",
+          "title": "Suzumiya Haruhi-chan no Yuuutsu",
+          "score": 0.52,
+          "chain_length": 1,
+          "sum_chain": 25
+        },
+        {
+          "kitsu_id": "3579",
+          "title": "Suzumiya Haruhi no Yuuutsu (2009)",
+          "score": 0.487,
+          "chain_length": 1,
+          "sum_chain": 25
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "prince-tennis-0",
+      "url": "https://www.animefillerlist.com/shows/prince-tennis-0",
+      "candidates": [
+        {
+          "kitsu_id": "13",
+          "title": "Tennis no Oujisama",
+          "score": 0.542,
+          "chain_length": 1,
+          "sum_chain": 178
+        },
+        {
+          "kitsu_id": "6501",
+          "title": "Shin Tennis no Oujisama",
+          "score": 0.48,
+          "chain_length": 4,
+          "sum_chain": 49
+        },
+        {
+          "kitsu_id": "2512",
+          "title": "Tennis no Oujisama: Zenkoku Taikai-hen - Semifinal",
+          "score": 0.467,
+          "chain_length": 1,
+          "sum_chain": 6
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "promised-neverland",
+      "url": "https://www.animefillerlist.com/shows/promised-neverland",
+      "candidates": [
+        {
+          "kitsu_id": "41312",
+          "title": "Yakusoku no Neverland",
+          "score": 0.94,
+          "chain_length": 2,
+          "sum_chain": 23
+        },
+        {
+          "kitsu_id": "42220",
+          "title": "Yakusoku no Neverland 2nd Season",
+          "score": 0.94,
+          "chain_length": 2,
+          "sum_chain": 23
+        },
+        {
+          "kitsu_id": "44076",
+          "title": "Yakusoku no Neverland: Michishirube",
+          "score": 0.47,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "ambiguous_match"
+    },
+    {
+      "slug": "rising-shield-hero",
+      "url": "https://www.animefillerlist.com/shows/rising-shield-hero",
+      "candidates": [
+        {
+          "kitsu_id": "13593",
+          "title": "Tate no Yuusha no Nariagari",
+          "score": 0.46,
+          "chain_length": 4,
+          "sum_chain": 62
+        },
+        {
+          "kitsu_id": "42530",
+          "title": "Tate no Yuusha no Nariagari Season 2",
+          "score": 0.441,
+          "chain_length": 4,
+          "sum_chain": 62
+        },
+        {
+          "kitsu_id": "42531",
+          "title": "Tate no Yuusha no Nariagari Season 3",
+          "score": 0.441,
+          "chain_length": 4,
+          "sum_chain": 62
+        }
+      ],
+      "reason": "low_confidence"
+    },
+    {
+      "slug": "nanatsu-no-taizai",
+      "url": "https://www.animefillerlist.com/shows/nanatsu-no-taizai",
+      "candidates": [
+        {
+          "kitsu_id": "48490",
+          "title": "Hawk no Onayami Soudanshitsu",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 39
+        },
+        {
+          "kitsu_id": "48491",
+          "title": "Hawk no Onayami Soudanshitsu Special",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "8699",
+          "title": "Nanatsu no Taizai",
+          "score": 0.6,
+          "chain_length": 4,
+          "sum_chain": 96
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "seven-deadly-sins-four-knights-apocalypse",
+      "url": "https://www.animefillerlist.com/shows/seven-deadly-sins-four-knights-apocalypse",
+      "candidates": [
+        {
+          "kitsu_id": "46107",
+          "title": "Nanatsu no Taizai: Mokushiroku no Yonkishi",
+          "score": 0.529,
+          "chain_length": 2,
+          "sum_chain": 36
+        },
+        {
+          "kitsu_id": "48647",
+          "title": "Nanatsu no Taizai: Mokushiroku no Yonkishi 2nd Season",
+          "score": 0.529,
+          "chain_length": 2,
+          "sum_chain": 36
+        },
+        {
+          "kitsu_id": "44164",
+          "title": "Nanatsu no Taizai Movie 2: Hikari ni Norowareshi Mono-tachi",
+          "score": 0.4,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "low_confidence"
+    },
+    {
+      "slug": "chrono-crusade",
+      "url": "https://www.animefillerlist.com/shows/chrono-crusade",
+      "candidates": [
+        {
+          "kitsu_id": "41",
+          "title": "Chrno Crusade",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 24
+        },
+        {
+          "kitsu_id": "12971",
+          "title": "Jikan no Shihaisha",
+          "score": 0.444,
+          "chain_length": 1,
+          "sum_chain": 13
+        },
+        {
+          "kitsu_id": "8106",
+          "title": "Kuro no Su: Chronus",
+          "score": 0.4,
+          "chain_length": 14,
+          "sum_chain": 14
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "love-ru",
+      "url": "https://www.animefillerlist.com/shows/love-ru",
+      "candidates": [
+        {
+          "kitsu_id": "3021",
+          "title": "To LOVE-Ru",
+          "score": 0.494,
+          "chain_length": 4,
+          "sum_chain": 62
+        },
+        {
+          "kitsu_id": "1700",
+          "title": "Clover",
+          "score": 0.462,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "13148",
+          "title": "Love Kome: We Love Rice",
+          "score": 0.45,
+          "chain_length": 1,
+          "sum_chain": 12
+        }
+      ],
+      "reason": "low_confidence"
+    },
+    {
+      "slug": "love-ru-darkness",
+      "url": "https://www.animefillerlist.com/shows/love-ru-darkness",
+      "candidates": [
+        {
+          "kitsu_id": "7007",
+          "title": "To LOVE-Ru Darkness",
+          "score": 0.549,
+          "chain_length": 4,
+          "sum_chain": 62
+        },
+        {
+          "kitsu_id": "10078",
+          "title": "To LOVE-Ru Darkness 2nd",
+          "score": 0.549,
+          "chain_length": 4,
+          "sum_chain": 62
+        },
+        {
+          "kitsu_id": "7047",
+          "title": "To LOVE-Ru Darkness OVA",
+          "score": 0.492,
+          "chain_length": 1,
+          "sum_chain": 6
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "abandoned-sacred-beasts",
+      "url": "https://www.animefillerlist.com/shows/abandoned-sacred-beasts",
+      "candidates": [
+        {
+          "kitsu_id": "42268",
+          "title": "Katsute Kami Datta Kemono-tachi e",
+          "score": 0.921,
+          "chain_length": 1,
+          "sum_chain": 12
+        },
+        {
+          "kitsu_id": "46369",
+          "title": "Majo to Yajuu",
+          "score": 0.78,
+          "chain_length": 1,
+          "sum_chain": 12
+        },
+        {
+          "kitsu_id": "45795",
+          "title": "You Shou Yan",
+          "score": 0.769,
+          "chain_length": 1,
+          "sum_chain": 12
+        }
+      ],
+      "reason": "ambiguous_match"
+    },
+    {
+      "slug": "your-eternity",
+      "url": "https://www.animefillerlist.com/shows/your-eternity",
+      "candidates": [
+        {
+          "kitsu_id": "43211",
+          "title": "Fumetsu no Anata e",
+          "score": 0.538,
+          "chain_length": 3,
+          "sum_chain": 62
+        },
+        {
+          "kitsu_id": "45045",
+          "title": "Fumetsu no Anata e Season 2",
+          "score": 0.538,
+          "chain_length": 3,
+          "sum_chain": 62
+        },
+        {
+          "kitsu_id": "47161",
+          "title": "Fumetsu no Anata e Season 3",
+          "score": 0.503,
+          "chain_length": 3,
+          "sum_chain": 62
+        }
+      ],
+      "reason": "low_confidence"
+    },
+    {
+      "slug": "tokyo-ghoul",
+      "url": "https://www.animefillerlist.com/shows/tokyo-ghoul",
+      "candidates": [
+        {
+          "kitsu_id": "8271",
+          "title": "Tokyo Ghoul",
+          "score": 0.6,
+          "chain_length": 4,
+          "sum_chain": 48
+        },
+        {
+          "kitsu_id": "9135",
+          "title": "Tokyo Ghoul \u221aA",
+          "score": 0.55,
+          "chain_length": 4,
+          "sum_chain": 48
+        },
+        {
+          "kitsu_id": "13929",
+          "title": "Tokyo Ghoul:re",
+          "score": 0.528,
+          "chain_length": 4,
+          "sum_chain": 48
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "tokyo-ghoul-re-0",
+      "url": "https://www.animefillerlist.com/shows/tokyo-ghoul-re-0",
+      "candidates": [
+        {
+          "kitsu_id": "41359",
+          "title": "Tokyo Ghoul:re 2nd Season",
+          "score": 0.562,
+          "chain_length": 4,
+          "sum_chain": 48
+        },
+        {
+          "kitsu_id": "13929",
+          "title": "Tokyo Ghoul:re",
+          "score": 0.56,
+          "chain_length": 4,
+          "sum_chain": 48
+        },
+        {
+          "kitsu_id": "9135",
+          "title": "Tokyo Ghoul \u221aA",
+          "score": 0.497,
+          "chain_length": 4,
+          "sum_chain": 48
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "tokyo-revengers",
+      "url": "https://www.animefillerlist.com/shows/tokyo-revengers",
+      "candidates": [
+        {
+          "kitsu_id": "43321",
+          "title": "Tokyo Revengers",
+          "score": 1.0,
+          "chain_length": 3,
+          "sum_chain": 50
+        },
+        {
+          "kitsu_id": "47278",
+          "title": "Tokyo Revengers: Tenjiku-hen",
+          "score": 0.874,
+          "chain_length": 3,
+          "sum_chain": 50
+        },
+        {
+          "kitsu_id": "45607",
+          "title": "Tokyo Revengers: Seiya Kessen-hen",
+          "score": 0.862,
+          "chain_length": 3,
+          "sum_chain": 50
+        }
+      ],
+      "reason": "ambiguous_match"
+    },
+    {
+      "slug": "tsugumomo",
+      "url": "https://www.animefillerlist.com/shows/tsugumomo",
+      "candidates": [
+        {
+          "kitsu_id": "42180",
+          "title": "Tsugu Tsugumomo",
+          "score": 0.6,
+          "chain_length": 2,
+          "sum_chain": 24
+        },
+        {
+          "kitsu_id": "12534",
+          "title": "Tsugumomo",
+          "score": 0.6,
+          "chain_length": 2,
+          "sum_chain": 24
+        },
+        {
+          "kitsu_id": "42181",
+          "title": "Tsugumomo OVA",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "urusei-yatsura",
+      "url": "https://www.animefillerlist.com/shows/urusei-yatsura",
+      "candidates": [
+        {
+          "kitsu_id": "1166",
+          "title": "Urusei Yatsura",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 195
+        },
+        {
+          "kitsu_id": "45694",
+          "title": "Urusei Yatsura (2022)",
+          "score": 0.6,
+          "chain_length": 2,
+          "sum_chain": 46
+        },
+        {
+          "kitsu_id": "46620",
+          "title": "Urusei Yatsura (2022) 2nd Season",
+          "score": 0.6,
+          "chain_length": 2,
+          "sum_chain": 46
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "vampire-knight",
+      "url": "https://www.animefillerlist.com/shows/vampire-knight",
+      "candidates": [
+        {
+          "kitsu_id": "7753",
+          "title": "Vampire Knight",
+          "score": 1.0,
+          "chain_length": 2,
+          "sum_chain": 26
+        },
+        {
+          "kitsu_id": "3023",
+          "title": "Vampire Knight Guilty",
+          "score": 0.96,
+          "chain_length": 2,
+          "sum_chain": 26
+        },
+        {
+          "kitsu_id": "49132",
+          "title": "Midnight Vampire",
+          "score": 0.52,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "ambiguous_match"
+    },
+    {
+      "slug": "we-never-learn-bokuben",
+      "url": "https://www.animefillerlist.com/shows/we-never-learn-bokuben",
+      "candidates": [
+        {
+          "kitsu_id": "41956",
+          "title": "Bokutachi wa Benkyou ga Dekinai",
+          "score": 0.6,
+          "chain_length": 2,
+          "sum_chain": 26
+        },
+        {
+          "kitsu_id": "42414",
+          "title": "Bokutachi wa Benkyou ga Dekinai!",
+          "score": 0.6,
+          "chain_length": 2,
+          "sum_chain": 26
+        },
+        {
+          "kitsu_id": "43429",
+          "title": "Bokutachi wa Benkyou ga Dekinai! Chapel no Kane wa [X] wo Shukufuku Suru",
+          "score": 0.42,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "yashahime-princess-half-demon",
+      "url": "https://www.animefillerlist.com/shows/yashahime-princess-half-demon",
+      "candidates": [
+        {
+          "kitsu_id": "43180",
+          "title": "Hanyou no Yashahime: Sengoku Otogizoushi",
+          "score": 0.6,
+          "chain_length": 2,
+          "sum_chain": 48
+        },
+        {
+          "kitsu_id": "44199",
+          "title": "Hanyou no Yashahime: Sengoku Otogizoushi - Ni no Shou",
+          "score": 0.6,
+          "chain_length": 2,
+          "sum_chain": 48
+        },
+        {
+          "kitsu_id": "1413",
+          "title": "Kishin Douji Zenki",
+          "score": 0.4,
+          "chain_length": 1,
+          "sum_chain": 51
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "yowamushi-pedal",
+      "url": "https://www.animefillerlist.com/shows/yowamushi-pedal",
+      "candidates": [
+        {
+          "kitsu_id": "7700",
+          "title": "Yowamushi Pedal",
+          "score": 0.6,
+          "chain_length": 5,
+          "sum_chain": 137
+        },
+        {
+          "kitsu_id": "8635",
+          "title": "Yowamushi Pedal: Grande Road",
+          "score": 0.562,
+          "chain_length": 5,
+          "sum_chain": 137
+        },
+        {
+          "kitsu_id": "7693",
+          "title": "Yowamushi Pedal: Special Ride",
+          "score": 0.529,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "yuyu-hakusho",
+      "url": "https://www.animefillerlist.com/shows/yuyu-hakusho",
+      "candidates": [
+        {
+          "kitsu_id": "359",
+          "title": "Yuu\u2606Yuu\u2606Hakusho",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 112
+        },
+        {
+          "kitsu_id": "4809",
+          "title": "Yuu\u2606Yuu\u2606Hakusho Picture Drama",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "783",
+          "title": "Yuu\u2606Yuu\u2606Hakusho: Meikai Shitou-hen - Honoo no Kizuna",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "yu-gi-oh-arc-v",
+      "url": "https://www.animefillerlist.com/shows/yu-gi-oh-arc-v",
+      "candidates": [
+        {
+          "kitsu_id": "8126",
+          "title": "Yu\u2606Gi\u2606Oh! Arc-V",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 148
+        },
+        {
+          "kitsu_id": "3387",
+          "title": "Yu\u2606Gi\u2606Oh! 5D's",
+          "score": 0.444,
+          "chain_length": 1,
+          "sum_chain": 154
+        },
+        {
+          "kitsu_id": "507",
+          "title": "Yu\u2606Gi\u2606Oh!",
+          "score": 0.436,
+          "chain_length": 1,
+          "sum_chain": 27
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "yu-gi-oh-duel-monsters",
+      "url": "https://www.animefillerlist.com/shows/yu-gi-oh-duel-monsters",
+      "candidates": [
+        {
+          "kitsu_id": "442",
+          "title": "Yu\u2606Gi\u2606Oh! Duel Monsters",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 224
+        },
+        {
+          "kitsu_id": "4106",
+          "title": "Yu\u2606Gi\u2606Oh! Duel Monsters: Battle City Special",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "1704",
+          "title": "Yu\u2606Gi\u2606Oh! Hikari no Pyramid",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "yu-gi-oh-films",
+      "url": "https://www.animefillerlist.com/shows/yu-gi-oh-films",
+      "candidates": [
+        {
+          "kitsu_id": "1704",
+          "title": "Yu\u2606Gi\u2606Oh! Hikari no Pyramid",
+          "score": 0.52,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "507",
+          "title": "Yu\u2606Gi\u2606Oh!",
+          "score": 0.436,
+          "chain_length": 1,
+          "sum_chain": 27
+        },
+        {
+          "kitsu_id": "1805",
+          "title": "Yu\u2606Gi\u2606Oh! (Movie)",
+          "score": 0.436,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "low_confidence"
+    },
+    {
+      "slug": "yu-gi-oh-sevens",
+      "url": "https://www.animefillerlist.com/shows/yu-gi-oh-sevens",
+      "candidates": [
+        {
+          "kitsu_id": "42899",
+          "title": "Yu\u2606Gi\u2606Oh! Sevens",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 92
+        },
+        {
+          "kitsu_id": "13189",
+          "title": "Yu\u2606Gi\u2606Oh! VRAINS",
+          "score": 0.48,
+          "chain_length": 1,
+          "sum_chain": 120
+        },
+        {
+          "kitsu_id": "507",
+          "title": "Yu\u2606Gi\u2606Oh!",
+          "score": 0.45,
+          "chain_length": 1,
+          "sum_chain": 27
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "yu-gi-oh-vrains",
+      "url": "https://www.animefillerlist.com/shows/yu-gi-oh-vrains",
+      "candidates": [
+        {
+          "kitsu_id": "13189",
+          "title": "Yu\u2606Gi\u2606Oh! VRAINS",
+          "score": 0.6,
+          "chain_length": 1,
+          "sum_chain": 120
+        },
+        {
+          "kitsu_id": "42899",
+          "title": "Yu\u2606Gi\u2606Oh! Sevens",
+          "score": 0.48,
+          "chain_length": 1,
+          "sum_chain": 92
+        },
+        {
+          "kitsu_id": "4042",
+          "title": "Yu\u2606Gi\u2606Oh! 5D's: Shinkasuru Kettou! Stardust vs. Red Demon's",
+          "score": 0.45,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "yu-gi-oh-zexal",
+      "url": "https://www.animefillerlist.com/shows/yu-gi-oh-zexal",
+      "candidates": [
+        {
+          "kitsu_id": "5995",
+          "title": "Yu\u2606Gi\u2606Oh! Zexal",
+          "score": 0.6,
+          "chain_length": 2,
+          "sum_chain": 146
+        },
+        {
+          "kitsu_id": "7263",
+          "title": "Yu\u2606Gi\u2606Oh! Zexal Second",
+          "score": 0.56,
+          "chain_length": 2,
+          "sum_chain": 146
+        },
+        {
+          "kitsu_id": "507",
+          "title": "Yu\u2606Gi\u2606Oh!",
+          "score": 0.489,
+          "chain_length": 1,
+          "sum_chain": 27
+        }
+      ],
+      "reason": "chain_count_mismatch"
+    },
+    {
+      "slug": "yu-no-girl-who-chants-love-bound-world",
+      "url": "https://www.animefillerlist.com/shows/yu-no-girl-who-chants-love-bound-world",
+      "candidates": [
+        {
+          "kitsu_id": "13469",
+          "title": "Kono Yo no Hate de Koi wo Utau Shoujo YU-NO",
+          "score": 0.89,
+          "chain_length": 1,
+          "sum_chain": 26
+        },
+        {
+          "kitsu_id": "42485",
+          "title": "Kono Yo no Hate de Koi wo Utau Shoujo YU-NO: Mugen no Heiretsu Sekai",
+          "score": 0.47,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "42484",
+          "title": "Kono Yo no Hate de Koi wo Utau Shoujo YU-NO Recap",
+          "score": 0.461,
+          "chain_length": 1,
+          "sum_chain": 1
+        }
+      ],
+      "reason": "low_confidence"
+    },
+    {
+      "slug": "zom-100-bucket-list-dead",
+      "url": "https://www.animefillerlist.com/shows/zom-100-bucket-list-dead",
+      "candidates": [
+        {
+          "kitsu_id": "46954",
+          "title": "Zom 100: Zombie ni Naru made ni Shitai 100 no Koto",
+          "score": 0.524,
+          "chain_length": 1,
+          "sum_chain": 12
+        },
+        {
+          "kitsu_id": "50001",
+          "title": "Zom 100: Zombie ni Naru made ni Shitai 100 no Koto Recap",
+          "score": 0.472,
+          "chain_length": 1,
+          "sum_chain": 1
+        },
+        {
+          "kitsu_id": "5782",
+          "title": "Bucket de Gohan",
+          "score": 0.351,
+          "chain_length": 1,
+          "sum_chain": 20
+        }
+      ],
+      "reason": "low_confidence"
+    }
+  ]
 }

@@ -1,0 +1,80 @@
+{
+  "anidb_id": 10951,
+  "anilist_id": 21196,
+  "episodes": {
+    "1": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Frightened Corpse"
+    },
+    "10": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "The Attacking Weak"
+    },
+    "11": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Burning Life"
+    },
+    "12": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Iron Fortress"
+    },
+    "2": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Never-Ending Night"
+    },
+    "3": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Prayer Offer"
+    },
+    "4": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Flowing Blood"
+    },
+    "5": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Inescapable Darkness"
+    },
+    "6": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Gathering Light"
+    },
+    "7": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Begging The Heavens"
+    },
+    "8": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "The Silent Hunter"
+    },
+    "9": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Fang of Ruin"
+    }
+  },
+  "kitsu_id": "10036",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 28623,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:10:48Z",
+      "url": "https://www.animefillerlist.com/shows/kabaneri-iron-fortress"
+    }
+  ],
+  "title": "Koutetsujou no Kabaneri",
+  "title_english": "Koutetsujou no Kabaneri",
+  "total_episodes": 12
+}

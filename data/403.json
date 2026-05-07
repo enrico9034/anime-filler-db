@@ -1,0 +1,215 @@
+{
+  "anidb_id": 287,
+  "anilist_id": 440,
+  "episodes": {
+    "1": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "The Rose Bride"
+    },
+    "10": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Nanami's Precious Thing"
+    },
+    "11": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Gracefully Cruel - The One Who Picks That Flower"
+    },
+    "12": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "For Friendship, Perhaps"
+    },
+    "13": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "Tracing a Path"
+    },
+    "14": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "The Boys of The Black Rose"
+    },
+    "15": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "The Landscape Framed by Kozue"
+    },
+    "16": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "The Cowbell of Happiness"
+    },
+    "17": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "The Thorns of Death"
+    },
+    "18": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Mitsuru's Impatience"
+    },
+    "19": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "A Song for a Kingdom Now Lost"
+    },
+    "2": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "For Whom the Rose Smiles"
+    },
+    "20": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Wakaba Flourishing"
+    },
+    "21": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Vermin"
+    },
+    "22": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Nemuro Memorial Hall"
+    },
+    "23": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "The Terms of a Duelist"
+    },
+    "24": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "The Secret Nanami Diary"
+    },
+    "25": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Their Eternal Apocalypse"
+    },
+    "26": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Miki's Nest Box (The Sunlit Garden - Arranged)"
+    },
+    "27": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "Nanami's Egg"
+    },
+    "28": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Whispers in the Dark"
+    },
+    "29": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Azure Paler Than the Sky"
+    },
+    "3": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "On the Night of the Ball"
+    },
+    "30": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "The Barefoot Girl"
+    },
+    "31": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Her Tragedy"
+    },
+    "32": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "The Romance of the Dancing Girls"
+    },
+    "33": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "The Prince Who Runs Through the Night"
+    },
+    "34": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "The Rose Crest"
+    },
+    "35": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "The Love That Blossomed in Wintertime"
+    },
+    "36": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "And Thus Opens the Doorway of Night"
+    },
+    "37": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "The One to Revolutionize the World"
+    },
+    "38": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "End of the World"
+    },
+    "39": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "And Someday, Together, We'll Shine"
+    },
+    "4": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "The Sunlit Garden - Prelude"
+    },
+    "5": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "The Sunlit Garden - Finale"
+    },
+    "6": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Take Care, Miss Nanami!"
+    },
+    "7": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Unfulfilled Juri"
+    },
+    "8": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "Curried High Trip"
+    },
+    "9": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "The Castle Said to Hold Eternity"
+    }
+  },
+  "kitsu_id": "403",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 440,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:11:00Z",
+      "url": "https://www.animefillerlist.com/shows/revolutionary-girl-utena"
+    }
+  ],
+  "title": "Shoujo Kakumei Utena",
+  "title_english": "Shoujo Kakumei Utena",
+  "total_episodes": 39
+}

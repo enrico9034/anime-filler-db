@@ -1,0 +1,80 @@
+{
+  "anidb_id": 10905,
+  "anilist_id": 20931,
+  "episodes": {
+    "1": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Death Seven Darts"
+    },
+    "10": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Story Teller"
+    },
+    "11": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Memento Mori"
+    },
+    "12": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Suicide Tour"
+    },
+    "2": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Death Reverse"
+    },
+    "3": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Rolling Ballade"
+    },
+    "4": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Death Arcade"
+    },
+    "5": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Death March"
+    },
+    "6": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Cross Heart Attack"
+    },
+    "7": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Alcohol Poison"
+    },
+    "8": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Death Rally"
+    },
+    "9": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Death Counter"
+    }
+  },
+  "kitsu_id": "9969",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 28223,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:10:33Z",
+      "url": "https://www.animefillerlist.com/shows/death-parade"
+    }
+  ],
+  "title": "Death Parade",
+  "title_english": "Death Parade",
+  "total_episodes": 12
+}

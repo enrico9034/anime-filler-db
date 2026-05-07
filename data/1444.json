@@ -1,0 +1,1035 @@
+{
+  "anidb_id": 4747,
+  "anilist_id": 1604,
+  "episodes": {
+    "1": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "What!? I'm a Tenth-Generation Mafia Boss!?"
+    },
+    "10": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "Gahaha! The Exploding Lunch Box!"
+    },
+    "100": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Night Before the Raid"
+    },
+    "101": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Night Attack"
+    },
+    "102": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Mission Start"
+    },
+    "103": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The First Barrier"
+    },
+    "104": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Magician of Fate"
+    },
+    "105": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Regret"
+    },
+    "106": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Student's Maturation"
+    },
+    "107": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Absolute Desperation"
+    },
+    "108": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "A Man's Box Weapon"
+    },
+    "109": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Captive"
+    },
+    "11": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Gyoza Buns of Love and Death!?"
+    },
+    "110": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Secret of Merone Base"
+    },
+    "111": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Enemy is Octopus Head"
+    },
+    "112": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Boomerang Trap"
+    },
+    "113": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Lightning Strikes Again"
+    },
+    "114": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Storm Guardian, Stands"
+    },
+    "115": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "SISTEMA C.A.I."
+    },
+    "116": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Difference in Resolve"
+    },
+    "117": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Storm Fights Back"
+    },
+    "118": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Princess's Conviction"
+    },
+    "119": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "Interval Between Battles"
+    },
+    "12": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Master's Training! Strengthening Program"
+    },
+    "120": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Virtual Space"
+    },
+    "121": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Two Battles"
+    },
+    "122": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Ultimate Swordsman"
+    },
+    "123": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Teachings of the Sword Emperor"
+    },
+    "124": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Obstructing Mist"
+    },
+    "125": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "More Intruders"
+    },
+    "126": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Strongest versus The Strongest"
+    },
+    "127": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "A Bewitching Flower"
+    },
+    "128": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Head Prefect Comes"
+    },
+    "129": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Operation X"
+    },
+    "13": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "New Spring! The Hundred Million Yen Contest"
+    },
+    "130": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Resolve and Irritation"
+    },
+    "131": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Rampage"
+    },
+    "132": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Final Block Of Defense"
+    },
+    "133": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "A Game-Changing Move"
+    },
+    "134": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Hell Knight"
+    },
+    "135": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Arrival"
+    },
+    "136": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Revealed Truth"
+    },
+    "137": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Main Battle in Italy"
+    },
+    "138": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Twin Princes"
+    },
+    "139": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Furious Roar"
+    },
+    "14": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "First Date!? Hell's Zoo"
+    },
+    "140": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Another Sky"
+    },
+    "141": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "Reunion"
+    },
+    "142": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "The Strongest Seven"
+    },
+    "143": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Trial #1"
+    },
+    "144": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "The Arcobaleno Seals"
+    },
+    "145": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Guardian Showdown! Cloud and Mist"
+    },
+    "146": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Box Weapon Prototype"
+    },
+    "147": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Catch the Wind"
+    },
+    "148": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Two Successors of the Sky"
+    },
+    "149": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Reborn's Trial"
+    },
+    "15": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Clash! Survival Snow Battle"
+    },
+    "150": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "A Path is Closed Off"
+    },
+    "151": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Once the Rainbow is Complete"
+    },
+    "152": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "A Boss' Resolve"
+    },
+    "153": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "The Final Seal"
+    },
+    "154": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "To the Next Battle"
+    },
+    "155": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Real Six Funeral Wreaths"
+    },
+    "156": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Inspiring Allies"
+    },
+    "157": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Namimori Holiday"
+    },
+    "158": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "A Warm Place"
+    },
+    "159": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "For My Friends"
+    },
+    "16": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Escape From Death Mountain!"
+    },
+    "160": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Gaining Mobility"
+    },
+    "161": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Airbike"
+    },
+    "162": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Sky Vongola Box"
+    },
+    "163": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Terror! Turmoil on Base"
+    },
+    "164": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Vongola Box, Training Begins"
+    },
+    "165": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Boycott Declared"
+    },
+    "166": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "With the Same Heart"
+    },
+    "167": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Day of the Battle"
+    },
+    "168": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Choice Begins"
+    },
+    "169": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Sky Lion: Leone di Cieli ver. Vongola"
+    },
+    "17": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Don't Make a Noise When You're Hospitalized"
+    },
+    "170": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Fateful Showdown"
+    },
+    "171": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Revenge"
+    },
+    "172": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Kikyo's Assault"
+    },
+    "173": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Choice Ends"
+    },
+    "174": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Truth about the Future"
+    },
+    "175": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Yuni Comes"
+    },
+    "176": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Escape"
+    },
+    "177": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "After the Battle"
+    },
+    "178": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "The Primo Family Arrives!"
+    },
+    "179": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Inheritance Begins"
+    },
+    "18": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Poisoned Love Chocolates"
+    },
+    "180": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "The Duty of the Rain Guardian"
+    },
+    "181": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Furious Bolt of Lightning"
+    },
+    "182": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Silent Storm"
+    },
+    "183": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Aloof Cloud"
+    },
+    "184": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Sunny then Cloudy"
+    },
+    "185": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "The Trap is Set"
+    },
+    "186": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Bewitching Mist"
+    },
+    "187": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Memories of Betrayal"
+    },
+    "188": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Primo's Will"
+    },
+    "189": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "The Family's Resolve"
+    },
+    "19": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "100% Accuracy? Ranking Anything"
+    },
+    "190": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Real Six Funeral Wreaths Attack!"
+    },
+    "191": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Open Carnage Box"
+    },
+    "192": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Alaude's Handcuffs"
+    },
+    "193": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Daemon Spade's Devil Lens"
+    },
+    "194": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Final Battle Begins"
+    },
+    "195": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "G's Archery"
+    },
+    "196": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Lambo's Shield"
+    },
+    "197": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Knuckle's Maximum Break"
+    },
+    "198": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Last Real Funeral Wreath"
+    },
+    "199": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "GHOST Awakens"
+    },
+    "2": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The End of the School?!"
+    },
+    "20": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Sudden Attack"
+    },
+    "200": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Sky Full of Desire"
+    },
+    "201": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Precious Moments in Time"
+    },
+    "202": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Sea. Clam. Rainbow."
+    },
+    "203": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "To a New Future"
+    },
+    "21": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Wounded Friends"
+    },
+    "22": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Unforeseen Evil Influence"
+    },
+    "23": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Final Deathperation Shot"
+    },
+    "24": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Fighting Back in Different Ways"
+    },
+    "25": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "I Want to Win! Moment of Awakening"
+    },
+    "26": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The End and From Then On"
+    },
+    "27": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Eat Sushi to Celebrate Moving Up a Grade"
+    },
+    "28": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "No Way! I Killed Him?"
+    },
+    "29": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "Her Lover is Broccoli?"
+    },
+    "3": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Shocking! Cooking With Love and Horror!"
+    },
+    "30": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Hide and Seek on a Luxury Cruise"
+    },
+    "31": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Welcome to Mafia Land"
+    },
+    "32": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "A Shark Showed Up in the Public Pool"
+    },
+    "33": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "A Summer Filled With Debt?"
+    },
+    "34": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Varia Arrive"
+    },
+    "35": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Seven Vongola Rings"
+    },
+    "36": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Tutors on the Move"
+    },
+    "37": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Teacher and Student Together"
+    },
+    "38": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Selfish Baby Cow Vanishes"
+    },
+    "39": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Unseen Enemies' Goal"
+    },
+    "4": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Eek! A Maiden's Heart Can Destroy!"
+    },
+    "40": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Battle of the Rings Begins!"
+    },
+    "41": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Guardian of the Sun Ring's Feelings"
+    },
+    "42": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Power to Overcome Adversity"
+    },
+    "43": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Thunder Strike from Twenty Years Later"
+    },
+    "44": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Stolen Sky Ring"
+    },
+    "45": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Raging Storm Battle"
+    },
+    "46": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Reason to Fight"
+    },
+    "47": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Strongest, Invincible Style"
+    },
+    "48": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Flow of Battle"
+    },
+    "49": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Requiem Rain"
+    },
+    "5": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Leader of the Disciplinary Committee Kills Time."
+    },
+    "50": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Guardian of the Mist Ring Arrives!?"
+    },
+    "51": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Illusion vs. Illusion"
+    },
+    "52": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Truth About the Mist"
+    },
+    "53": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "A Hint of Uneasiness"
+    },
+    "54": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Cloud Guardian's Rampage"
+    },
+    "55": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Determination"
+    },
+    "56": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Gokudera's Story"
+    },
+    "57": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Sky Ring Battle Begins!"
+    },
+    "58": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Flame of Fury"
+    },
+    "59": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Supporters"
+    },
+    "6": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Ni-Hao Gyoza Fist!"
+    },
+    "60": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Deathperate Zero Point Breakthrough"
+    },
+    "61": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Zero Point Breakthrough Revised"
+    },
+    "62": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Tactics"
+    },
+    "63": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Freezing Flame"
+    },
+    "64": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Truth Behind The Rage"
+    },
+    "65": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Conclusion!"
+    },
+    "66": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Shivering Ghost"
+    },
+    "67": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Vongola-style Open House"
+    },
+    "68": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Happy? Wedding"
+    },
+    "69": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Crazy Criminal Brother Trio"
+    },
+    "7": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "To the Limit! Passionate Brother!"
+    },
+    "70": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Misfortune of Shoichi Irie"
+    },
+    "71": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Fighting Spirit! Absolute Evil Fist"
+    },
+    "72": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Expulsion Crisis"
+    },
+    "73": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "Mother's Day Vongola-style"
+    },
+    "74": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The World 10 Years Later"
+    },
+    "75": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Secret Base"
+    },
+    "76": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Search for the Guardians"
+    },
+    "77": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Flame of Resolve"
+    },
+    "78": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Clues to The Past"
+    },
+    "79": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The First Trial"
+    },
+    "8": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Senior Boss Cares About the Family."
+    },
+    "80": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Discord"
+    },
+    "81": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Combination"
+    },
+    "82": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Strongest Guardian"
+    },
+    "83": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Information Divulged"
+    },
+    "84": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "The Long Road Home"
+    },
+    "85": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Where's the Base?"
+    },
+    "86": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Most Terrifying Tutor"
+    },
+    "87": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Succession"
+    },
+    "88": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "7\u00b3 Policy"
+    },
+    "89": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Piano of Sorrow"
+    },
+    "9": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Life-shortening Skullitis"
+    },
+    "90": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Gufo di Pioggia"
+    },
+    "91": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "What You Believe In"
+    },
+    "92": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Your Choice"
+    },
+    "93": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Level D Security Alert"
+    },
+    "94": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Identity Revealed"
+    },
+    "95": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Determination"
+    },
+    "96": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "X BURNER"
+    },
+    "97": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "The Great Chase"
+    },
+    "98": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Declaration of War"
+    },
+    "99": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Final Trial"
+    }
+  },
+  "kitsu_id": "1444",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 1604,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:11:00Z",
+      "url": "https://www.animefillerlist.com/shows/katekyo-hitman-reborn"
+    }
+  ],
+  "title": "Katekyou Hitman Reborn!",
+  "title_english": "Katekyou Hitman Reborn!",
+  "total_episodes": 203
+}

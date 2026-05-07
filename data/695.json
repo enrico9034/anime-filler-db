@@ -1,0 +1,70 @@
+{
+  "anidb_id": 3296,
+  "anilist_id": 777,
+  "episodes": {
+    "1": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Hellsing I"
+    },
+    "10": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Hellsing X"
+    },
+    "2": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Hellsing II"
+    },
+    "3": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Hellsing III"
+    },
+    "4": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Hellsing IV"
+    },
+    "5": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Hellsing V"
+    },
+    "6": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Hellsing VI"
+    },
+    "7": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Hellsing VII"
+    },
+    "8": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Hellsing VIII"
+    },
+    "9": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Hellsing IX"
+    }
+  },
+  "kitsu_id": "695",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 777,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:10:45Z",
+      "url": "https://www.animefillerlist.com/shows/hellsing-ultimate"
+    }
+  ],
+  "title": "Hellsing Ultimate",
+  "title_english": "Hellsing Ultimate",
+  "total_episodes": 10
+}

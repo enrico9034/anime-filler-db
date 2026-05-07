@@ -1,0 +1,85 @@
+{
+  "anidb_id": 8861,
+  "anilist_id": 12293,
+  "episodes": {
+    "1": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "Tale of the Beginning"
+    },
+    "10": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Turbulent Demon King, The Sun Hero"
+    },
+    "11": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "Princess Shrine Maiden of the Long Sword"
+    },
+    "12": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "The Sword of Ama no Murakumo"
+    },
+    "13": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Tale of the God-Slayer"
+    },
+    "2": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "The Landscape with a King"
+    },
+    "3": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "From Afar, An Enemy Comes"
+    },
+    "4": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Rogue Athena"
+    },
+    "5": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Unpleasant Days"
+    },
+    "6": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Kings Converse"
+    },
+    "7": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Wind, Rain, Wolf"
+    },
+    "8": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "A Hero Arrives"
+    },
+    "9": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Missing King"
+    }
+  },
+  "kitsu_id": "6702",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 12293,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:10:30Z",
+      "url": "https://www.animefillerlist.com/shows/campione"
+    }
+  ],
+  "title": "Campione! Matsurowanu Kamigami to Kamigoroshi no Maou",
+  "title_english": "Campione! Matsurowanu Kamigami to Kamigoroshi no Maou",
+  "total_episodes": 13
+}

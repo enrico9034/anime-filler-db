@@ -1,0 +1,150 @@
+{
+  "anidb_id": 963,
+  "anilist_id": 1108,
+  "episodes": {
+    "1": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "An Incredible Mission"
+    },
+    "10": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "A Braveheart at Lintow Barrier"
+    },
+    "11": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Dreadful Weapons"
+    },
+    "12": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "General Fun-Faze vs Commander Wenzon"
+    },
+    "13": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Taikun meets Lord Chi-Chan"
+    },
+    "14": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "The Seiki Army Marches North"
+    },
+    "15": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "The Shisei's Fierce Attack"
+    },
+    "16": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "The Houshined Shisei"
+    },
+    "17": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "The Melody of the Chinese Fiddle Drifts in Su Castle"
+    },
+    "18": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "The Brothers Return to the Wilderness"
+    },
+    "19": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Chouka Goes Up In Flames"
+    },
+    "2": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "First Hunt of a Soul"
+    },
+    "20": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "The Yin Dynasty Falls"
+    },
+    "21": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Dakki is Houshined"
+    },
+    "22": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Battle at Mount Kunlun"
+    },
+    "23": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Taikoubou is Cornered in Gyokukyo Palace"
+    },
+    "24": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Genshitenson Shows Taikoubou the Future"
+    },
+    "25": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Taikoubou Lowers a Fishing Hook Into the River of Reminiscence"
+    },
+    "26": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Taikoubou Shows the Way"
+    },
+    "3": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "An Android Called Naza"
+    },
+    "4": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "An Astonishing Secret of Naza"
+    },
+    "5": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Lord Chi-Chan Escapes from the Capital"
+    },
+    "6": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "A Thundering Warrior"
+    },
+    "7": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Queen Chiang is Arrested"
+    },
+    "8": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Challenge of Yang-Toe"
+    },
+    "9": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Rebel of General Fun-Faze"
+    }
+  },
+  "kitsu_id": "993",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 1108,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:11:04Z",
+      "url": "https://www.animefillerlist.com/shows/soul-hunter"
+    }
+  ],
+  "title": "Senkaiden Houshin Engi",
+  "title_english": "Senkaiden Houshin Engi",
+  "total_episodes": 26
+}

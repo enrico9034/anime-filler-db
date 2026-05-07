@@ -1,0 +1,30 @@
+{
+  "anidb_id": 631,
+  "anilist_id": 822,
+  "episodes": {
+    "1": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Beyond Impact Blue"
+    },
+    "2": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Sentimental White"
+    }
+  },
+  "kitsu_id": "729",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 822,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:10:46Z",
+      "url": "https://www.animefillerlist.com/shows/initial-d-extra-stage"
+    }
+  ],
+  "title": "Initial D Extra Stage",
+  "title_english": "Initial D Extra Stage",
+  "total_episodes": 2
+}

@@ -1,0 +1,675 @@
+{
+  "anidb_id": 11210,
+  "anilist_id": 21175,
+  "episodes": {
+    "1": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "The Peace Reward - Who Will Get the 100 Million Zeni?"
+    },
+    "10": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Unleash It, Goku! The Power of the Super Saiyan God!!"
+    },
+    "100": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Out Of Control! The Savage Berserker Awakens!!"
+    },
+    "101": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Impending Warriors of Justice! The Pride Troopers!!"
+    },
+    "102": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Power of Love Explodes?! Universe 2's Little Witch Warriors!!"
+    },
+    "103": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Gohan, Show No Mercy! Showdown With Universe 10!!"
+    },
+    "104": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Ultimate High Speed Battle Begins! Goku and Hit Join Forces!!"
+    },
+    "105": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "A Desperate Battle! Master Roshi's Sacrifice!!"
+    },
+    "106": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Find Him! Death Match With An Invisible Attacker!!"
+    },
+    "107": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Revenge \"F\"! The Cunning Trap?!"
+    },
+    "108": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Frieza and Frost! Conjoined Malice?!"
+    },
+    "109": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Ultimate Enemy Approaches Goku! Now, Let Loose! The Killer Spirit Bomb!!"
+    },
+    "11": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Let's Keep Going, Beerus Sama! Our Battle of Gods!"
+    },
+    "110": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Son Goku Wakes! New Level of The Awakened!!"
+    },
+    "111": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Surreal Supreme Battle! Hit vs Jiren!!"
+    },
+    "112": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "A Saiyan's Vow! Vegeta's Resoution!!"
+    },
+    "113": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "With Great Joy! The Repeat Battle-Crazy Saiyan Fight!!"
+    },
+    "114": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Intimidating Passion! The Birth of a New Super Warrior!!"
+    },
+    "115": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Goku vs Kefla! Super Saiyan Blue Defeated?!"
+    },
+    "116": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Sign of a Comeback! Ultra Instinct's Huge Explosion!!"
+    },
+    "117": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Showdown of Love! Androids vs Universe 2!!"
+    },
+    "118": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Accelerated Tragedy - Vanishing Universes..."
+    },
+    "119": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Unavoidable?! The Fierce Stealth Attack!!"
+    },
+    "12": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Universe Crumbles?! Clash! God of Destruction Vs. Super Saiyan God"
+    },
+    "120": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Perfect Survival Tactic! Universe 3's Menacing Assassin!!"
+    },
+    "121": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "All-Out War! The Ultimate Quadruple Merge vs Universe 7's Full-Scale Attack!!"
+    },
+    "122": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "For One's Own Pride! Vegeta's Challenge to be the Strongest!!"
+    },
+    "123": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Body and Soul, Full Power Release! Goku and Vegeta!!"
+    },
+    "124": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Fiercely Overwhelming Assault! Gohan's Last Stand!!"
+    },
+    "125": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "With Imposing Presence! God of Destruction Toppo Descends!!"
+    },
+    "126": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Surpass Even a God! Vegeta's Desperate Blow!!"
+    },
+    "127": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Approaching Wall! The Final Barrier of Hope!!"
+    },
+    "128": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Noble Pride to the End! Vegeta Falls!!"
+    },
+    "129": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Limit Super Surpassed! Ultra Instinct Mastered!!"
+    },
+    "13": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Goku, Surpass the Super Saiyan God!"
+    },
+    "130": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Greatest Showdown of All Time! The Ultimate Survival Battle!!"
+    },
+    "131": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Miraculous Conclusion! Farewell, Goku! Until We Meet Again!!"
+    },
+    "14": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "This Is Every Ounce of Power I Have! The Battle of Gods' Conclusion!"
+    },
+    "15": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Make a Miracle, Satan the Hero! A Challenge from Outer Space"
+    },
+    "16": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Vegeta Becomes an Apprentice?! Winning Whis Over!"
+    },
+    "17": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Pan is Born! And Goku Goes on a Training Trip?!"
+    },
+    "18": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "I'm Here, Too! Training Begins On Beerus' Planet!"
+    },
+    "19": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Despair Rises! The Emperor of Evil, Frieza, Resurrected!"
+    },
+    "2": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "To the Promised Resort! Vegeta Goes on a Family Trip!?"
+    },
+    "20": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Jaco's Warning! Frieza and His 1000 Troops Approach"
+    },
+    "21": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Start of Revenge! the Malice of Frieza Army Strikes Gohan!"
+    },
+    "22": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Change! an Unexpected Return! His Name Is Ginyu!!"
+    },
+    "23": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Earth! Gohan! Absolute Peril! Hurry and Get Here, Son Goku!!"
+    },
+    "24": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Clash! Frieza Vs Son Goku - This Is The Result of My Training!"
+    },
+    "25": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "An All-Out Battle! The Revenge of Golden Frieza"
+    },
+    "26": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "A Glint of Hope Shines Through in a Crisis! Time to Fight Back, Son Goku!"
+    },
+    "27": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Earth Explodes?! The Deciding Kamehameha"
+    },
+    "28": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The God of Destruction from Universe 6 - His Name Is Champa"
+    },
+    "29": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Martial Arts Match Has Been Decided! The Team Captain Is Stronger Than Goku"
+    },
+    "3": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Where's the Rest of the Dream?! In Search of the Super Saiyan God!"
+    },
+    "30": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "A Review Before the 'Martial Arts Match' - Who Are the Last Two Members?!"
+    },
+    "31": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Off to Zuno Sama's! Find Out Where Super Dragon Balls Are!"
+    },
+    "32": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Match Begins! Let's All Go to the Nameless Planet!"
+    },
+    "33": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Behold, Universe 6! This Is the Super Saiyan? Son Goku!"
+    },
+    "34": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Piccolo Vs. Frost - Put It All on the Special Beam Cannon!"
+    },
+    "35": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Turn Rage into Strength! Vegeta's Full-On Battle"
+    },
+    "36": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "An Unexpected Desperate Battle! Vegeta's Furious Explosion!"
+    },
+    "37": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Don't Forget Your Saiyan Pride! Vegeta Vs the Saiyan of Universe 6"
+    },
+    "38": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Ultimate Warrior of Universe 6! Assassin Hit Appears!!"
+    },
+    "39": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Advanced 'Time-Skip' Fights Back?! Will it Come Forth? Goku's New Technique!"
+    },
+    "4": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Aim for the Dragon Balls! Pilaf Gang in Action!"
+    },
+    "40": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "At Last, It Comes to an End! Is the Winner Beerus? Or is it Champa?"
+    },
+    "41": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Come, God of Dragons - And Pretty Please Grant My Wish!"
+    },
+    "42": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Trouble at the Victory Celebration! Showdown at Last?! Monaka vs. Son Goku"
+    },
+    "43": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Goku's 'Ki' is Out of Control?! Looking After Pan is A Lot of Trouble"
+    },
+    "44": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Seal of Planet Potofu - Secret of the Superhuman Water is Unleashed"
+    },
+    "45": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Vegeta Disappears?! The Threat Of Duplicated Vegeta!"
+    },
+    "46": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Goku vs. Duplicated Vegeta! Who's Gonna Win?!"
+    },
+    "47": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "An SOS from the Future! A Dark New Enemy Emerges!!"
+    },
+    "48": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Hope!! Once More Awaken in the Present, Trunks"
+    },
+    "49": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "A Message from the Future - Goku Black Strikes!"
+    },
+    "5": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Ultimate Fight on King Kai's Planet! Goku Vs the God of Destruction Beerus"
+    },
+    "50": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Goku Vs Black! The Closed Path to the Future"
+    },
+    "51": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Feelings That Travel Beyond Time - Trunks and Mai"
+    },
+    "52": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Teacher and Student Reunited - Son Gohan and \"Future\" Trunks"
+    },
+    "53": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Uncover Black's Identity! To the Sacred World of the Kais!"
+    },
+    "54": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The One Who Inherits the Saiyan Blood - Trunk's Resolve"
+    },
+    "55": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "I Want to See Son Goku - Zen-Oh Sama's Summoning!"
+    },
+    "56": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Rematch With Goku Black! Super Saiyan Ros\u00e9 Appears"
+    },
+    "57": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The God With the Immortal Body - Zamasu Descends"
+    },
+    "58": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Zamasu and Black - The Mystery of the Two Deepens"
+    },
+    "59": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Protect Supreme Kai Gowasu \u2014 Destroy Zamasu!"
+    },
+    "6": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Don't Anger the God of Destruction! Excitement at the Birthday Party"
+    },
+    "60": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Back to the Future - Goku Black's Identity is Revealed!!"
+    },
+    "61": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Zamasu's Ambition \u2014 The Awful \"Zero Mortal Plan\" Is Revealed"
+    },
+    "62": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "I'll Protect the World! Trunks\u2019 Furious Super Power Explodes!!"
+    },
+    "63": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Don\u2019t Disrespect Saiyan Cells! Vegeta\u2019s Heroic Battle Begins!!"
+    },
+    "64": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Revere Him! Praise Him! Fusion Zamasu's Explosive Birth!!"
+    },
+    "65": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Is This the Final Judgement?! The Ultimate Power of the Absolute God"
+    },
+    "66": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Climactic Battle! The Miraculous Power of a Relentless Warrior!"
+    },
+    "67": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "With New Hope!! In Our Hearts - Farewell, Trunks"
+    },
+    "68": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Come Forth, Shenron! Whose Wish Will Be Granted?!"
+    },
+    "69": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Goku vs Arale! A Ridiculous Battle Will End The Earth?!"
+    },
+    "7": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "How Dare You Hurt My Bulma! Vegeta's Sudden, Angry Shift?!"
+    },
+    "70": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Champa's Challenge! This Time We Fight With Baseball!"
+    },
+    "71": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "The Death of Goku! The Guaranteed Assassination Mission"
+    },
+    "72": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Will There Be A Counterattack?! The Invisible Killing Strike!!"
+    },
+    "73": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Gohan's Misfortune! An Unexpected Great Saiyaman Movie?!"
+    },
+    "74": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "For the Ones He Loves! The Unbeatable Great Saiyaman!!"
+    },
+    "75": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Goku and Krillin Back to the Old Training Grounds"
+    },
+    "76": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Defeat These Terrifying Enemies! Krillin's Fighting Spirit Returns!"
+    },
+    "77": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Let's Do it, Zen-Oh Sama! The All-Universe Martial Arts Tournament!!"
+    },
+    "78": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "The Gods of Every Universe In Shock?! Losers Erased In The Tournament Of Power"
+    },
+    "79": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Universe 9\u2019s Basil The Kicker VS Universe 7\u2019s Majin Buu!!"
+    },
+    "8": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Goku Arrives! A Last Chance from Beerus Sama?!"
+    },
+    "80": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Awaken Your Sleeping Battle Spirit! Son Gohan's Fight!!"
+    },
+    "81": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Bergamo The Crusher VS Son Goku! Which One Wields The Limitless Power!?"
+    },
+    "82": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Never Forgive Son Goku! Toppo The Warrior Of Justice Intrudes!!"
+    },
+    "83": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Form the Universe 7 Representing Team! Who are the Strongest Ten?!"
+    },
+    "84": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Son Goku The Recruiter Invites Krillin And No. 18"
+    },
+    "85": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Universes Begin To Make Their Moves Their Individual Motives"
+    },
+    "86": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Fists Cross For The First Time! Android #17 Vs Son Goku!!"
+    },
+    "87": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Hunt the Poachers! Goku and No. 17's United Front!!"
+    },
+    "88": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Gohan And Piccolo Teacher And Pupil Clash In Max Training!"
+    },
+    "89": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "An Unknown Beauty Appears! The Tenshin-style Dojo's Mystery?!"
+    },
+    "9": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Sorry for the Wait, Beerus Sama. The Super Saiyan God is Finally Born!"
+    },
+    "90": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "See The Wall That Must Be Passed! Goku Vs Gohan"
+    },
+    "91": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Which Universe Will Survive?! The Strongest Warriors Are Gathering!!"
+    },
+    "92": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Emergency Development! The Incomplete Ten Members!!"
+    },
+    "93": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "You're The Tenth Warrior! Goku Goes To See Frieza!!"
+    },
+    "94": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "The Emperor of Evil Returns! A Reception of Mysterious Assassins?!"
+    },
+    "95": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "The Worst! The Most Evil! Frieza's Rampage!!"
+    },
+    "96": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Time Is Here! To The World Of Void For The Fate Of The Universe!!"
+    },
+    "97": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Survive! The Tournament Of Power Begins At Last!!"
+    },
+    "98": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Oh, Uncertainty! A Universe  Despairs!!"
+    },
+    "99": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Show Them! Krillin's True Power!!"
+    }
+  },
+  "kitsu_id": "10879",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 30694,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:10:36Z",
+      "url": "https://www.animefillerlist.com/shows/dragon-ball-super"
+    }
+  ],
+  "title": "Dragon Ball Super",
+  "title_english": "Dragon Ball Super",
+  "total_episodes": 131
+}

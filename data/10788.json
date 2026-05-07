@@ -1,0 +1,135 @@
+{
+  "anidb_id": 11167,
+  "anilist_id": 21127,
+  "episodes": {
+    "1": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Missing Link of the Annihilator -Absolute Zero-"
+    },
+    "10": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Pandora of Provable Existence -Forbidden Cubicle-"
+    },
+    "11": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Pandora of Forgotten Existence -Sealed Reliquary-"
+    },
+    "12": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Mother Goose of Mutual Recursion -Recursive Mother Goose-"
+    },
+    "13": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Mother Goose of Diffractive Recitativo -Diffraction Mother Goose-"
+    },
+    "14": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Recognition of the Elastic Limit -Presage or Recognize-"
+    },
+    "15": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Recognition of the Asymptotic Line -Recognize Asymptote-"
+    },
+    "16": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Altair of the Point at Infinity -Vega and Altair-"
+    },
+    "17": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Altair of the Hyperbolic Plane -Beltrami Pseudosphere-"
+    },
+    "18": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Altair of Translational Symmetry -Translational Symmetry-"
+    },
+    "19": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Altair of the  Cyclic Coordinate -Time Leap Machine-"
+    },
+    "2": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Epigraph of the Closed Curve -Closed Epigraph-"
+    },
+    "20": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Rinascimento of the Unwavering Promise -Promised Rinascimento-"
+    },
+    "21": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Rinascimento of Image Formation -Return of Phoenix-"
+    },
+    "22": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Rinascimento of Projection -Project Amadeus-"
+    },
+    "23": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Arc Light of the Point at Infinity -Arc-light of the Sky-"
+    },
+    "3": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Protocol of the Two Sided Gospel -X-day Protocol-"
+    },
+    "4": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Solitude of the Mournful Flow -A Stray Sheep-"
+    },
+    "5": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Solitude of the Astigmatism -Entangled Sheep-"
+    },
+    "6": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Eclipse of Orbital Ordering -The Orbital Eclipse-"
+    },
+    "7": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Eclipse of Vibronic Transition -Vibronic Transition-"
+    },
+    "8": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Dual of Antinomy -Antinomic Dual-"
+    },
+    "9": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Pandora of Eternal Return -Pandora's Box-"
+    }
+  },
+  "kitsu_id": "10788",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 30484,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:11:05Z",
+      "url": "https://www.animefillerlist.com/shows/steins-gate-0"
+    }
+  ],
+  "title": "Steins;Gate 0",
+  "title_english": "Steins;Gate 0",
+  "total_episodes": 23
+}

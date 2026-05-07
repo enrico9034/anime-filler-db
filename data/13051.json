@@ -1,0 +1,1485 @@
+{
+  "anidb_id": 12661,
+  "anilist_id": 97938,
+  "episodes": {
+    "1": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "Boruto Uzumaki!"
+    },
+    "10": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "The Ghost Incident: The Investigation Begins!"
+    },
+    "100": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "The Predestined Path"
+    },
+    "101": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Jugo\u2019s Reinforcements"
+    },
+    "102": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Melee!"
+    },
+    "103": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Migration Season"
+    },
+    "104": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "The Little Roommate"
+    },
+    "105": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "A Wound on the Heart"
+    },
+    "106": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Steam Ninja Scrolls: The S-Rank Mission!"
+    },
+    "107": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Steam Ninja Scrolls: The Dog and Cat War!"
+    },
+    "108": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Steam Ninja Scrolls: The Haunted Inn!"
+    },
+    "109": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Steam Ninja Scrolls: Potato Chips and the Giant Boulder!"
+    },
+    "11": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "The Shadow of the Mastermind"
+    },
+    "110": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Steam Ninja Scrolls: The Resurrection Hot Springs!"
+    },
+    "111": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Steam Ninja Scrolls: Mirai's King!"
+    },
+    "112": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "The Chunin Selection Conference"
+    },
+    "113": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "The Qualities of a Captain"
+    },
+    "114": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "X Cards Proxy War!"
+    },
+    "115": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Team 25"
+    },
+    "116": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Konohamaru and Remon"
+    },
+    "117": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Remon\u2019s Secret"
+    },
+    "118": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Something That Steals Memories"
+    },
+    "119": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Konohamaru\u2019s Ninja Way"
+    },
+    "12": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Boruto and Mitsuki"
+    },
+    "120": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "With Sasuke as the Goal"
+    },
+    "121": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "The Entrusted Mission: Protect the One Tails!"
+    },
+    "122": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "The Puppet Battle!"
+    },
+    "123": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Urashiki Returns"
+    },
+    "124": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Decision Time"
+    },
+    "125": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Boruto and Shinki"
+    },
+    "126": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Shukaku's Trick"
+    },
+    "127": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "Make-Out Tactics"
+    },
+    "128": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Urashiki\u2019s Target"
+    },
+    "129": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "The Village Hidden in the Leaves"
+    },
+    "13": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "The Demon Beast Appears!"
+    },
+    "130": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Genin, Assemble!"
+    },
+    "131": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "The Power of the Nine Tails"
+    },
+    "132": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Jiraiya's Assignment"
+    },
+    "133": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "A Village Without Sasuke"
+    },
+    "134": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "The Power To See the Future"
+    },
+    "135": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "The Last Battle, Urashiki"
+    },
+    "136": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Crossing Time!"
+    },
+    "137": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "The Samurai Exchange Student"
+    },
+    "138": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Hiashi's Birthday"
+    },
+    "139": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "The Terror! Enko Onikuma"
+    },
+    "14": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "The Path That Boruto Can See"
+    },
+    "140": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "The Mind Transfer Jutsu That Lost to Potato Chips"
+    },
+    "141": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "The Shinobi Prison: Hozuki Castle"
+    },
+    "142": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "A Test of Willpower"
+    },
+    "143": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "The Criminal Targeting Kokuri"
+    },
+    "144": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Kokuri's Secret"
+    },
+    "145": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Breaking Out of Hozuki Castle"
+    },
+    "146": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Executing the Prison Break!"
+    },
+    "147": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "The Fateful Moonlit Battle"
+    },
+    "148": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "A New Mission!!"
+    },
+    "149": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Friends!!"
+    },
+    "15": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "A New Path"
+    },
+    "150": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Value of a Hidden Ace"
+    },
+    "151": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Boruto and Tento"
+    },
+    "152": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Developing One's Medical Ninjutsu"
+    },
+    "153": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Harmony in Gold"
+    },
+    "154": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Himawari's Ninja Trial Session"
+    },
+    "155": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Mitsuki's Rainy Day"
+    },
+    "156": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "I Can't Stay in My Slim Form"
+    },
+    "157": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "Kara's Footprints"
+    },
+    "158": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "The Man Who Disappeared"
+    },
+    "159": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "The Hashirama Cell"
+    },
+    "16": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Crisis: The Threat of Failing!"
+    },
+    "160": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "To the Land of Silence"
+    },
+    "161": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "The Castle of Nightmares"
+    },
+    "162": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Escaping the Tightening Net"
+    },
+    "163": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "The Pursuers"
+    },
+    "164": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "The Forbidden Jutsu of Death"
+    },
+    "165": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "The Quadruplets' Duty"
+    },
+    "166": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Death Match"
+    },
+    "167": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Their Decision"
+    },
+    "168": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Training Begins!"
+    },
+    "169": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "A Joint Mission With the Sand"
+    },
+    "17": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Run, Sarada!"
+    },
+    "170": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "A New Rasengan"
+    },
+    "171": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "The Results of Training"
+    },
+    "172": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "A Signature of Fear"
+    },
+    "173": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "The Secret Behind the Underground Room"
+    },
+    "174": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "The Revival of the Divine Tree"
+    },
+    "175": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Beyond the Limits!"
+    },
+    "176": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Blockade the A-Un Gate!"
+    },
+    "177": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "The Iron Wall's Sensing System"
+    },
+    "178": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Our Fathers' Example"
+    },
+    "179": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Victor's Scheme"
+    },
+    "18": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "A Day in the Life of the Uzumaki Family"
+    },
+    "180": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "The Assassin, Mugino"
+    },
+    "181": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Vessel"
+    },
+    "182": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Ao"
+    },
+    "183": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Hand"
+    },
+    "184": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Puppets"
+    },
+    "185": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Tools"
+    },
+    "186": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "How You Use It"
+    },
+    "187": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Karma"
+    },
+    "188": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Awakening"
+    },
+    "189": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Resonance"
+    },
+    "19": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Sarada Uchiha"
+    },
+    "190": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Escape"
+    },
+    "191": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Stray Dog"
+    },
+    "192": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "The Past"
+    },
+    "193": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Coexistence"
+    },
+    "194": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Uzumaki Household"
+    },
+    "195": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "A Vase"
+    },
+    "196": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "A Binding Force"
+    },
+    "197": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Delta"
+    },
+    "198": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Monsters"
+    },
+    "199": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Overload"
+    },
+    "2": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "The Hokage's Son!"
+    },
+    "20": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Boy With the Sharingan"
+    },
+    "200": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Becoming a Student"
+    },
+    "201": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Empty Tears"
+    },
+    "202": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Cult"
+    },
+    "203": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Suprise Attack!"
+    },
+    "204": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "He's Bad News"
+    },
+    "205": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Proof"
+    },
+    "206": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The New Team Seven"
+    },
+    "207": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Regeneration"
+    },
+    "208": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Momoshiki's Manifestation"
+    },
+    "209": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "The Outcast"
+    },
+    "21": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Sasuke and Sarada"
+    },
+    "210": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "Clues to Kara"
+    },
+    "211": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "The Chase"
+    },
+    "212": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Amado's Defection"
+    },
+    "213": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "True Identity"
+    },
+    "214": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Predestined Fate"
+    },
+    "215": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Prepared"
+    },
+    "216": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Sacrifice"
+    },
+    "217": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Decision"
+    },
+    "218": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Partner"
+    },
+    "219": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Return"
+    },
+    "22": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Connected Feelings"
+    },
+    "220": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Remaining Time"
+    },
+    "221": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "The Chunin Exams Resume"
+    },
+    "222": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "The Night Before the Final Round"
+    },
+    "223": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Inojin vs. Houki"
+    },
+    "224": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "The Legend of the Monster Cat"
+    },
+    "225": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Showdown Between Best Friends"
+    },
+    "226": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Samurai vs. Science"
+    },
+    "227": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Team 7's Last Mission?!"
+    },
+    "228": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Kawaki's Path To Becoming a Ninja"
+    },
+    "229": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Breach of Orders"
+    },
+    "23": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Bonds Come in All Shapes"
+    },
+    "230": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "A Wish"
+    },
+    "231": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "The Rusty Sword"
+    },
+    "232": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Captain Denki's First Mission"
+    },
+    "233": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "The New Team 7 Jumps Into Action"
+    },
+    "234": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "The Unleashed Villian"
+    },
+    "235": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Infiltrating Dotou Island"
+    },
+    "236": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Cut and Run"
+    },
+    "237": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "The Mobile Fortress"
+    },
+    "238": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "A Killer on the Ship"
+    },
+    "239": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "The Boy From the Isle of Shipbuilders"
+    },
+    "24": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "Boruto and Sarada"
+    },
+    "240": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Ikada's Dream"
+    },
+    "241": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Ikada's Secret"
+    },
+    "242": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Seiren"
+    },
+    "243": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Where I Belong"
+    },
+    "244": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Rift"
+    },
+    "245": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Funamushi's Tenacity"
+    },
+    "246": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "A Heavy Loss"
+    },
+    "247": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "For Kagura"
+    },
+    "248": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Another Fierce Battle"
+    },
+    "249": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Burgeoning Hatred"
+    },
+    "25": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "The Turbulent Field Trip"
+    },
+    "250": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "The Blood of the Funato"
+    },
+    "251": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Their Resolve"
+    },
+    "252": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "The Desire to Believe"
+    },
+    "253": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Conflicting Feelings"
+    },
+    "254": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "The Spiral of Revenge"
+    },
+    "255": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "A Tricky Assignment"
+    },
+    "256": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "The Ultimate Recipe"
+    },
+    "257": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Konohamaru Becomes the Hokage?!"
+    },
+    "258": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "The Uzumaki Family's Hot Springs Vacation"
+    },
+    "259": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "A Wound That Never Heals"
+    },
+    "26": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "The Mizukage's Successor"
+    },
+    "260": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Fireworks of Love"
+    },
+    "261": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Kawaki Enters the Ninja Academy!"
+    },
+    "262": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "The Princess\u2019 Tea Party"
+    },
+    "263": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Bloom, Hana! The Teacher's Gifts"
+    },
+    "264": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "The Seven Mysteries Investigative Team Forms!"
+    },
+    "265": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Team Rivalry: Practical Skills Training!"
+    },
+    "266": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Himawari Kidnapped!"
+    },
+    "267": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Kawaki's Cover Blown?!"
+    },
+    "268": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Target: The School Festival"
+    },
+    "269": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "The Sneaking Shadow"
+    },
+    "27": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "A Shinobi Bout of Friendship"
+    },
+    "270": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Two Sides of the Same Coin"
+    },
+    "271": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "The Island of Treachery"
+    },
+    "272": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Students Unite!"
+    },
+    "273": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Farewell, Academy!"
+    },
+    "274": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "A Flightless Hawk"
+    },
+    "275": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Into the Sky Again"
+    },
+    "276": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Welcome to the Maze"
+    },
+    "277": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Disappearing Lives"
+    },
+    "278": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Musical Chairs"
+    },
+    "279": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "The Obstacle: Seven"
+    },
+    "28": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Declaration of War"
+    },
+    "280": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Breakthrough"
+    },
+    "281": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "The Eighth Truth"
+    },
+    "282": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Sasuke's Story: Infiltration"
+    },
+    "283": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Sasuke's Story: Star Lines"
+    },
+    "284": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Sasuke's Story: The Secret in the Cellar"
+    },
+    "285": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Sasuke's Story: The Sky That Fell to the Earth"
+    },
+    "286": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Sasuke's Story: The Ring"
+    },
+    "287": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Claw Marks"
+    },
+    "288": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Captives"
+    },
+    "289": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Qualification"
+    },
+    "29": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "The New Seven Ninja Swordsmen!"
+    },
+    "290": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Presence"
+    },
+    "291": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Control"
+    },
+    "292": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Hunger"
+    },
+    "293": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Farewell"
+    },
+    "3": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Metal Lee Goes Wild!"
+    },
+    "30": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "The Sharingan vs. the Lightning Blade, Kiba the Fang!"
+    },
+    "31": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Boruto and Kagura"
+    },
+    "32": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "The Quest for Souvenirs"
+    },
+    "33": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "The Super Beast Scroll Slump!"
+    },
+    "34": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "The Night of the Shooting Stars"
+    },
+    "35": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "The Parent Teacher Conference!"
+    },
+    "36": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "The Graduation Exam Begins!"
+    },
+    "37": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "A Shinobi's Resolve"
+    },
+    "38": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Formation of the Three-Man Squad?"
+    },
+    "39": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Path Lit by the Full Moon"
+    },
+    "4": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "A Ninjutsu Battle of the Sexes!"
+    },
+    "40": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Team 7: The First Mission!"
+    },
+    "41": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Strength in Unity"
+    },
+    "42": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "A Ninja's Job"
+    },
+    "43": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "The Byakuya Gang Surfaces!"
+    },
+    "44": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Shikadai\u2019s Doubts"
+    },
+    "45": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Memories From the Day of Snow"
+    },
+    "46": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Go! The Crest of Night Strategy"
+    },
+    "47": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "The Figure I Want To Be"
+    },
+    "48": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "The Genin Documentary!"
+    },
+    "49": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Wasabi and Namida"
+    },
+    "5": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "The Mysterious Transfer Student!"
+    },
+    "50": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "The Chunin Exams: The Recommendation Meeting"
+    },
+    "51": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Boruto's Birthday"
+    },
+    "52": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Sasuke's Shadow"
+    },
+    "53": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Himawari's Birthday"
+    },
+    "54": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Sasuke and Boruto"
+    },
+    "55": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Scientific Ninja Tool"
+    },
+    "56": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Rivals, Gather!"
+    },
+    "57": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Reason I Can't Lose"
+    },
+    "58": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Tournament Begins!"
+    },
+    "59": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "Boruto vs. Shikadai"
+    },
+    "6": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "The Final Lesson!"
+    },
+    "60": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "The Hidden Leaf vs. the Hidden Sand"
+    },
+    "61": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Iron Sand User: Shinki"
+    },
+    "62": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Otsutsuki Invasion"
+    },
+    "63": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Sasuke's Secret Weapon"
+    },
+    "64": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Rescuing Naruto!"
+    },
+    "65": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Father and Child"
+    },
+    "66": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "My Story!"
+    },
+    "67": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Super Cho-Cho Butterfly Mode!"
+    },
+    "68": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Super Cho-Cho Kiss Mode!"
+    },
+    "69": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Super Cho-Cho Love Upheaval!"
+    },
+    "7": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Love and Potato Chips!"
+    },
+    "70": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "The Other Side of Anxiety"
+    },
+    "71": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "The Hardest Rock in the World"
+    },
+    "72": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Mitsuki\u2019s Will"
+    },
+    "73": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "The Other Side of the Moon"
+    },
+    "74": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "The Enemy, Ino-Shika-Cho!"
+    },
+    "75": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "The Trials of Ryuchi Cave"
+    },
+    "76": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Incurring Wrath"
+    },
+    "77": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "A Fierce Enemy: Garaga\u2019s Ferocious Attack!"
+    },
+    "78": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Everyone\u2019s Motives"
+    },
+    "79": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Reunion With Mitsuki"
+    },
+    "8": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "The Dream's Revelation"
+    },
+    "80": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Mitsuki\u2019s Friend"
+    },
+    "81": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Boruto's Wish"
+    },
+    "82": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Infiltrating the Hidden Stone Village"
+    },
+    "83": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Ohnoki\u2019s Justice"
+    },
+    "84": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Ohnoki's Thoughts, Ku's Thoughts"
+    },
+    "85": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "The Heart Stone"
+    },
+    "86": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Kozuchi's Will"
+    },
+    "87": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "The Sensation of Living"
+    },
+    "88": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Clash: Kokuyou!"
+    },
+    "89": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "A Piercing Heart"
+    },
+    "9": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Proof of Oneself"
+    },
+    "90": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Mitsuki and Sekiei"
+    },
+    "91": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Ohnoki's Will"
+    },
+    "92": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "A New Ordinary"
+    },
+    "93": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "Family Day"
+    },
+    "94": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "A Heaping Helping! The Eating Contest!"
+    },
+    "95": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "Tactics for Getting Along With Your Daughter"
+    },
+    "96": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Blood, Sweat and Namida"
+    },
+    "97": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Shikadai's Decision"
+    },
+    "98": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "The Cursed Forest"
+    },
+    "99": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Jugo and the Curse Mark"
+    }
+  },
+  "kitsu_id": "13051",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 34566,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:10:30Z",
+      "url": "https://www.animefillerlist.com/shows/boruto-naruto-next-generations"
+    }
+  ],
+  "title": "Boruto: Naruto Next Generations",
+  "title_english": "Boruto: Naruto Next Generations",
+  "total_episodes": 293
+}

@@ -1,0 +1,140 @@
+{
+  "anidb_id": 14912,
+  "anilist_id": 109616,
+  "episodes": {
+    "1": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Act One - Meeting"
+    },
+    "10": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Act Ten \u2013 Animal"
+    },
+    "11": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Act Eleven \u2013 Fall Frost"
+    },
+    "12": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Act Twelve \u2013 Blood of Finality"
+    },
+    "13": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Act Thirteen - Twilight"
+    },
+    "14": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Act Fourteen \u2013 Ammendments"
+    },
+    "15": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Act Fifteen \u2013 Acquisition of Guts"
+    },
+    "16": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Act Sixteen \u2013 Altered Limb"
+    },
+    "17": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Act Seventeen \u2013 Ceremonial Bond"
+    },
+    "18": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Act Eighteen \u2013 Banshee's Cries"
+    },
+    "19": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Act Nineteen \u2013 Massacre"
+    },
+    "2": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Act Two - Founding"
+    },
+    "20": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Act Twenty \u2013 Unending"
+    },
+    "21": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Act Twenty One \u2013 Trap"
+    },
+    "22": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Act Twenty Two \u2013 Ten Final Pushes"
+    },
+    "23": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Act Twenty Three \u2013 100 Spectacular Dances"
+    },
+    "24": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Final Act \u2013 Blade of the Immortal"
+    },
+    "3": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Act Three - Dream Pangs"
+    },
+    "4": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Act Four - Rin at Odds"
+    },
+    "5": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Act Five - Song of the Bugs"
+    },
+    "6": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Act Six \u2013 Wing Roots"
+    },
+    "7": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Act Seven \u2013 Evil's Shadow"
+    },
+    "8": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Act Eight \u2013 Mugai-ryu"
+    },
+    "9": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Act Nine \u2013 Gathering"
+    }
+  },
+  "kitsu_id": "42346",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 39806,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:10:28Z",
+      "url": "https://www.animefillerlist.com/shows/blade-immortal-2019"
+    }
+  ],
+  "title": "Mugen no Juunin: Immortal",
+  "title_english": "Mugen no Juunin: Immortal",
+  "total_episodes": 24
+}

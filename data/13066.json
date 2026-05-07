@@ -1,0 +1,145 @@
+{
+  "anidb_id": 12704,
+  "anilist_id": 98035,
+  "episodes": {
+    "1": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Apocrypha: The Great Holy Grail War"
+    },
+    "10": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Like Scattered Petals"
+    },
+    "11": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Eternal Radiance"
+    },
+    "12": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Saint's Triumphant Return"
+    },
+    "13": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Last Master"
+    },
+    "14": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Prayer of Salvation"
+    },
+    "15": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Though Our Paths Diverge"
+    },
+    "16": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Jack the Ripper"
+    },
+    "17": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Tr\u00e4umerei"
+    },
+    "18": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "From Hell"
+    },
+    "19": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Last First Light"
+    },
+    "2": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Saint Departs"
+    },
+    "20": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Dashing in the Sky"
+    },
+    "21": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Scorpio Shot"
+    },
+    "22": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Reunion and Separation"
+    },
+    "23": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Far Beyond"
+    },
+    "24": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Holy Grail War"
+    },
+    "25": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Apocrypha"
+    },
+    "3": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The First Steps of Fate"
+    },
+    "4": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Life's Cost, Death's Redemption"
+    },
+    "5": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Voice From Above"
+    },
+    "6": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Knight of Rebellion"
+    },
+    "7": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Where Freedom Lies"
+    },
+    "8": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The War Begins"
+    },
+    "9": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "A Hundred Flames, A Hundred Flowers"
+    }
+  },
+  "kitsu_id": "13066",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 34662,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:10:39Z",
+      "url": "https://www.animefillerlist.com/shows/fate-apocrypha"
+    }
+  ],
+  "title": "Fate/Apocrypha",
+  "title_english": "Fate/Apocrypha",
+  "total_episodes": 25
+}

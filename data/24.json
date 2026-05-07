@@ -1,0 +1,145 @@
+{
+  "anidb_id": 98,
+  "anilist_id": 33,
+  "episodes": {
+    "1": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "The Black Swordsman"
+    },
+    "10": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Noble Man"
+    },
+    "11": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Battle"
+    },
+    "12": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Together"
+    },
+    "13": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Prepared For Death"
+    },
+    "14": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Bonfire of Dreams"
+    },
+    "15": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Decisive Battle"
+    },
+    "16": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Conquerer"
+    },
+    "17": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Moment of Glory"
+    },
+    "18": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Tombstone of Flames"
+    },
+    "19": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Separation"
+    },
+    "2": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Band of the Hawk"
+    },
+    "20": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Sparks"
+    },
+    "21": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Confession"
+    },
+    "22": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Inflitration"
+    },
+    "23": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Eve Of The Feast"
+    },
+    "24": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Eclipse"
+    },
+    "25": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Time Of Eternity"
+    },
+    "3": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "First Battle"
+    },
+    "4": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Hand of God"
+    },
+    "5": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "A Wind of Swords"
+    },
+    "6": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Zodd the Immortal"
+    },
+    "7": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Sword's Owner"
+    },
+    "8": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Conspiracy"
+    },
+    "9": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Assassination"
+    }
+  },
+  "kitsu_id": "24",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 33,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:10:26Z",
+      "url": "https://www.animefillerlist.com/shows/berserk"
+    }
+  ],
+  "title": "Kenpuu Denki Berserk",
+  "title_english": "Kenpuu Denki Berserk",
+  "total_episodes": 25
+}

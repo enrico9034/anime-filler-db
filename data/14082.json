@@ -1,0 +1,80 @@
+{
+  "anidb_id": 12888,
+  "anilist_id": 98389,
+  "episodes": {
+    "1": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The One With The Sharper Fangs Will Win"
+    },
+    "10": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Let's Go Together"
+    },
+    "11": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Don't Bully Mom"
+    },
+    "12": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Thanks for Everything"
+    },
+    "2": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "I Might Fall For You"
+    },
+    "3": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "I Really Have No Redeeming Quality"
+    },
+    "4": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "That's Why I Told You To Stop, You Scum!"
+    },
+    "5": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "I'm Free to Do It Any Way I Want"
+    },
+    "6": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Who Cares?"
+    },
+    "7": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Because... That's What I Feel Like!"
+    },
+    "8": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Damn... Damn Damn Damn Damn!!"
+    },
+    "9": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "I Will Never Change My Mind!"
+    }
+  },
+  "kitsu_id": "14082",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 34964,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:10:49Z",
+      "url": "https://www.animefillerlist.com/shows/killing-bites"
+    }
+  ],
+  "title": "Killing Bites",
+  "title_english": "Killing Bites",
+  "total_episodes": 12
+}

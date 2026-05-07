@@ -1,0 +1,140 @@
+{
+  "anidb_id": 13945,
+  "anilist_id": 101348,
+  "episodes": {
+    "1": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Somewhere Not Here"
+    },
+    "10": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Ragnarok"
+    },
+    "11": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "A Gamble"
+    },
+    "12": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Land on The Far Bank"
+    },
+    "13": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Child of a Hero"
+    },
+    "14": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Light of Dawn"
+    },
+    "15": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "After Yule"
+    },
+    "16": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "History of Beasts"
+    },
+    "17": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Servant"
+    },
+    "18": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Out of the Cradle"
+    },
+    "19": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "United Front"
+    },
+    "2": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Sword"
+    },
+    "20": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Crown"
+    },
+    "21": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Reunion"
+    },
+    "22": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Lone Wolf"
+    },
+    "23": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Miscalculation"
+    },
+    "24": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "END OF THE PROLOGUE"
+    },
+    "3": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Troll"
+    },
+    "4": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "A True Warrior"
+    },
+    "5": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "The Troll's Son"
+    },
+    "6": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "The Journey Begins"
+    },
+    "7": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Normanni"
+    },
+    "8": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Beyond The Edge of The Sea"
+    },
+    "9": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Battle of London Bridge"
+    }
+  },
+  "kitsu_id": "41084",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 37521,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:11:10Z",
+      "url": "https://www.animefillerlist.com/shows/vinland-saga"
+    }
+  ],
+  "title": "Vinland Saga",
+  "title_english": "Vinland Saga",
+  "total_episodes": 24
+}

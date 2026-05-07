@@ -1,0 +1,175 @@
+{
+  "anidb_id": 1091,
+  "anilist_id": 2451,
+  "episodes": {
+    "1": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Resurrection! The Psychogun!"
+    },
+    "10": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Tattoo's Secret"
+    },
+    "11": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Zados, the Sand Planet"
+    },
+    "12": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Dreadful The Ultimate Weapon"
+    },
+    "13": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Roulette of Death"
+    },
+    "14": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Great Magician, Galtan"
+    },
+    "15": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "My Dragon Crystal Friend!"
+    },
+    "16": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "To Hell! Rug Ball"
+    },
+    "17": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Good-For-Nothing Team"
+    },
+    "18": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Death Game! At 00:78 O'Clock"
+    },
+    "19": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Will It Happen?! A Grand Slam From Behind"
+    },
+    "2": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Mysterious Zygoba!"
+    },
+    "20": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Death Match! The Horror of the Sand Ocean"
+    },
+    "21": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Two Sword Kings"
+    },
+    "22": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Underground Visitor"
+    },
+    "23": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Tomb at the Bottom of the Ocean"
+    },
+    "24": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Care to Buy a Robot"
+    },
+    "25": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Cobra Is Dead?!"
+    },
+    "26": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Beyond the Fires of War"
+    },
+    "27": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Evil Overlord! Salamander"
+    },
+    "28": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Cobra's Angry Revenge"
+    },
+    "29": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Man From The Arctic And Their Fiery Blood"
+    },
+    "3": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Archenemy! Crystal Bowie"
+    },
+    "30": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "How to Defeat Salamander"
+    },
+    "31": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "So Long! My Cobra!"
+    },
+    "4": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Escape!! Sid Prison"
+    },
+    "5": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Mystery! Who is the Fearsome Sniper?"
+    },
+    "6": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Magician's Identity!"
+    },
+    "7": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Jane's Revenge!"
+    },
+    "8": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Fierce Battle! Cobra versus Bowie"
+    },
+    "9": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Behold!! The Snow Gorilla Pirates!"
+    }
+  },
+  "kitsu_id": "2225",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 2451,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:11:04Z",
+      "url": "https://www.animefillerlist.com/shows/space-cobra"
+    }
+  ],
+  "title": "Space Cobra",
+  "title_english": "Space Cobra",
+  "total_episodes": 31
+}

@@ -1,0 +1,80 @@
+{
+  "anidb_id": null,
+  "anilist_id": null,
+  "episodes": {
+    "1": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Getting Played"
+    },
+    "10": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "The Fiendish Five, Part 2"
+    },
+    "11": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "The True King, Part 1"
+    },
+    "12": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "The True King, Part 2"
+    },
+    "2": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Divide and Conquer"
+    },
+    "3": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Reunited at Last"
+    },
+    "4": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Fortress of Fear"
+    },
+    "5": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Eye of the Storm"
+    },
+    "6": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Trial of Light and Shadow"
+    },
+    "7": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Red-Eyes Black Curse"
+    },
+    "8": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Fruits of Evolution"
+    },
+    "9": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "The Fiendish Five, Part 1"
+    }
+  },
+  "kitsu_id": "7921",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": null,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:11:11Z",
+      "url": "https://www.animefillerlist.com/shows/yu-gi-oh-capsule-monsters"
+    }
+  ],
+  "title": "Yu-Gi-Oh! Capsule Monsters",
+  "title_english": "Yu-Gi-Oh! Capsule Monsters",
+  "total_episodes": 12
+}

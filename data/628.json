@@ -1,0 +1,280 @@
+{
+  "anidb_id": 161,
+  "anilist_id": 687,
+  "episodes": {
+    "1": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Turning into a Cat \u2013 Justice Lies in a Girl in Love, ~Nya!"
+    },
+    "10": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Last Member \u2013 The Legendary Lonely Wolf"
+    },
+    "11": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Heart to Believe \u2013 All Five Makes Tokyo Mew Mew!"
+    },
+    "12": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Identity Revealed \u2013 An Out of Season Cherry Tree Falls Away"
+    },
+    "13": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Intersecting Hearts \u2013 Aoyama-kun is Targeted"
+    },
+    "14": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Akasaka's Secret \u2013 A Tale of Sad Love"
+    },
+    "15": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "A Little Hero Masha \u2013 Friendship at the Risk of His Life"
+    },
+    "16": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Lettuce's Love \u2013 Longing in the Library"
+    },
+    "17": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Knight in Blue \u2013 I will protect you!"
+    },
+    "18": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Mid-Summer's Love \u2013 Ichigo's Swaying Heart"
+    },
+    "19": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "The power of kindness \u2013 O Wish, Come true in the Sea"
+    },
+    "2": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "A New Comrade \u2013 Justice Lies in a Real Lady, ~Nya!"
+    },
+    "20": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Memories of mother \u2013 Onee-chan is in trouble"
+    },
+    "21": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "Sparks of the Heart \u2013 Ichigo and Mint At Odds"
+    },
+    "22": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Farewell Summer \u2013 Ichigo's Longest Day"
+    },
+    "23": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Sudden Love \u2013 Accept Girls' Hearts!"
+    },
+    "24": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "A Mysterious Gem \u2013 Brilliance is within you!"
+    },
+    "25": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Love's Hurdle \u2013 Many Obstacles to Ichigo's Love"
+    },
+    "26": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Stop, Time! Overwhelmed with Sentimental Feeling"
+    },
+    "27": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "I Love You \u2013 Aoyama-kun's Shocking Declaration"
+    },
+    "28": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Kitty Panic! The Key to the Mystery is Her Kiss"
+    },
+    "29": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "A Forbidden Love? I Can Understand Cats! ~Nya"
+    },
+    "3": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Ghost Story from School: Finding the Ghost's True Identity, ~Nya!"
+    },
+    "30": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Be Honest! Unspoken Love in the Crystal Ball!"
+    },
+    "31": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Father's Back \u2013 One-game Match for Ichigo!"
+    },
+    "32": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Princess Fight \u2013 The Hero Can't be Bought For Money"
+    },
+    "33": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "A Fianc\u00e9 Appears \u2013 Pudding's Fated Marriage?!"
+    },
+    "34": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "The Most Important Matter \u2013 The Ability to Trust in Someone"
+    },
+    "35": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Don't Cry, Lonely Little Zakuro"
+    },
+    "36": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Shirogane's Past: the Secret of the Mew Mews' Birth!"
+    },
+    "37": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "The Shining Tear: Celebrating Christmas with just the Two of Us"
+    },
+    "38": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Miracle of the Holy Night \u2013 No Secrets Anymore"
+    },
+    "39": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "The Stolen Dream \u2013 Sweet Trap of the Lavender"
+    },
+    "4": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "A Tearful Date \u2013 the secret I can't tell Aoyama-kun ~Nya!"
+    },
+    "40": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Two Becoming Friends? Pudding in Imminent Danger!"
+    },
+    "41": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Winds Brings Happiness \u2013 A Heartfelt Prayer"
+    },
+    "42": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Zakuro's Dilemma: Only Four Mew Mews Now?"
+    },
+    "43": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Friend or Foe? Fight, Oneesama!"
+    },
+    "44": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The City Turns into a Forest! What Protects Ichigo's Smile"
+    },
+    "45": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Riddle Dissolves! The Truth about the Blue Knight"
+    },
+    "46": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "New Reinforcement! Protect the Earth Together"
+    },
+    "47": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Power of Love! I will protect Aoyama-kun!!"
+    },
+    "48": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Labyrinth of the Alternate Dimension! Kish's Gamble!!"
+    },
+    "49": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Awakening of Blue \u2013 Another Appearance!"
+    },
+    "5": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Stormy Rhythmic Gymnastics \u2013 becoming a Star with a Cat's Dance! ~Nya!"
+    },
+    "50": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Ichigo's Trial! I am a Mew Mew"
+    },
+    "51": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Final Battle! I Believe in Your Smile"
+    },
+    "52": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "For the Earth's Future, We'll Serve You ~Nyan!"
+    },
+    "6": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "The Piano of the Heart \u2013 It's a heart-pounding dance party! ~Nya!"
+    },
+    "7": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Enter Pudding \u2013 The Ears and Tail are Part of the Act!"
+    },
+    "8": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "To the Hot Spring! The Mysterious Mountain's Miracle of Love"
+    },
+    "9": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Dearly Beloved Brother \u2013 The Memories lie in the Picture"
+    }
+  },
+  "kitsu_id": "628",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 687,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:11:09Z",
+      "url": "https://www.animefillerlist.com/shows/tokyo-mew-mew"
+    }
+  ],
+  "title": "Tokyo Mew Mew",
+  "title_english": "Tokyo Mew Mew",
+  "total_episodes": 52
+}

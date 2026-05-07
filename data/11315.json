@@ -1,0 +1,80 @@
+{
+  "anidb_id": 11468,
+  "anilist_id": 21281,
+  "episodes": {
+    "1": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Starting School! Titan Junior High School"
+    },
+    "10": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Recommendation! Titan Junior High School"
+    },
+    "11": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Clear and Sunny! Titan Junior High School"
+    },
+    "12": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Attack! Titan Junior High School"
+    },
+    "2": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Chasing! Titan Junior High School"
+    },
+    "3": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Dodgeball! Titan Junior High School"
+    },
+    "4": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Cleanup! Titan Junior High School"
+    },
+    "5": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Studying Hard! Titan Junior High School"
+    },
+    "6": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Love Letter! Titan Junior High School"
+    },
+    "7": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Showdown! Titan Junior High School"
+    },
+    "8": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Spine-chiller! Titan Junior High School"
+    },
+    "9": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Sweet Summer! Titan Junior High School"
+    }
+  },
+  "kitsu_id": "11315",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 31374,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:10:26Z",
+      "url": "https://www.animefillerlist.com/shows/attack-on-titan-junior-high"
+    }
+  ],
+  "title": "Shingeki! Kyojin Chuugakkou",
+  "title_english": "Shingeki! Kyojin Chuugakkou",
+  "total_episodes": 12
+}

@@ -1,0 +1,80 @@
+{
+  "anidb_id": 11164,
+  "anilist_id": 21123,
+  "episodes": {
+    "1": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Fight Song"
+    },
+    "10": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Baba Yetu"
+    },
+    "11": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Adventure of the Pistol Daimy\u014d ~Bullet Counting Song~"
+    },
+    "12": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Staring at Shinsengumi ~The Song of the Fervid Ky\u016bsh\u016b Man~"
+    },
+    "2": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Footsteps"
+    },
+    "3": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Army of Ours--Sortie at Dawn"
+    },
+    "4": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Active Heart"
+    },
+    "5": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Bring Back Love"
+    },
+    "6": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Men of Destiny"
+    },
+    "7": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Chaos Diver"
+    },
+    "8": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Mystery CALL ME"
+    },
+    "9": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Serious Bomber"
+    }
+  },
+  "kitsu_id": "11028",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 31339,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:10:37Z",
+      "url": "https://www.animefillerlist.com/shows/drifters"
+    }
+  ],
+  "title": "Drifters",
+  "title_english": "Drifters",
+  "total_episodes": 12
+}

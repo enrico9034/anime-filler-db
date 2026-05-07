@@ -1,0 +1,25 @@
+{
+  "anidb_id": 6129,
+  "anilist_id": 5228,
+  "episodes": {
+    "1": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Green Departure"
+    }
+  },
+  "kitsu_id": "3999",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 5228,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:10:46Z",
+      "url": "https://www.animefillerlist.com/shows/initial-d-extra-stage-2"
+    }
+  ],
+  "title": "Initial D Extra Stage 2",
+  "title_english": "Initial D Extra Stage 2",
+  "total_episodes": 1
+}

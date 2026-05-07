@@ -1,0 +1,80 @@
+{
+  "anidb_id": 11908,
+  "anilist_id": 21626,
+  "episodes": {
+    "1": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Handa-kun and a Girl's Friendship"
+    },
+    "10": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Handa-kun and the Average Guy / Handa-kun and the Bishoujo\""
+    },
+    "11": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Handa-kun and the Cultural Festival Preparations"
+    },
+    "12": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Handa-kun and the Cultural Festival"
+    },
+    "2": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Handa-kun and the Continuation of Episode 1 / Handa-kun and the Chairperson / Handa-kun and the Model"
+    },
+    "3": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Handa-kun and the Truant / Handa-kun and Cooking Class / Handa-kun and his friend"
+    },
+    "4": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Handa-kun and Handa-kun? / Handa-kun and a Girl's Jealousy / Handa-kun and Sociability"
+    },
+    "5": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Handa-kun and Student Council / Handa-kun and Memory Loss"
+    },
+    "6": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Handa-kun and Friend of a Friend / Handa-kun and Dash Higashino / Handa-kun and Palm Reading"
+    },
+    "7": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Handa-kun and the Supplementary Exam / Handa-kun and the Library"
+    },
+    "8": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "Handa-kun and the School Trip"
+    },
+    "9": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Handa-kun and the Frog / Handa-kun and the Stalker"
+    }
+  },
+  "kitsu_id": "11802",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 32648,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:10:45Z",
+      "url": "https://www.animefillerlist.com/shows/handa-kun"
+    }
+  ],
+  "title": "Handa-kun",
+  "title_english": "Handa-kun",
+  "total_episodes": 12
+}

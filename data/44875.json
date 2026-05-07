@@ -1,0 +1,140 @@
+{
+  "anidb_id": 16426,
+  "anilist_id": 136430,
+  "episodes": {
+    "1": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "Slave"
+    },
+    "10": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Cursed Head"
+    },
+    "11": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The King and the Sword"
+    },
+    "12": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "For The Love That Was Lost"
+    },
+    "13": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Dark Clouds"
+    },
+    "14": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Freedom"
+    },
+    "15": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Storm"
+    },
+    "16": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Cause"
+    },
+    "17": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Way Home"
+    },
+    "18": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The First Measure"
+    },
+    "19": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Battle at Ketil's Farm"
+    },
+    "2": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Ketil's Farm"
+    },
+    "20": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Pain"
+    },
+    "21": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Courage"
+    },
+    "22": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Emperor of Rebellion"
+    },
+    "23": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Two Paths"
+    },
+    "24": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Hometown"
+    },
+    "3": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Snake"
+    },
+    "4": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Awakening"
+    },
+    "5": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Path of Blood"
+    },
+    "6": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "We Need a Horse"
+    },
+    "7": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Iron Fist Ketil"
+    },
+    "8": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "An Empty Man"
+    },
+    "9": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Oath"
+    }
+  },
+  "kitsu_id": "44875",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 49387,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:11:10Z",
+      "url": "https://www.animefillerlist.com/shows/vinland-saga"
+    }
+  ],
+  "title": "Vinland Saga Season 2",
+  "title_english": "Vinland Saga Season 2",
+  "total_episodes": 24
+}

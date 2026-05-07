@@ -1,0 +1,85 @@
+{
+  "anidb_id": 15408,
+  "anilist_id": 116006,
+  "episodes": {
+    "1": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "set up/stand up"
+    },
+    "10": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "oath/meaning"
+    },
+    "11": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "lay/key"
+    },
+    "12": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "FOX/GOD"
+    },
+    "13": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "GOD/GOD"
+    },
+    "2": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "renewal/soul"
+    },
+    "3": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "wisdom/kingdom"
+    },
+    "4": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "marriage/bonds"
+    },
+    "5": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "ronde/hound"
+    },
+    "6": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "fear/SIX"
+    },
+    "7": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "anima/force"
+    },
+    "8": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "close/friend"
+    },
+    "9": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "curse/cornered"
+    }
+  },
+  "kitsu_id": "43018",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 41353,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:11:07Z",
+      "url": "https://www.animefillerlist.com/shows/god-high-school"
+    }
+  ],
+  "title": "The God of High School",
+  "title_english": "The God of High School",
+  "total_episodes": 13
+}

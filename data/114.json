@@ -1,0 +1,395 @@
+{
+  "anidb_id": 84,
+  "anilist_id": 135,
+  "episodes": {
+    "1": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Eternal Rivals"
+    },
+    "10": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Third Player"
+    },
+    "11": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "A Very Despicable Act"
+    },
+    "12": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "No Cheating Allowed"
+    },
+    "13": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "A Personal Resolve"
+    },
+    "14": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Third Match"
+    },
+    "15": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Ghost in the Net"
+    },
+    "16": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Who Is Sai?"
+    },
+    "17": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "D\u00e9j\u00e0 Vu"
+    },
+    "18": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Akira vs. Sai"
+    },
+    "19": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Hikaru's True Strength"
+    },
+    "2": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Key Point"
+    },
+    "20": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Road to Turning Pro"
+    },
+    "21": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Haze Middle School Go Club"
+    },
+    "22": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Insei Test"
+    },
+    "23": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Championship Room"
+    },
+    "24": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Akira vs. The Oza"
+    },
+    "25": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Fear and Impatience"
+    },
+    "26": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Welcome to the A-League"
+    },
+    "27": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "A Place to Return"
+    },
+    "28": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Young Lion's Tournament"
+    },
+    "29": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Kuwabara Hon'inbo"
+    },
+    "3": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Akira Bares His Fangs"
+    },
+    "30": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Ogata vs. The Hon'inbo"
+    },
+    "31": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Awful Opponent"
+    },
+    "32": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Last Day of the Prelims"
+    },
+    "33": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "We're A Team"
+    },
+    "34": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "No Winning Allowed"
+    },
+    "35": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Only One Can Win"
+    },
+    "36": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "My Name Is..."
+    },
+    "37": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Pro Exam Begins"
+    },
+    "38": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Challengers"
+    },
+    "39": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "An Ill-Fated Moment"
+    },
+    "4": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Kaga of the Shogi Club"
+    },
+    "40": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Where Are The Victories?"
+    },
+    "41": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Three Weeks isn't Enough!"
+    },
+    "42": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The First to Pass"
+    },
+    "43": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Hikaru vs. Waya"
+    },
+    "44": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Comeback From the Brink"
+    },
+    "45": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Hikaru vs. Ochi"
+    },
+    "46": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Final Day of the Pro Exam"
+    },
+    "47": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Into The World Of the Pros"
+    },
+    "48": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Sai Vs. Meijin"
+    },
+    "49": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "A Game of Desperate Measures"
+    },
+    "5": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "An Inkling of an Awakening"
+    },
+    "50": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Fujiwara-No-Sai"
+    },
+    "51": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Kurata 6-Dan"
+    },
+    "52": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Hikaru Vs. Akira"
+    },
+    "53": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Acknowledgment of Sai"
+    },
+    "54": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Excitement Mounts"
+    },
+    "55": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Sai Vs. Koyo Toya"
+    },
+    "56": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "After A Millennium Comes The Answer!"
+    },
+    "57": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Let Me Play Sai!"
+    },
+    "58": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "One-Color Go"
+    },
+    "59": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Koyo Toya Retires!"
+    },
+    "6": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "A Game of Beauty"
+    },
+    "60": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Farewell Hikaru"
+    },
+    "61": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Is Sai Really Gone?"
+    },
+    "62": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Hiroshima's Top Player"
+    },
+    "63": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "I'm Never Gonna Play Again!"
+    },
+    "64": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Keicho Flower Bowls"
+    },
+    "65": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "Isumi no Go"
+    },
+    "66": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Fateful Encounter"
+    },
+    "67": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "Isumi's Test"
+    },
+    "68": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Losing By Default"
+    },
+    "69": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "A Determined Visitor"
+    },
+    "7": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "I'm Not Going to Play You"
+    },
+    "70": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Sai Was Here"
+    },
+    "71": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Making A Comeback"
+    },
+    "72": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Race is On"
+    },
+    "73": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Shindo vs. Toya"
+    },
+    "74": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Power Within"
+    },
+    "75": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "A Nostalgic Smile"
+    },
+    "8": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Rainy Day Strategy"
+    },
+    "9": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Eyesore"
+    }
+  },
+  "kitsu_id": "114",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 135,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:10:46Z",
+      "url": "https://www.animefillerlist.com/shows/hikaru-no-go"
+    }
+  ],
+  "title": "Hikaru no Go",
+  "title_english": "Hikaru no Go",
+  "total_episodes": 75
+}

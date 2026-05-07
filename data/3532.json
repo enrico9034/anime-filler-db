@@ -1,0 +1,145 @@
+{
+  "anidb_id": 5909,
+  "anilist_id": 4224,
+  "episodes": {
+    "1": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Tiger and Dragon"
+    },
+    "10": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Fireworks"
+    },
+    "11": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "\u014chashi High School Cultural Festival - Part I"
+    },
+    "12": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "\u014chashi High School Cultural Festival - Part II"
+    },
+    "13": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "\u014chashi High School Cultural Festival - Part III"
+    },
+    "14": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Palmtop Tiger of Happiness"
+    },
+    "15": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Stars are Far"
+    },
+    "16": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "One Step Forward"
+    },
+    "17": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Mercury Retrogrades at Christmas"
+    },
+    "18": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Under the Fir Tree"
+    },
+    "19": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Christmas Eve Festival"
+    },
+    "2": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Ry\u016bji and Taiga"
+    },
+    "20": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Forever Like This"
+    },
+    "21": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "No Matter What"
+    },
+    "22": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Scene With You"
+    },
+    "23": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Road That We Must Advance On"
+    },
+    "24": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Confession"
+    },
+    "25": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Toradora!"
+    },
+    "3": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Your Song"
+    },
+    "4": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "That Moment's Expression"
+    },
+    "5": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Ami Kawashima"
+    },
+    "6": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "True Self"
+    },
+    "7": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Pool Opening"
+    },
+    "8": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "For Whose Sake?"
+    },
+    "9": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Let's Go to the Ocean, You Say"
+    }
+  },
+  "kitsu_id": "3532",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 4224,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:11:09Z",
+      "url": "https://www.animefillerlist.com/shows/toradora"
+    }
+  ],
+  "title": "Toradora!",
+  "title_english": "Toradora!",
+  "total_episodes": 25
+}

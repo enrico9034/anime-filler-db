@@ -1,0 +1,525 @@
+{
+  "anidb_id": 590,
+  "anilist_id": 170,
+  "episodes": {
+    "1": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Genius Basketball Player Is Born?!"
+    },
+    "10": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Commoner's Shoot is Difficult"
+    },
+    "100": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "The Man of Miracles, Hanamichi Sakuragi!"
+    },
+    "101": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "The Glorious Slam Dunk!"
+    },
+    "11": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Our Love's Special Secret Training"
+    },
+    "12": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Defeat Ryonan! The Fierce Training the Night Before the Match"
+    },
+    "13": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Shohoku vs Ryonan. Burning Captain!"
+    },
+    "14": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Super Basketball Match With Ryonan"
+    },
+    "15": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Hanamichi Nervously Steps Into the Spotlight"
+    },
+    "16": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Who is This Guy? Taoka's Miscalculation"
+    },
+    "17": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Rebound King Sakuragi Hanamichi's Distress"
+    },
+    "18": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Last 2 Minutes! I'll Be the One to Defeat Sendoh"
+    },
+    "19": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Time's Up! The Decisive Battle with Ryonan"
+    },
+    "2": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Go to Hell, Basketball! Hanamichi vs. Rukawa"
+    },
+    "20": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Basketball Shoes"
+    },
+    "21": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Enormous Trouble Makers! Hanamichi vs Miyagi"
+    },
+    "22": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "History's Biggest Idiot Combination is Born"
+    },
+    "23": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Shohoku Basketball Club's Last Day"
+    },
+    "24": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Battle for Justice! Sakuragi's Goon Squad Joins!"
+    },
+    "25": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Man Who Aimed at National Championship"
+    },
+    "26": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Mitsui, the Problems of the Past"
+    },
+    "27": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "I Want To Play Basketball!"
+    },
+    "28": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Beginning of Interhigh Preliminaries"
+    },
+    "29": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Hanamichi! Debut at an Official Game"
+    },
+    "3": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Gorilla vs. Hanamichi! Big Showdown!!"
+    },
+    "30": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Introspective Army's Big Counterattack"
+    },
+    "31": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "Formidable Enemy Miuradai's Secret Weapon"
+    },
+    "32": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "Genius Hanamichi! Certain Death Dunk"
+    },
+    "33": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Walkout King!? Hanamichi Sakuragi"
+    },
+    "34": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Gorilla's Secret, Kill with Your Eyes!"
+    },
+    "35": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Hot Blooded Guys"
+    },
+    "36": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "A Well Seeded School, Enter Shoyo"
+    },
+    "37": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Hanamichi: First-time As Starter!"
+    },
+    "38": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Rukawa's Counterattack!"
+    },
+    "39": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Lightning Flash Ryota!"
+    },
+    "4": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Basketball Player Hanamichi Joins the Team!"
+    },
+    "40": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Rebound King Hanamichi Sakuragi!"
+    },
+    "41": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Shoyo's Ace Fujima Enters the Court"
+    },
+    "42": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Shoyo Ace Fujima's Real Ability"
+    },
+    "43": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Has Mitsui Reached His Limit!?"
+    },
+    "44": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Mitsui! Stormy 3 Points"
+    },
+    "45": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Imminent Walkout!? Hanamichi's Pinch"
+    },
+    "46": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Hanamichi, Hot Dunk"
+    },
+    "47": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "Challenge From a Rival"
+    },
+    "48": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "The Guy Who Pledged to Defeat Kainan"
+    },
+    "49": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "\"Takezono, Last Fight"
+    },
+    "5": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "A Spiritless Afternoon"
+    },
+    "50": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Challenge to the King"
+    },
+    "51": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Outside Calculation!? Hanamichi at His Best!"
+    },
+    "52": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Secret Weapon Against Sakuragi!"
+    },
+    "53": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Gorilla's Injury! Desperate Situation!?"
+    },
+    "54": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "King Kong's Younger Brother"
+    },
+    "55": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Guy Who Dominates the Game"
+    },
+    "56": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Ace Maki, Full Throttle"
+    },
+    "57": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Anzai, Bet on Victory!"
+    },
+    "58": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Stubborn Guys!"
+    },
+    "59": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Last 10 Seconds! A Perfect Conclusion"
+    },
+    "6": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Rukawa vs. Akagi: The Real Showdown"
+    },
+    "60": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Shohoku on the Edge"
+    },
+    "61": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Baldy Strikes Back!"
+    },
+    "62": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Three-Day Super Training"
+    },
+    "63": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Battle of the Aces! Kainan vs Ryonan"
+    },
+    "64": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "King Kainan Shows its Abilities!"
+    },
+    "65": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Strongest Match! Sendoh vs Maki"
+    },
+    "66": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Sendoh's Bet"
+    },
+    "67": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Final Battle! Shohoku vs Ryonan"
+    },
+    "68": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Savior!? Hanamichi Sakuragi"
+    },
+    "69": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Gorilla Goes Astray"
+    },
+    "7": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Hanamichi Debut! Dunk Explosion"
+    },
+    "70": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Gorilla Dunk II"
+    },
+    "71": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Gorilla, Shout of Revival!"
+    },
+    "72": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Greatest Shame of One's Life"
+    },
+    "73": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Rukawa Kaede, Gambling on the 2nd Half"
+    },
+    "74": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Most Dangerous Challenger!"
+    },
+    "75": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Fine Play"
+    },
+    "76": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Feeling of Victory"
+    },
+    "77": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "You Guys Are Strong!"
+    },
+    "78": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Uozumi Jun Revives"
+    },
+    "79": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Blue Waves - Ryonan Fights Back!"
+    },
+    "8": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Hanamichi's Crisis! The Judo-man's Trap"
+    },
+    "80": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Shohoku's Problems"
+    },
+    "81": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Sendoh On Fire! Shohoku Loses"
+    },
+    "82": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Amateur Sakuragi Hanamichi the Man"
+    },
+    "83": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Vice-Captain Kogure's Determination"
+    },
+    "84": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Win or Lose"
+    },
+    "85": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "New Challenge: The National Championship!"
+    },
+    "86": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Rukawa's Ambition"
+    },
+    "87": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Japan's Number One High School Player"
+    },
+    "88": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Basketball Kingdom - America"
+    },
+    "89": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Unstoppable Intensity! Rukawa"
+    },
+    "9": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "I'm Going to Play Basketball"
+    },
+    "90": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "Shohoku's True Star!"
+    },
+    "91": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Nationals at Risk"
+    },
+    "92": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Male Friendship!? Sakuragi's Gang"
+    },
+    "93": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Going Toward 20000 Shoots"
+    },
+    "94": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Shizuoka's Fierce Fight! Shohoku vs. Jousei"
+    },
+    "95": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Hanamichi's Hottest Day"
+    },
+    "96": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Basketball Shoes Part II"
+    },
+    "97": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Mixed Feelings, Uozumi Returns"
+    },
+    "98": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Fierce Battle Begins! Shohoku vs. Shoyo/Ryonan"
+    },
+    "99": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Facing the Strongest Team, Shohoku in Danger!"
+    }
+  },
+  "kitsu_id": "148",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 170,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:11:04Z",
+      "url": "https://www.animefillerlist.com/shows/slam-dunk-0"
+    }
+  ],
+  "title": "Slam Dunk",
+  "title_english": "Slam Dunk",
+  "total_episodes": 101
+}

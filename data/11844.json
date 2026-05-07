@@ -1,0 +1,85 @@
+{
+  "anidb_id": 11938,
+  "anilist_id": 21647,
+  "episodes": {
+    "1": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "LETTER 01"
+    },
+    "10": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "LETTER 10"
+    },
+    "11": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "LETTER 11"
+    },
+    "12": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "LETTER 12"
+    },
+    "13": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "LETTER 13"
+    },
+    "2": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "LETTER 02"
+    },
+    "3": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "LETTER 03"
+    },
+    "4": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "LETTER 04"
+    },
+    "5": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "LETTER 05"
+    },
+    "6": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "LETTER 06"
+    },
+    "7": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "LETTER 07"
+    },
+    "8": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "LETTER 08"
+    },
+    "9": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "LETTER 09"
+    }
+  },
+  "kitsu_id": "11844",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 32729,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:10:56Z",
+      "url": "https://www.animefillerlist.com/shows/orange"
+    }
+  ],
+  "title": "Orange",
+  "title_english": "Orange",
+  "total_episodes": 13
+}

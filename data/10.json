@@ -1,0 +1,390 @@
+{
+  "anidb_id": 1539,
+  "anilist_id": 19,
+  "episodes": {
+    "1": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Herr Dr. Tenma"
+    },
+    "10": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "A Past Erased"
+    },
+    "11": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "511 Kinderheim"
+    },
+    "12": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "A Little Experiment"
+    },
+    "13": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Petra and Schumann"
+    },
+    "14": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Abandoned Man\u30fbThe Abandoned Woman"
+    },
+    "15": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Be My Baby"
+    },
+    "16": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Wolf's Confession"
+    },
+    "17": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Reunion"
+    },
+    "18": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Fifth Spoonful of Sugar"
+    },
+    "19": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Monster's Abyss"
+    },
+    "2": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Downfall"
+    },
+    "20": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Journey to Freiham"
+    },
+    "21": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "A Wonderful Holiday"
+    },
+    "22": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Lunge's Trap"
+    },
+    "23": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Eva's Confession"
+    },
+    "24": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Men's Dining Table"
+    },
+    "25": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Thursday Boy"
+    },
+    "26": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Secret Woods"
+    },
+    "27": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Pieces of Evidence"
+    },
+    "28": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Just One Case"
+    },
+    "29": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Execution"
+    },
+    "3": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Murder Case"
+    },
+    "30": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "A Certain Decision"
+    },
+    "31": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Under Broad Daylight"
+    },
+    "32": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Sanctuary"
+    },
+    "33": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Scene of a Child"
+    },
+    "34": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "At the End of the Darkness"
+    },
+    "35": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "A Hero With No Name"
+    },
+    "36": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "A Monster of Chaos"
+    },
+    "37": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "A Monster Without a Name"
+    },
+    "38": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Demon in Our Eyes"
+    },
+    "39": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Hell in His Eyes"
+    },
+    "4": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Night of Execution"
+    },
+    "40": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Grimmer"
+    },
+    "41": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Ghost of 511"
+    },
+    "42": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Adventures of the Magnificent Steiner"
+    },
+    "43": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Detective Suk"
+    },
+    "44": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Two Darkness"
+    },
+    "45": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Afterimage of a Monster"
+    },
+    "46": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Point of Contact"
+    },
+    "47": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Door to a Nightmare"
+    },
+    "48": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Most Frightening Thing"
+    },
+    "49": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Cruelest Thing"
+    },
+    "5": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Girl From Heidelberg"
+    },
+    "50": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Rose Mansion"
+    },
+    "51": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "A Monster's Love Letter"
+    },
+    "52": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Lawyer"
+    },
+    "53": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Determination"
+    },
+    "54": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Escape"
+    },
+    "55": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Room Number 402"
+    },
+    "56": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Unending Journey"
+    },
+    "57": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "That Night"
+    },
+    "58": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Unwanted Job"
+    },
+    "59": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Man Who Saw the Devil"
+    },
+    "6": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Disappearance Report"
+    },
+    "60": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Man Who Knew Too Much"
+    },
+    "61": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Door of Memory"
+    },
+    "62": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "A Fun Dining Table"
+    },
+    "63": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "An Unrelated Murder"
+    },
+    "64": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Baby's Depression"
+    },
+    "65": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Johan's Footprints"
+    },
+    "66": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Welcome Back"
+    },
+    "67": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "I'm Home"
+    },
+    "68": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Ruhenheim"
+    },
+    "69": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "A Peaceful Home"
+    },
+    "7": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Mansion of Tragedy"
+    },
+    "70": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Town of Slaughter"
+    },
+    "71": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Magnificent Steiner's Rage"
+    },
+    "72": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Man Without a Name"
+    },
+    "73": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Landscape of the End"
+    },
+    "74": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Real Monster"
+    },
+    "8": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Fugitive"
+    },
+    "9": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Girl and the Seasoned Soldier"
+    }
+  },
+  "kitsu_id": "10",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 19,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:10:52Z",
+      "url": "https://www.animefillerlist.com/shows/monster"
+    }
+  ],
+  "title": "Monster",
+  "title_english": "Monster",
+  "total_episodes": 74
+}

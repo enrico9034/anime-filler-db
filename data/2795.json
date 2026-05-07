@@ -1,0 +1,275 @@
+{
+  "anidb_id": 1058,
+  "anilist_id": 3101,
+  "episodes": {
+    "1": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "The Legend Begins"
+    },
+    "10": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Double Jeopardy"
+    },
+    "11": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Blow Out"
+    },
+    "12": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Flashback"
+    },
+    "13": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Dangerous Diva"
+    },
+    "14": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Old Rivals"
+    },
+    "15": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Target Tanaka"
+    },
+    "16": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Super Scam"
+    },
+    "17": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Rick's Day Off"
+    },
+    "18": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Clank's Adventure"
+    },
+    "19": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Lucy's Epic Duel"
+    },
+    "2": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "The Racer's Edge"
+    },
+    "20": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "The Disappearance of Mrs. Arrow"
+    },
+    "21": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Battle of the Women"
+    },
+    "22": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Rick and Falcon"
+    },
+    "23": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Run and Come Out, Spin Booster"
+    },
+    "24": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Octoman's Dream"
+    },
+    "25": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Super Physical Reactor and Dynamite"
+    },
+    "26": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Zoda's Ambition"
+    },
+    "27": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Hunter Beastman"
+    },
+    "28": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Invitation from Black Shadow"
+    },
+    "29": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "The Mighty Gazelle"
+    },
+    "3": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Burn Out on Planet Clifoto"
+    },
+    "30": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Only One Falcon"
+    },
+    "31": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Vestige"
+    },
+    "32": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Scream from the Darkness"
+    },
+    "33": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "James McCloud"
+    },
+    "34": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Clank and Gazelle"
+    },
+    "35": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Falcon's Confession"
+    },
+    "36": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Haruka"
+    },
+    "37": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Grim Reaper Jack Levin"
+    },
+    "38": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Falcon's Crimson Flower"
+    },
+    "39": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Elite Mobile Platoon Breakup"
+    },
+    "4": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "The Samurai's Secret"
+    },
+    "40": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Coffee Break"
+    },
+    "41": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Annihilate Black Shadow"
+    },
+    "42": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "The Great Don Genie"
+    },
+    "43": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Awakening"
+    },
+    "44": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Black Shadow's Undertaking"
+    },
+    "45": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Zoda's Other Ambition"
+    },
+    "46": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "The Legendary Man"
+    },
+    "47": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Fate"
+    },
+    "48": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "The Dark Reactor"
+    },
+    "49": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "The 150-Year Decision"
+    },
+    "5": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "A Risky Rendezvous"
+    },
+    "50": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Black Shadow"
+    },
+    "51": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Final Lap: The Legend of Falcon"
+    },
+    "6": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Chain Reaction"
+    },
+    "7": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "The Trap of Michael Chain"
+    },
+    "8": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "The Secret Within"
+    },
+    "9": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "The Promise"
+    }
+  },
+  "kitsu_id": "2795",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 3101,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:10:38Z",
+      "url": "https://www.animefillerlist.com/shows/f-zero-legend-falcon"
+    }
+  ],
+  "title": "F-Zero: Falcon Densetsu",
+  "title_english": "F-Zero: Falcon Densetsu",
+  "total_episodes": 51
+}

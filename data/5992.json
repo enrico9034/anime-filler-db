@@ -1,0 +1,80 @@
+{
+  "anidb_id": 8102,
+  "anilist_id": 10012,
+  "episodes": {
+    "1": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "5th Great Clash of the Magicians"
+    },
+    "10": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Loli Reversion"
+    },
+    "11": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Final Dead Lancer"
+    },
+    "12": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Badump! Date Super Plan Answer!"
+    },
+    "2": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Badump! Melty Blood!"
+    },
+    "3": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "It's a Daydream Everywhere"
+    },
+    "4": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Badump! Date Super Plan!"
+    },
+    "5": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Berserker's First Errand"
+    },
+    "6": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Type-Moon Serial TV Novel Sakura"
+    },
+    "7": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "An Expert Gift"
+    },
+    "8": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Saber at work"
+    },
+    "9": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Holy Grail Grand Prix"
+    }
+  },
+  "kitsu_id": "5992",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 10012,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:10:31Z",
+      "url": "https://www.animefillerlist.com/shows/carnival-phantasm"
+    }
+  ],
+  "title": "Carnival Phantasm",
+  "title_english": "Carnival Phantasm",
+  "total_episodes": 12
+}

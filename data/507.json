@@ -1,0 +1,155 @@
+{
+  "anidb_id": 593,
+  "anilist_id": 550,
+  "episodes": {
+    "1": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "The Violent Battle - A Game of Darkness"
+    },
+    "10": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "The Pressing Beautiful Teacher - A Secret Mask"
+    },
+    "11": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "The Rumored Capmon's New Appearance"
+    },
+    "12": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "A Lucky Foe Calls Out - The Invincible Legend"
+    },
+    "13": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "Targeting a Schoolgirl - The Fang of a Great Prediction"
+    },
+    "14": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "In a Bomb Game - The Worst Date"
+    },
+    "15": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Eerie Woman!! Unable to Transform"
+    },
+    "16": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Breadth's Change - Crisis of the White Robe"
+    },
+    "17": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "A Last Minute Match - The Invited Model"
+    },
+    "18": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "In a Forbidden Game - Show Your Hand"
+    },
+    "19": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "The Grand Melee!! Popularity Contest"
+    },
+    "2": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "The Evil Gamer - The Trap of Hell"
+    },
+    "20": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Come Out!! The Strongest and Final Trump Card"
+    },
+    "21": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "Completed!! The Ultimate Game Land"
+    },
+    "22": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "Tearing - Boarderline Shooting"
+    },
+    "23": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "Capmon King! The Decisive Battle"
+    },
+    "24": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "Now! The Time of Decision - The Miracle of Friendship"
+    },
+    "25": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "A New Development - Attack of the Handsome Boy"
+    },
+    "26": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "Rival Clash - The Greatest Crisis"
+    },
+    "27": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "Friendship - From Legend to Myth"
+    },
+    "3": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "Clash! The Strongest Monster"
+    },
+    "4": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Theft! Rare Watch Battle"
+    },
+    "5": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "Now Revealed!! Yugi's Secret"
+    },
+    "6": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "Desperate Situation!! Burning Friendship Battle"
+    },
+    "7": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "The Underhanded Digital Pet Rebellion"
+    },
+    "8": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "The Four Game Masters Finally Stir"
+    },
+    "9": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "Explosion - Ultimate Yo-Yo Technique"
+    }
+  },
+  "kitsu_id": "507",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 550,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:11:11Z",
+      "url": "https://www.animefillerlist.com/shows/yu-gi-oh"
+    }
+  ],
+  "title": "Yu\u2606Gi\u2606Oh!",
+  "title_english": "Yu\u2606Gi\u2606Oh!",
+  "total_episodes": 27
+}

@@ -1,0 +1,155 @@
+{
+  "anidb_id": 4575,
+  "anilist_id": 2001,
+  "episodes": {
+    "1": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Bust Through The Heavens With Your Drill!"
+    },
+    "10": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Who Is This Bro?"
+    },
+    "11": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Simon, Hands Off"
+    },
+    "12": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Yoko, Will You Do Me a Favor?"
+    },
+    "13": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Eat Up, Everyone!"
+    },
+    "14": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Well Met, Everyone"
+    },
+    "15": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "I Will Head Towards Tomorrow"
+    },
+    "16": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Compilation Episode"
+    },
+    "17": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "You Don't Know Anything!"
+    },
+    "18": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Tell Me the Secrets of This World"
+    },
+    "19": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "We Will Survive By Any Means Necessary"
+    },
+    "2": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "I Said I'm Gonna Pilot That Thing!"
+    },
+    "20": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "How Far Will God Test Us?"
+    },
+    "21": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "You Are Someone Who Ought To Survive"
+    },
+    "22": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "That Is My Last Duty"
+    },
+    "23": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Let's Go, This Is The Final Battle"
+    },
+    "24": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "I'll Never Forget This Minute, This Second"
+    },
+    "25": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "I Accept Your Last Wish!"
+    },
+    "26": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Let's Go, Buddy"
+    },
+    "27": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Lights In The Sky Are Stars"
+    },
+    "3": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Who Do You Think You Are, Having Two Faces!?"
+    },
+    "4": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Having Lots of Faces Doesn't Make You Great!"
+    },
+    "5": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "I Don't Get It, Not One Damn Bit!"
+    },
+    "6": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Sit in the Hot Tub 'Till You're Sick!!"
+    },
+    "7": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "You're Gonna Do It!!"
+    },
+    "8": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Later Buddy"
+    },
+    "9": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "What Exactly, is a Human?"
+    }
+  },
+  "kitsu_id": "1801",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 2001,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:10:44Z",
+      "url": "https://www.animefillerlist.com/shows/gurren-lagann"
+    }
+  ],
+  "title": "Tengen Toppa Gurren Lagann",
+  "title_english": "Tengen Toppa Gurren Lagann",
+  "total_episodes": 27
+}

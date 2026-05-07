@@ -1,0 +1,150 @@
+{
+  "anidb_id": 25,
+  "anilist_id": 379,
+  "episodes": {
+    "1": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "The Koshi Rikdo Assassination Plot"
+    },
+    "10": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Elegy to the Dogs (Menchi's Great Adventure)"
+    },
+    "11": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Butt Out, Youth!"
+    },
+    "12": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Big City Part II"
+    },
+    "13": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "The New Year's-End Party Hidden Talent Contest"
+    },
+    "14": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Prop"
+    },
+    "15": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "More! Prop Memorial"
+    },
+    "16": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Take Back Love!"
+    },
+    "17": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Animation USA"
+    },
+    "18": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Municipal Force Daitenzin"
+    },
+    "19": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Menchi's Great Adventure 2: Around the World in 80 Hours"
+    },
+    "2": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "The Woman from Mars"
+    },
+    "20": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "The Best of Mr. Pedro"
+    },
+    "21": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Visually Appealing Type"
+    },
+    "22": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Invasion, Mother"
+    },
+    "23": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Legend of the End of the Century Conqueror"
+    },
+    "24": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "For You, I Could Die"
+    },
+    "25": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "We Will Not Be Held Responsible"
+    },
+    "26": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Going Too Far"
+    },
+    "3": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "The Sacrificial Lamb of the Venomous Great Escape of Hell"
+    },
+    "4": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Love Puny"
+    },
+    "5": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "The Interesting Giant Tower"
+    },
+    "6": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "The Cold is Winter! Snowed under Episode"
+    },
+    "7": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Melody of the Underground Passage"
+    },
+    "8": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Increase Ratings Week"
+    },
+    "9": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Bowling Girls"
+    }
+  },
+  "kitsu_id": "346",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 379,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:10:38Z",
+      "url": "https://www.animefillerlist.com/shows/excel-saga"
+    }
+  ],
+  "title": "Heppoko Jikken Animation Excel\u2665Saga",
+  "title_english": "Heppoko Jikken Animation Excel\u2665Saga",
+  "total_episodes": 26
+}

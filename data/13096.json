@@ -1,0 +1,75 @@
+{
+  "anidb_id": 12653,
+  "anilist_id": 97922,
+  "episodes": {
+    "1": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Ichir\u014d Inuyashiki"
+    },
+    "10": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "People of Tokyo"
+    },
+    "11": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "People of Earth"
+    },
+    "2": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Hiro Shishigami"
+    },
+    "3": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Naoyuki Ando"
+    },
+    "4": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Samejima"
+    },
+    "5": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Yuko Shishigami"
+    },
+    "6": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "People of 2 Chan"
+    },
+    "7": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Shion Watanabe"
+    },
+    "8": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Mari Inuyashiki"
+    },
+    "9": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "People of Shinjuku"
+    }
+  },
+  "kitsu_id": "13096",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 34542,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:10:47Z",
+      "url": "https://www.animefillerlist.com/shows/inuyashiki-last-hero"
+    }
+  ],
+  "title": "Inuyashiki",
+  "title_english": "Inuyashiki",
+  "total_episodes": 11
+}

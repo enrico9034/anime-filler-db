@@ -1,0 +1,75 @@
+{
+  "anidb_id": 10537,
+  "anilist_id": 20661,
+  "episodes": {
+    "1": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Falling"
+    },
+    "10": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Helter Skelter"
+    },
+    "11": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "VON"
+    },
+    "2": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Call & Response"
+    },
+    "3": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Search & Destroy"
+    },
+    "4": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Break Through"
+    },
+    "5": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Hide & Seek"
+    },
+    "6": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Ready or Not"
+    },
+    "7": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Deuce"
+    },
+    "8": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "My Fair Lady"
+    },
+    "9": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Highs & Lows"
+    }
+  },
+  "kitsu_id": "8342",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 23283,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:11:06Z",
+      "url": "https://www.animefillerlist.com/shows/terror-resonance"
+    }
+  ],
+  "title": "Zankyou no Terror",
+  "title_english": "Zankyou no Terror",
+  "total_episodes": 11
+}

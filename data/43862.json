@@ -1,0 +1,140 @@
+{
+  "anidb_id": 15936,
+  "anilist_id": 127401,
+  "episodes": {
+    "1": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Gift from an Angel"
+    },
+    "10": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Where the Tears Go"
+    },
+    "11": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Your Own Worth"
+    },
+    "12": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "A Fine Line Between Offense and Defense"
+    },
+    "13": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "World Peace"
+    },
+    "14": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Two Lights"
+    },
+    "15": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Diffused Power"
+    },
+    "16": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "World's Greatest Assassin"
+    },
+    "17": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Other Five"
+    },
+    "18": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Last Supper"
+    },
+    "19": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Future of Humanity"
+    },
+    "2": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Hero of Justice"
+    },
+    "20": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Price of Honor"
+    },
+    "21": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Time for Talk"
+    },
+    "22": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Wings of Determination"
+    },
+    "23": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "At the End of Thought"
+    },
+    "24": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Final Arrow"
+    },
+    "3": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Heart's Beloved"
+    },
+    "4": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Time to Assemble"
+    },
+    "5": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Death Sentence"
+    },
+    "6": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Two Painful Options"
+    },
+    "7": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Tower of Nightmare"
+    },
+    "8": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Symbol of Promise"
+    },
+    "9": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Face of an Assassin"
+    }
+  },
+  "kitsu_id": "43862",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 44961,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:10:57Z",
+      "url": "https://www.animefillerlist.com/shows/platinum-end"
+    }
+  ],
+  "title": "Platinum End",
+  "title_english": "Platinum End",
+  "total_episodes": 24
+}

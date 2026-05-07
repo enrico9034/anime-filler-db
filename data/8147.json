@@ -1,0 +1,140 @@
+{
+  "anidb_id": 10272,
+  "anilist_id": 20623,
+  "episodes": {
+    "1": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Metamorphosis"
+    },
+    "10": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "What Mad Universe"
+    },
+    "11": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Blue Bird"
+    },
+    "12": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Kokoro"
+    },
+    "13": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Hello Sadness"
+    },
+    "14": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Selfish Gene"
+    },
+    "15": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Something Wicked This Way Comes"
+    },
+    "16": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Happy Family"
+    },
+    "17": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Adventure of the Dying Detective"
+    },
+    "18": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "More Than Human"
+    },
+    "19": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "In Cold Blood"
+    },
+    "2": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Demon in the Flesh"
+    },
+    "20": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Crime and Punishment"
+    },
+    "21": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Sex and Spirit"
+    },
+    "22": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Repose and Awakening"
+    },
+    "23": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Life and Vows"
+    },
+    "24": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Parasitic Beasts"
+    },
+    "3": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Symposium"
+    },
+    "4": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Disheveled Hair"
+    },
+    "5": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Stranger"
+    },
+    "6": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Sun Also Rises"
+    },
+    "7": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "A Dark Night's Passing"
+    },
+    "8": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Freezing Point"
+    },
+    "9": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Beyond Good and Evil"
+    }
+  },
+  "kitsu_id": "8147",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 22535,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:10:57Z",
+      "url": "https://www.animefillerlist.com/shows/parasyte-maxim"
+    }
+  ],
+  "title": "Kiseijuu: Sei no Kakuritsu",
+  "title_english": "Kiseijuu: Sei no Kakuritsu",
+  "total_episodes": 24
+}

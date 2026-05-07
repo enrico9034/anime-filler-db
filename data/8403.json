@@ -1,0 +1,130 @@
+{
+  "anidb_id": 10539,
+  "anilist_id": 20665,
+  "episodes": {
+    "1": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "Monotone/Colorful"
+    },
+    "10": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Scenery I Shared With You"
+    },
+    "11": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Light of Life"
+    },
+    "12": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "Twinkle Little Star"
+    },
+    "13": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Love's Sorrow"
+    },
+    "14": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Footsteps"
+    },
+    "15": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Liar"
+    },
+    "16": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Two of a Kind"
+    },
+    "17": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Twilight"
+    },
+    "18": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Hearts Come Together"
+    },
+    "19": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Goodbye, Hero"
+    },
+    "2": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "Friend A"
+    },
+    "20": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Hand in Hand"
+    },
+    "21": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Snow"
+    },
+    "22": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "Spring Wind"
+    },
+    "3": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Inside Spring"
+    },
+    "4": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Journey"
+    },
+    "5": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Gray Skies"
+    },
+    "6": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "On the Way Home"
+    },
+    "7": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Shadows Whisper"
+    },
+    "8": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Let it Ring"
+    },
+    "9": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Resonance"
+    }
+  },
+  "kitsu_id": "8403",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 23273,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:11:11Z",
+      "url": "https://www.animefillerlist.com/shows/your-lie-april"
+    }
+  ],
+  "title": "Shigatsu wa Kimi no Uso",
+  "title_english": "Shigatsu wa Kimi no Uso",
+  "total_episodes": 22
+}

@@ -1,0 +1,45 @@
+{
+  "anidb_id": 10046,
+  "anilist_id": 20593,
+  "episodes": {
+    "1": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Suruga Devil, Part One"
+    },
+    "2": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Suruga Devil, Part Two"
+    },
+    "3": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Suruga Devil, Part Three"
+    },
+    "4": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Suruga Devil, Part Four"
+    },
+    "5": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Suruga Devil, Part Five"
+    }
+  },
+  "kitsu_id": "8032",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 21855,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:10:44Z",
+      "url": "https://www.animefillerlist.com/shows/hanamonogatari"
+    }
+  ],
+  "title": "Hanamonogatari",
+  "title_english": "Hanamonogatari",
+  "total_episodes": 5
+}

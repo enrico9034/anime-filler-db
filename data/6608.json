@@ -1,0 +1,75 @@
+{
+  "anidb_id": 8721,
+  "anilist_id": 11813,
+  "episodes": {
+    "1": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Attack on Ryozanpaku"
+    },
+    "10": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The King of Tidat, Part 1"
+    },
+    "11": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The King of Tidat, Part 2"
+    },
+    "2": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The girl that came from China"
+    },
+    "3": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Gorgeous Assassin"
+    },
+    "4": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Beautiful Wings"
+    },
+    "5": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Reaper vs. Devil"
+    },
+    "6": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Soldier from Russia"
+    },
+    "7": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Conviction concentrated in one's Fist"
+    },
+    "8": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The God of Destruction Under the Tracks"
+    },
+    "9": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Anonymous (18 years)"
+    }
+  },
+  "kitsu_id": "6608",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 11813,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:10:49Z",
+      "url": "https://www.animefillerlist.com/shows/kenIchi-mightiest-disciple"
+    }
+  ],
+  "title": "Shijou Saikyou no Deshi Kenichi OVA",
+  "title_english": "Shijou Saikyou no Deshi Kenichi OVA",
+  "total_episodes": 11
+}

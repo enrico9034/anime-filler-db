@@ -1,0 +1,770 @@
+{
+  "anidb_id": 638,
+  "anilist_id": 250,
+  "episodes": {
+    "1": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Lightning Boy from Another World!"
+    },
+    "10": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Elite Mamodo"
+    },
+    "100": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "The Bagpipes of Sadness!"
+    },
+    "101": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Boy that Speaks to the Wind!"
+    },
+    "102": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Beginning of a Friendship, and the End of a Spell?"
+    },
+    "103": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Ted's Blues: The Girl in the Wind"
+    },
+    "104": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Idol vs. the Schoolgirl!"
+    },
+    "105": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Koral-Q's Attack Transformation"
+    },
+    "106": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Koral-Q's Counterattack on Every Spell!?"
+    },
+    "107": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Chain Evolution to a new Bao"
+    },
+    "108": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Homesick!? Hana and Mother. Wanderlust Gash"
+    },
+    "109": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Duel in the Northern Country. Fated Rival. Umagon Frozen!!"
+    },
+    "11": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Invincible Folgore"
+    },
+    "110": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Karudio's Fierce Attack! Fighters Who Burn Up the Snow Field. Umagon's New Flame."
+    },
+    "111": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Dance! Burst Open! Swing! Huge Airport."
+    },
+    "112": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Spin! Spin! Fall! Fall! Explosive Ice Skating!!"
+    },
+    "113": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "A Letter From a Friend. Burn the Book!! Rein's True Identity"
+    },
+    "114": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Weakling Kyle. Papipurio's Mustache. Rodeux's Trap"
+    },
+    "115": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Rodeux's Fierce Attack. Dying Rein. Awaken, Kyle"
+    },
+    "116": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Ultimate Spell Explosion! Garubadosu Aborodio. Rein's Dream"
+    },
+    "117": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Kung Fu of Passion. Wonrei's Tragedy. Last Chapter of a Love Song"
+    },
+    "118": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Kidnapped Gash! Trap Over the Sea. Sinking Dartagnan"
+    },
+    "119": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Tio's Spirit. The One And Only Partner. When Wounds Heal"
+    },
+    "12": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Sherry's Rhapsody Of Life"
+    },
+    "120": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "It was Seen? Oyoyo~ Prospering Momon. Tio's Gigantic Explosion!"
+    },
+    "121": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Awaken, Jealousy. The Angered Goddess. Chaajiru Saifodon"
+    },
+    "122": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Legend of Kaguya. Gash's Summer Festival. Girl Who Returned to the Moon"
+    },
+    "123": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Roar of Pride. Bari vs. Ted. Which Will Disappear?"
+    },
+    "124": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Premonition of Separation. Suzume's Confession. Hiking of Love and Youth"
+    },
+    "125": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Heartless Riou. The Cursed Demons. Now, to Faudo"
+    },
+    "126": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Journey From Which You Cannot Return. Wavering Determination. Faudo's True Form!"
+    },
+    "127": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Arrival at Faudo! Desperate Assault. Assassins That Awaited"
+    },
+    "128": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Keith, Buzarai. Symphony of Death. Goodbye, Kanchome"
+    },
+    "129": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Miraculous New Spell. Dima Buruku. I am not a Weakling!"
+    },
+    "13": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Rematch: Zatch and Hyde Meet Again"
+    },
+    "130": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Buzarai's Fierce Attack. Dioga VS Baou. Reversal chain"
+    },
+    "131": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Determination of the King. Friends? The World? Gash's Decision"
+    },
+    "132": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Test Within the Stomach. Break Through Difficult Questions. Tintin Chance."
+    },
+    "133": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Cool-Headed Zaruchim. The Truth of the Curse. Stand Up Alishie!"
+    },
+    "134": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Fighting For Whom? Wonrei and Alishie. Decision of Suffering"
+    },
+    "135": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Faudo: Deadly Zone. The Demon That Beats the Heart. Momon's Tears"
+    },
+    "136": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Faudo's Revival Draws Near. Return Device Activated. Rivals Stand in the Way"
+    },
+    "137": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Curse's Time Limit. Crush the Seal! Reach, Gash's Feelings"
+    },
+    "138": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Demonic soldier Faudo. Light in the middle of despair. Kiyomaro's secret plan"
+    },
+    "139": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Aim for the brain! Roaring Faudo. Desperate re-entry"
+    },
+    "14": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Tomboy and the Pop Star"
+    },
+    "140": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Those who won't become King. Do or die! Final fist."
+    },
+    "141": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Burning Umagon. Freezing Karudio. Run to Victory!!"
+    },
+    "142": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Sealed room. Aleshie's fight. Destiny once more!"
+    },
+    "143": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Burn Up Life. Warrior Alishie. The Conclusion!? Zaruchimu"
+    },
+    "144": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "We are Kings. Kanchom\u00e9 and Momon. Defeat Keith!"
+    },
+    "145": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Screams that won't reach. Ted vs. Cherish. Things more important than King"
+    },
+    "146": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Faudo's safeguards. From Arth to Gash. Trusted future"
+    },
+    "147": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Reversed future. Thunder emperor Zeon. Prelude to ruin"
+    },
+    "148": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Raging Zeon! Two fates. Gash's secret"
+    },
+    "149": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "The inheritor of Baou. Gash vs. Zeon. Jigadirasu's thunder"
+    },
+    "15": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "A New Pledge Between Zatch and Tia"
+    },
+    "150": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Decisive battle against Faudo! The golden radiance. The kind king"
+    },
+    "16": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Invulnerable Robnos"
+    },
+    "17": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Kiyo's Curry Camping Trip"
+    },
+    "18": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "London Calling"
+    },
+    "19": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Dark Lord of the Cursed Castle"
+    },
+    "2": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "A Freezing Spell"
+    },
+    "20": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Flowers of Evil"
+    },
+    "21": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Another Zatch"
+    },
+    "22": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Dancing Mamodo"
+    },
+    "23": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Go For It, Ponygon!"
+    },
+    "24": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Apollo, the Free Traveler"
+    },
+    "25": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Apollo, the Free Traveler Part"
+    },
+    "26": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "A Day With Zatch"
+    },
+    "27": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Danny Boy"
+    },
+    "28": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Tia and Megumi's Excellent Adventure"
+    },
+    "29": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Amusement Park Battle"
+    },
+    "3": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Second Spell!"
+    },
+    "30": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Zatch and Tia: A Fierce Combination"
+    },
+    "31": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "The Cute Transfer Student"
+    },
+    "32": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Shion's Secret"
+    },
+    "33": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "The Joining of the Three"
+    },
+    "34": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Sunset Soaked in Tears"
+    },
+    "35": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "The Final Mirror Battle"
+    },
+    "36": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Collision: Zatch vs. Naomi"
+    },
+    "37": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Battle in Hong Kong"
+    },
+    "38": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Battle in Hong Kong Part 2"
+    },
+    "39": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Invisible Hunter"
+    },
+    "4": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Great Mamodo Battle"
+    },
+    "40": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Big Brother Kanchome"
+    },
+    "41": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Invincible Kanchome"
+    },
+    "42": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Coldhearted Foes"
+    },
+    "43": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Praying Mantis Joe: The Hero of Justice"
+    },
+    "44": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Invitation to a Duel"
+    },
+    "45": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Zatch vs. Bari"
+    },
+    "46": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Ponygon's Close Call"
+    },
+    "47": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Rumble in the Snow"
+    },
+    "48": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Mystery of the Stone Tablets"
+    },
+    "49": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Dr. Riddles and the Majestic Twelve"
+    },
+    "5": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Dark Mamodo"
+    },
+    "50": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Sixth Spell"
+    },
+    "51": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Masked Mamodo"
+    },
+    "52": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "My Beloved Zatch"
+    },
+    "53": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "So Giaku, The Water Dragon of Rage!"
+    },
+    "54": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Battle at the Park! Zatch vs. Kiyo!?"
+    },
+    "55": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Penny's Revenge! Assassins on the Loose!"
+    },
+    "56": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Light of Hope, Saifogeo!"
+    },
+    "57": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Battle on the Sands: Brago vs. The Silent Rulers!"
+    },
+    "58": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Defeat Milordo-Z! Each Person's Resolve!"
+    },
+    "59": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Charge into the Ruins! Kanchom\u00e9's Strategy!"
+    },
+    "6": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Mystery Of The Missing Red Book"
+    },
+    "60": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Labyrinth's Angry Torrent"
+    },
+    "61": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Spell of Sorrow"
+    },
+    "62": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Impact of the V! Very Melon!"
+    },
+    "63": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Burrah! Victoream's Anger!"
+    },
+    "64": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Fierce Attack of Dalmos! The Battle on Top of the Sand!"
+    },
+    "65": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Ponygon's Lightning Speed!"
+    },
+    "66": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Red Spell Book of Promise!"
+    },
+    "67": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Wonderful Majestic Twelve Return"
+    },
+    "68": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Tia's Plan to Confess!"
+    },
+    "69": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Zofis' Evil Desires"
+    },
+    "7": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Botanical Madness"
+    },
+    "70": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Four Supreme Mamodo!"
+    },
+    "71": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Roar of Rao Diboren!"
+    },
+    "72": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Sing for Your Lives! The Terrible Belgim E.O."
+    },
+    "73": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Dr. Riddles, You'll Always Be My King!"
+    },
+    "74": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Pamoon, the Celestial Warrior"
+    },
+    "75": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Free Yourself from a Thousand Years of Pain!"
+    },
+    "76": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "No Escape! The Wicked Zofis Returns!"
+    },
+    "77": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Return of Sherry and Brago!"
+    },
+    "78": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "I Won't Go Back! Laila's Dark Solitude"
+    },
+    "79": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Last of the Supreme Mamodo"
+    },
+    "8": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "A Kind Mamodo, Kolulu"
+    },
+    "80": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Crazed Warrior: Berzerker!"
+    },
+    "81": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Victory At Any Cost!"
+    },
+    "82": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Selfish Penny's Goodbye"
+    },
+    "83": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Zagurzem, the 7th Spell!"
+    },
+    "84": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Final Battle with Demolt!"
+    },
+    "85": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Sherry and Koko: The Bond that Can't Be Broken!"
+    },
+    "86": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Zofis Strikes Back: The Final Showdown of Friendship!"
+    },
+    "87": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Save Koko! Sherry's Dioga Gravidon!"
+    },
+    "88": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "A New Departure!"
+    },
+    "89": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "The Magnificent Victoream Returns!"
+    },
+    "9": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Third Spell"
+    },
+    "90": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "The Hurricane Test Battle!"
+    },
+    "91": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Naomi's Evil Plot"
+    },
+    "92": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Dr. Riddles' Renewed Vow"
+    },
+    "93": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "A Voice From Another World!"
+    },
+    "94": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "The Door to a Different World! Brago vs. Zatch"
+    },
+    "95": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Attack of the Iron Army!"
+    },
+    "96": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "The Battle With Brago - Without Sherry!"
+    },
+    "97": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Maestro's Revenge on the Mamodo World!"
+    },
+    "98": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "The Decisive Battle in the In-Between World!"
+    },
+    "99": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Miss Wriggle's Class is Now in Session"
+    }
+  },
+  "kitsu_id": "225",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 250,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:11:13Z",
+      "url": "https://www.animefillerlist.com/shows/zatch-bell"
+    }
+  ],
+  "title": "Konjiki no Gash Bell!!",
+  "title_english": "Konjiki no Gash Bell!!",
+  "total_episodes": 150
+}

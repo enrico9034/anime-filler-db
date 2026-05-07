@@ -1,0 +1,85 @@
+{
+  "anidb_id": 10997,
+  "anilist_id": 20997,
+  "episodes": {
+    "1": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "I Think About Others"
+    },
+    "10": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Plunder"
+    },
+    "11": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Charlotte"
+    },
+    "12": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Promise"
+    },
+    "13": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "The Strong Ones"
+    },
+    "2": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Melody of Despair"
+    },
+    "3": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Love and Flame"
+    },
+    "4": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "A Moment of Honesty"
+    },
+    "5": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "The Sound Once Heard"
+    },
+    "6": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Overlooked Happiness"
+    },
+    "7": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "At the End of the Escape"
+    },
+    "8": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "A Chance Encounter"
+    },
+    "9": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "A World Not Here"
+    }
+  },
+  "kitsu_id": "10103",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 28999,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:10:31Z",
+      "url": "https://www.animefillerlist.com/shows/charlotte"
+    }
+  ],
+  "title": "Charlotte",
+  "title_english": "Charlotte",
+  "total_episodes": 13
+}

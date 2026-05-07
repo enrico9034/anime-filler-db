@@ -1,0 +1,150 @@
+{
+  "anidb_id": 53,
+  "anilist_id": 6,
+  "episodes": {
+    "1": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "The $60,000,000,000 Man"
+    },
+    "10": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Quick Draw"
+    },
+    "11": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Escape from Pain"
+    },
+    "12": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "Diablo"
+    },
+    "13": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Vash the Stampede"
+    },
+    "14": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Little Arcadia"
+    },
+    "15": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "Demon's Eye"
+    },
+    "16": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Fifth Moon"
+    },
+    "17": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Rem Saverem"
+    },
+    "18": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "Goodbye for Now"
+    },
+    "19": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Hang Fire"
+    },
+    "2": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Truth of Mistake"
+    },
+    "20": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Flying Ship"
+    },
+    "21": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Out of Time"
+    },
+    "22": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Alternative"
+    },
+    "23": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Paradise"
+    },
+    "24": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Sin"
+    },
+    "25": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Live Through"
+    },
+    "26": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Under the Sky so Blue"
+    },
+    "3": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Peace Maker"
+    },
+    "4": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "Love & Peace"
+    },
+    "5": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Hard Puncher"
+    },
+    "6": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Lost July"
+    },
+    "7": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "B. D. N."
+    },
+    "8": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "And Between the Wasteland and Sky"
+    },
+    "9": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "Murder Machine"
+    }
+  },
+  "kitsu_id": "3",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 6,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:11:09Z",
+      "url": "https://www.animefillerlist.com/shows/trigun"
+    }
+  ],
+  "title": "Trigun",
+  "title_english": "Trigun",
+  "total_episodes": 26
+}

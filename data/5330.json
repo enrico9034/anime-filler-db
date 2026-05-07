@@ -1,0 +1,140 @@
+{
+  "anidb_id": 7719,
+  "anilist_id": 8425,
+  "episodes": {
+    "1": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Black Reaper Finds the Golden Fairy"
+    },
+    "10": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Girl with a Cold Dreams of Her Stubborn Friend"
+    },
+    "11": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "That Drill Eloquently Speaks of Love"
+    },
+    "12": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "The Cicadas are Heard on Summer Afternoons"
+    },
+    "13": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "A Fool Designates His Own Mouthpiece"
+    },
+    "14": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "A Malicious Frill Denounces a Farting Newt"
+    },
+    "15": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Two Monsters See Eye to Eye"
+    },
+    "16": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Felling Maria has a Fly\u2019s Head"
+    },
+    "17": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Box Lies in the Spiral Labyrinth"
+    },
+    "18": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Jet-Black Train Carries Several Lies"
+    },
+    "19": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Rose Colored Life is Buried Under Fresh Snow"
+    },
+    "2": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Souls of the Dead Raise a Shipwreck"
+    },
+    "20": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Guided by the Phantom's Ghost"
+    },
+    "21": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Bells of Christmas Eve Toll at the Heels of Time"
+    },
+    "22": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "A Christmas Carol Decorates the Windowsill's Happiness"
+    },
+    "23": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Call Checkmate on an Ash-Colored Chessboard"
+    },
+    "24": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Looking at Infinity over the Grim Reaper's Shoulder"
+    },
+    "3": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Hares Break a Promise Under the Morning Sun"
+    },
+    "4": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Golden Thread Cuts Through a Passing Moment"
+    },
+    "5": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "There's a Mysterious Ghost in the Abandoned Storehouse"
+    },
+    "6": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Gray Wolves Summon Their Brethren"
+    },
+    "7": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "A Divine Revelation is Given at the Summer Solstice Festival"
+    },
+    "8": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Howling Echoes from the Kingdom of the Past"
+    },
+    "9": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Blue Roses Bloom in the Cannibal Department Store"
+    }
+  },
+  "kitsu_id": "5330",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 8425,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:10:43Z",
+      "url": "https://www.animefillerlist.com/shows/gosick"
+    }
+  ],
+  "title": "Gosick",
+  "title_english": "Gosick",
+  "total_episodes": 24
+}

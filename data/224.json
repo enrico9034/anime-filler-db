@@ -1,0 +1,855 @@
+{
+  "anidb_id": 144,
+  "anilist_id": 249,
+  "episodes": {
+    "1": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Lake of the Evil Water God"
+    },
+    "10": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Kagome Kidnapped by Koga, the Wolf Demon!"
+    },
+    "100": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Transform Heartache into Courage"
+    },
+    "101": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "Don't Boil It! The Terrifying Dried-Up Demon"
+    },
+    "102": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "Battle Against the Dried-Up Demons at the Cultural Festival"
+    },
+    "103": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Chokyukai and the Abducted Bride"
+    },
+    "104": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Shippo's New Technique, The Heart Scar!"
+    },
+    "105": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Trap of The Cursed Wall Hanging"
+    },
+    "106": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Miroku's Most Dangerous Confession"
+    },
+    "107": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "The Woman Who Loved Sesshomaru (Part 1)"
+    },
+    "108": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "The Woman Who Loved Sesshomaru (Part 2)"
+    },
+    "109": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "The Last Banquet of Miroku's Master"
+    },
+    "11": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Man Who Fell In Love With Kagome!"
+    },
+    "110": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "A Strange Invisible Demon Appears!"
+    },
+    "111": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "An Ancestor Named Kagome"
+    },
+    "112": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Mountain of Demons: Survival of the Duo"
+    },
+    "113": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "The Great Duel at Shoun Falls"
+    },
+    "114": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Eternal Love, The Naginata of Kenkon"
+    },
+    "115": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "Entei, The Demon Horse Unleashed"
+    },
+    "116": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "Untamed Entei and Horrible Hakudoshi"
+    },
+    "117": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "3000 Leagues in Search of Father"
+    },
+    "118": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "Hosenki and the Last Shard"
+    },
+    "119": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Bizarre Guards at the Border of the Afterlife"
+    },
+    "12": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Two Hearts, One Mind"
+    },
+    "120": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Fiery Bird Master, Princess Abi"
+    },
+    "121": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "The Tragic Love Song of Destiny (Part 1)"
+    },
+    "122": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "The Tragic Love Song of Destiny (Part 2)"
+    },
+    "123": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Single Arrow of Chaos"
+    },
+    "124": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Mysterious Light that Guides the Saint"
+    },
+    "125": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Kagome's Instinctive Choice"
+    },
+    "126": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Protect and Plunder!"
+    },
+    "127": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Cruel Reunion of Fate"
+    },
+    "128": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Demon Linked with the Netherworld"
+    },
+    "129": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Demon Protector of the Sacred Jewel Shard"
+    },
+    "13": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Trapped In A Duel To The Death!"
+    },
+    "130": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Final Battle at the Graveside! Sesshomaru vs. Inuyasha"
+    },
+    "131": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Destroy Naraku with the Adamant Barrage"
+    },
+    "132": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Stampede of the Countless Demon Rats"
+    },
+    "133": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Kohaku's Decision and Sango's Heart"
+    },
+    "134": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "The Lucky but Two-Timing Scoundrel"
+    },
+    "135": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Miroku's Past Mistake"
+    },
+    "136": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Forever with Lord Sesshomaru"
+    },
+    "137": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Kohaku, Sango and Kirara: The Secret Flower Garden"
+    },
+    "138": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Possessed by a Parasite: Shippo, Our Worst Enemy!"
+    },
+    "139": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Ultimate Key to Defeating Naraku"
+    },
+    "14": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Deadly Trap of Kagura the Wind Sorceress!"
+    },
+    "140": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Bond Between Them, Use the Sacred Jewel Shard! Part 1"
+    },
+    "141": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Bond Between Them, Use the Sacred Jewel Shard! Part 2"
+    },
+    "142": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Naraku's Heart"
+    },
+    "143": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Kagura's Wind"
+    },
+    "144": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Meido Zangetsuha"
+    },
+    "145": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Dragon-Scaled Tessaiga"
+    },
+    "146": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Great Holy Demon Spirit\u2019s Test"
+    },
+    "147": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The End of Moryomaru"
+    },
+    "148": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Mausoleum of Mount Azusa"
+    },
+    "149": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Among the Twinkling Stars"
+    },
+    "15": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Kagura's Dance and Kanna's Mirror"
+    },
+    "150": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Sesshomaru in the Underworld"
+    },
+    "151": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Flowers Drenched in Sadness"
+    },
+    "152": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Kanna's Gravestone"
+    },
+    "153": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Sango's Feelings, Miroku's Resolve"
+    },
+    "154": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "A Complete Meido"
+    },
+    "155": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "In Pursuit of Naraku"
+    },
+    "156": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "True Heir"
+    },
+    "157": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Hitomiko's Barrier"
+    },
+    "158": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Magatsuhi's Evil Will"
+    },
+    "159": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Day of Days"
+    },
+    "16": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Wind Scar Fails"
+    },
+    "160": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Kohaku's Shard"
+    },
+    "161": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "When the Jewel Is Whole"
+    },
+    "162": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Inside Naraku"
+    },
+    "163": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Naraku's Trap of Darkness"
+    },
+    "164": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Naraku's Trap of Light"
+    },
+    "165": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Naraku's Uncertain Wish"
+    },
+    "166": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Thoughts Fall Short"
+    },
+    "167": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Toward Tomorrow"
+    },
+    "17": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Tetsusaiga Breaks"
+    },
+    "18": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Kaijinbo's Evil Sword"
+    },
+    "19": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Sesshomaru Wields Tokijin"
+    },
+    "2": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Miroku Falls Into a Dangerous Trap"
+    },
+    "20": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Juromaru and Kageromaru"
+    },
+    "21": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Onigumo's Heart Still Beats Within Naraku"
+    },
+    "22": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Return to the Place Where We First Met"
+    },
+    "23": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Kohaku's Lost Memory"
+    },
+    "24": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "That Unforgettable Face!"
+    },
+    "25": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Inuyasha's Soul, Devoured"
+    },
+    "26": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Demon's True Nature"
+    },
+    "27": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Father's Old Enemy: Ryukotsusei"
+    },
+    "28": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Backlash Wave: Tetsusaiga's Ultimate Technique"
+    },
+    "29": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Stone Flower and Shippo's First Love"
+    },
+    "3": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Sango's Suffering and Kohaku's Life"
+    },
+    "30": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Temptress In The Mist"
+    },
+    "31": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "Fateful Night in Togenkyo, Part 1"
+    },
+    "32": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "Fateful Night in Togenkyo, Part 2"
+    },
+    "33": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "The Beautiful Sister Apprentices"
+    },
+    "34": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The 50 Year-Old Curse Of The Dark Priestess"
+    },
+    "35": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Kikyo and the Dark Priestess"
+    },
+    "36": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Tsubaki's Unrelenting Evil Spell"
+    },
+    "37": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "The Red and White Priestesses"
+    },
+    "38": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Giant Ogre of the Forbidden Tower"
+    },
+    "39": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Farewell Days of My Youth"
+    },
+    "4": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Tetsusaiga is Stolen! Showdown At Naraku's Castle!"
+    },
+    "40": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Naraku's Barrier: Kagura's Decision"
+    },
+    "41": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Howling Wind of Betrayal"
+    },
+    "42": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Shippo Gets an Angry Challenge"
+    },
+    "43": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "Terror of the Faceless Man"
+    },
+    "44": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Onigumo's Memory Restored"
+    },
+    "45": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Three-Sided Battle to the Death"
+    },
+    "46": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Totosai's Rigid Training"
+    },
+    "47": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Shiori's Family and Inuyasha's Feelings"
+    },
+    "48": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Red Tetsusaiga Breaks the Barrier!"
+    },
+    "49": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "The Plot of the Panther Devas"
+    },
+    "5": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Jinenji, Kind Yet Sad"
+    },
+    "50": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Target: Sesshomaru and Inuyasha"
+    },
+    "51": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "The Panther Tribe and the Two Swords of the Fang"
+    },
+    "52": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Only You, Sango"
+    },
+    "53": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Jaken's Plan to Steal Tetsusaiga"
+    },
+    "54": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Sesshomaru and the Abducted Rin"
+    },
+    "55": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Vanishing Point: Naraku Disappears"
+    },
+    "56": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Gap Between the Ages"
+    },
+    "57": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "The Female Wolf Demon and the Lunar Rainbow Promise"
+    },
+    "58": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "Koga's Bride-to-Be"
+    },
+    "59": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Evil Within Demon's Head Castle"
+    },
+    "6": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Kikyo and Inuyasha, Into the Miasma"
+    },
+    "60": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Secret of the Possessed Princess"
+    },
+    "61": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "Kikyo's Lonely Journey"
+    },
+    "62": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Three Sprites of the Monkey God"
+    },
+    "63": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Nursing Battle of the Rival Lovers"
+    },
+    "64": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Sota's Brave Confession of Love"
+    },
+    "65": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "The Suspicious Faith Healer and the Black Kirara"
+    },
+    "66": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Plot of the Walking Dead"
+    },
+    "67": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "The Mysterious, Lecherous Monk"
+    },
+    "68": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "The Sacred Jewel Maker Part I"
+    },
+    "69": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "The Sacred Jewel Maker Part II"
+    },
+    "7": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Kikyo, Captured by Naraku"
+    },
+    "70": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Jaken Falls ill"
+    },
+    "71": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Kirara, Come Home!"
+    },
+    "72": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Kikyo and Kagome: Alone in a Cave"
+    },
+    "73": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Koga and Sesshomaru, A Dangerous Encounter"
+    },
+    "74": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Truth Behind the Nightmare: Battle in the Forest of Sorrow"
+    },
+    "75": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "The Snow from Seven Years Past"
+    },
+    "76": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "Assault on the Wolf-Demon Tribe"
+    },
+    "77": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Band of Seven, Resurrected"
+    },
+    "78": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Stealthy Poison User, Mukotsu"
+    },
+    "79": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Ghastly Steel Machine"
+    },
+    "8": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Tetsusaiga and Tenseiga"
+    },
+    "80": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Kagome, Miroku, and Sango: A Desperate Situation"
+    },
+    "81": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "InuYasha Shows His Tears For the First Time"
+    },
+    "82": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Secret of the Pure Light"
+    },
+    "83": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Hidden in the Mist: Onward to Mt. Hakurei"
+    },
+    "84": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Enter Bankotsu, The Leader of the Band of Seven"
+    },
+    "85": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Big Clash: Banryu vs Wind Scar!"
+    },
+    "86": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Afloat on the Lake Surface: The Barrier of Hijiri Island"
+    },
+    "87": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Sacred Vajra and the Mystery of the Living Buddha"
+    },
+    "88": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Koga's Solitary Battle"
+    },
+    "89": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Lured by the Black Light"
+    },
+    "9": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The True Owner of the Great Sword!"
+    },
+    "90": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Exposed Face of Truth"
+    },
+    "91": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Vanished in a River of Flames"
+    },
+    "92": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Into the Depths of Mt. Hakurei"
+    },
+    "93": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Divine Malice of the Saint"
+    },
+    "94": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Fare Thee Well: Jakotsu's Requiem"
+    },
+    "95": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Final Battle: The Last and Strongest of the Band of Seven"
+    },
+    "96": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Power of Banryu! Duel to the Death on Mt. Hakurei"
+    },
+    "97": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Behind the Darkness - Naraku Reborn"
+    },
+    "98": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Farewell Kikyo, My Beloved"
+    },
+    "99": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Darkness in Kagome's Heart"
+    }
+  },
+  "kitsu_id": "224",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 249,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:10:47Z",
+      "url": "https://www.animefillerlist.com/shows/inuyasha"
+    }
+  ],
+  "title": "InuYasha",
+  "title_english": "InuYasha",
+  "total_episodes": 167
+}

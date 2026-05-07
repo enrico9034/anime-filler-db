@@ -1,0 +1,80 @@
+{
+  "anidb_id": 10254,
+  "anilist_id": 20547,
+  "episodes": {
+    "1": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Enrolling at DWMA!"
+    },
+    "10": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "The Beginning of the Nightmare!"
+    },
+    "11": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "Their Various Resolves!"
+    },
+    "12": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Soul Resonance!"
+    },
+    "2": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "Girls' Dorms \u00e0 la Carte!"
+    },
+    "3": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "The Witch of the Girls' Dorm!"
+    },
+    "4": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Waver, Run!"
+    },
+    "5": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Invitation Fighting!"
+    },
+    "6": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "This Is a Real Fight!"
+    },
+    "7": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "Nice Day for a Death Bazaar!"
+    },
+    "8": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "Tsugumi Spiral!"
+    },
+    "9": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "Pumpkin Growing!"
+    }
+  },
+  "kitsu_id": "8151",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 21507,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:11:04Z",
+      "url": "https://www.animefillerlist.com/shows/soul-eater-not"
+    }
+  ],
+  "title": "Soul Eater NOT!",
+  "title_english": "Soul Eater NOT!",
+  "total_episodes": 12
+}

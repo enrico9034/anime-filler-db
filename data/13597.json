@@ -1,0 +1,80 @@
+{
+  "anidb_id": 13256,
+  "anilist_id": 99420,
+  "episodes": {
+    "1": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Starry Sky/War"
+    },
+    "10": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Train/Wavelength/Capture"
+    },
+    "11": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Culture/Destruction/The Past"
+    },
+    "12": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Connection/Friends"
+    },
+    "2": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Bath/Journal/Laundry"
+    },
+    "3": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Encounter/City/Streetlights"
+    },
+    "4": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Photograph/Temple"
+    },
+    "5": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "House/Nap/The Sound of Rain"
+    },
+    "6": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Accident/Technology/Takeoff"
+    },
+    "7": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Labyrinth/Cooking"
+    },
+    "8": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Memory/Spiral/Moonlight"
+    },
+    "9": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Technology/Aquarium/Life"
+    }
+  },
+  "kitsu_id": "13597",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 35838,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:10:43Z",
+      "url": "https://www.animefillerlist.com/shows/girls-last-tour"
+    }
+  ],
+  "title": "Shoujo Shuumatsu Ryokou",
+  "title_english": "Shoujo Shuumatsu Ryokou",
+  "total_episodes": 12
+}

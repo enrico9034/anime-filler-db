@@ -1,0 +1,150 @@
+{
+  "anidb_id": 1543,
+  "anilist_id": 205,
+  "episodes": {
+    "1": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Tempestuous Temperaments"
+    },
+    "10": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Lethal Lunacy"
+    },
+    "11": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Gamblers and Gallantry"
+    },
+    "12": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "The Disorder Diaries"
+    },
+    "13": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Misguided Miscreants, Part 1"
+    },
+    "14": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Misguided Miscreants, Part 2"
+    },
+    "15": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Bogus Booty"
+    },
+    "16": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Lullabies of the Lost, Verse 1"
+    },
+    "17": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Lullabies of the Lost, Verse 2"
+    },
+    "18": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "War of the Worlds"
+    },
+    "19": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Unholy Union"
+    },
+    "2": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Redeye Reprisal"
+    },
+    "20": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Elegy of Entrapment, Verse 1"
+    },
+    "21": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Elegy of Entrapment, Verse 2"
+    },
+    "22": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Cosmic Collisions"
+    },
+    "23": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Baseball Blues"
+    },
+    "24": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Evanescent Encounter, Part 1"
+    },
+    "25": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Evanescent Encounter, Part 2"
+    },
+    "26": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Evanescent Encounter, Part 3"
+    },
+    "3": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Hellhounds for Hire, Part 1"
+    },
+    "4": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Hellhounds for Hire, Part 2"
+    },
+    "5": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Artistic Anarchy"
+    },
+    "6": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "Stranger Searching"
+    },
+    "7": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "A Risky Racket"
+    },
+    "8": {
+      "category": "anime_canon even",
+      "is_filler": false,
+      "title": "The Art of Altercation"
+    },
+    "9": {
+      "category": "anime_canon odd",
+      "is_filler": false,
+      "title": "Beatbox Bandits"
+    }
+  },
+  "kitsu_id": "181",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 205,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:11:02Z",
+      "url": "https://www.animefillerlist.com/shows/samurai-champloo"
+    }
+  ],
+  "title": "Samurai Champloo",
+  "title_english": "Samurai Champloo",
+  "total_episodes": 26
+}

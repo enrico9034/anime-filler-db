@@ -1,0 +1,140 @@
+{
+  "anidb_id": 16358,
+  "anilist_id": 134732,
+  "episodes": {
+    "1": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "First touch"
+    },
+    "10": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "No Compromises"
+    },
+    "11": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Tokyo Metropolis League Match 1 - Seikyo High School"
+    },
+    "12": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Eagle Eye"
+    },
+    "13": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Turn"
+    },
+    "14": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "It's Just Soccer"
+    },
+    "15": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Where I Ought To Be"
+    },
+    "16": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Just Like You"
+    },
+    "17": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Tokyo Metropolis League Match 7 - Tama Sports University High School"
+    },
+    "18": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Wind of Change"
+    },
+    "19": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "What We Lack"
+    },
+    "2": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Tokyo City Esperion"
+    },
+    "20": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Truly Weak One"
+    },
+    "21": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Tokyo Metropolis League Match 8 - Tokyo Musashino Football Club Youths"
+    },
+    "22": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Like A Demon"
+    },
+    "23": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Do Your Best. Don't Lose. Fight to Your Limits."
+    },
+    "24": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "From Now"
+    },
+    "3": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Final Test Begins"
+    },
+    "4": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Crow"
+    },
+    "5": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Orange Scenery"
+    },
+    "6": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "First Fan"
+    },
+    "7": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The First Youth Match"
+    },
+    "8": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Night Training"
+    },
+    "9": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "A Broader Soccer"
+    }
+  },
+  "kitsu_id": "44629",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 49052,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:10:25Z",
+      "url": "https://www.animefillerlist.com/shows/aoashi"
+    }
+  ],
+  "title": "Ao Ashi",
+  "title_english": "Ao Ashi",
+  "total_episodes": 24
+}

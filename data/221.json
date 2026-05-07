@@ -1,0 +1,275 @@
+{
+  "anidb_id": 125,
+  "anilist_id": 246,
+  "episodes": {
+    "1": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Rave Master, Part 1"
+    },
+    "10": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Sound of Thunder, Part 1"
+    },
+    "11": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Sound of Thunder, Part 2"
+    },
+    "12": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Sound of Thunder, Part 3"
+    },
+    "13": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Under Tremolo Mountain, Part 1"
+    },
+    "14": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Under Tremolo Mountain, Part 2"
+    },
+    "15": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Under Tremolo Mountain, Part 3"
+    },
+    "16": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Fortress in Flight, Part 1"
+    },
+    "17": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Fortress in Flight, Part 2"
+    },
+    "18": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Fortress in Flight, Part 3"
+    },
+    "19": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Out of Time, Part 1"
+    },
+    "2": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Rave Master, Part 2"
+    },
+    "20": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Out of Time, Part 2"
+    },
+    "21": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Out of Time, Part 3"
+    },
+    "22": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Out of Time, Part 4"
+    },
+    "23": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Out of Time, Part 5"
+    },
+    "24": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Out of Time, Part 6"
+    },
+    "25": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Singing the Blues"
+    },
+    "26": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Bandits Behind"
+    },
+    "27": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Under Desert Sands, Part 1"
+    },
+    "28": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Under Desert Sands, Part 2"
+    },
+    "29": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Under Desert Sands, Part 3"
+    },
+    "3": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Release the Beasts, Part 1"
+    },
+    "30": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "In the Tower of Din, Part 1"
+    },
+    "31": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "In the Tower of Din, Part 2"
+    },
+    "32": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "In the Tower of Din, Part 3"
+    },
+    "33": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "In the Tower of Din, Part 4"
+    },
+    "34": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Enclaim, Part 1"
+    },
+    "35": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Enclaim, Part 2"
+    },
+    "36": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Enclaim, Part 3"
+    },
+    "37": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Enclaim, Part 4"
+    },
+    "38": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Enclaim, Part 5"
+    },
+    "39": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Origins: Shiba"
+    },
+    "4": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Release the Beasts, Part 2"
+    },
+    "40": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Origins: Sir Plue"
+    },
+    "41": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Sideshow"
+    },
+    "42": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "All Aboard, Part 1"
+    },
+    "43": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "All Aboard, Part 2"
+    },
+    "44": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "All Aboard, Part 3"
+    },
+    "45": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Shadow Master"
+    },
+    "46": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Return of the Oracion Six, Part 1"
+    },
+    "47": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Return of the Oracion Six, Part 2"
+    },
+    "48": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Return of the Oracion Six, Part 3"
+    },
+    "49": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Return of the Oracion Six, Part 4"
+    },
+    "5": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Release the Beasts, Part 3"
+    },
+    "50": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Further Mysteries, Part 1"
+    },
+    "51": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Further Mysteries, Part 2"
+    },
+    "6": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Release the Beasts, Part 4"
+    },
+    "7": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Release the Beasts, Part 5"
+    },
+    "8": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "Breaking Out"
+    },
+    "9": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "A Bite to Eat"
+    }
+  },
+  "kitsu_id": "221",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 246,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:10:59Z",
+      "url": "https://www.animefillerlist.com/shows/rave-master"
+    }
+  ],
+  "title": "Groove Adventure Rave",
+  "title_english": "Groove Adventure Rave",
+  "total_episodes": 51
+}

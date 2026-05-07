@@ -1,0 +1,1475 @@
+{
+  "anidb_id": 1530,
+  "anilist_id": 813,
+  "episodes": {
+    "1": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The New Threat"
+    },
+    "10": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "A New Friend"
+    },
+    "100": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Gohan Returns"
+    },
+    "101": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Last Wish"
+    },
+    "102": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Duel on a Vanishing Planet"
+    },
+    "103": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Pathos of Frieza"
+    },
+    "104": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Frieza Defeated!!"
+    },
+    "105": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Mighty Blast of Rage"
+    },
+    "106": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Namek's Explosion... Goku's End?"
+    },
+    "107": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Goku's Alive!!"
+    },
+    "108": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "The Heavens Tremble"
+    },
+    "109": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Black Fog of Terror"
+    },
+    "11": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "Terror on Arlia"
+    },
+    "110": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Battle in Kami's Lookout"
+    },
+    "111": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Fight With Piccolo"
+    },
+    "112": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Call For Restoration"
+    },
+    "113": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Suicidal Course"
+    },
+    "114": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Extreme Measures"
+    },
+    "115": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "The World Awakens"
+    },
+    "116": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Brief Chance for Victory"
+    },
+    "117": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Krillin's Proposal"
+    },
+    "118": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Frieza's Counterattack"
+    },
+    "119": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Mysterious Youth"
+    },
+    "12": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Global Training"
+    },
+    "120": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Another Super Saiyan?"
+    },
+    "121": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Welcome Back Goku"
+    },
+    "122": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Mystery Revealed"
+    },
+    "123": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Goku's Special Technique"
+    },
+    "124": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Z Warriors Prepare"
+    },
+    "125": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Goku's Ordeal"
+    },
+    "126": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Androids Appear"
+    },
+    "127": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "A Handy Trick"
+    },
+    "128": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Double Trouble for Goku"
+    },
+    "129": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Upgrade to Super Saiyan"
+    },
+    "13": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Goz and Mez"
+    },
+    "130": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Secret of Dr. Gero"
+    },
+    "131": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "More Androids?!"
+    },
+    "132": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Follow Dr. Gero"
+    },
+    "133": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Nightmare Comes True"
+    },
+    "134": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Goku's Assassin"
+    },
+    "135": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Deadly Beauty"
+    },
+    "136": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "No Match for the Androids"
+    },
+    "137": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Last Ditch Effort"
+    },
+    "138": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Closing In"
+    },
+    "139": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Unwelcome Discovery"
+    },
+    "14": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Princess Snake"
+    },
+    "140": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Seized with Fear"
+    },
+    "141": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Reunion"
+    },
+    "142": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Borrowed Powers"
+    },
+    "143": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "His Name is Cell"
+    },
+    "144": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Piccolo's Folly"
+    },
+    "145": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Laboratory Basement"
+    },
+    "146": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Our Hero Awakes"
+    },
+    "147": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Time Chamber"
+    },
+    "148": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Monster Is Coming"
+    },
+    "149": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "He's Here"
+    },
+    "15": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Dueling Piccolos"
+    },
+    "150": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Up to Piccolo"
+    },
+    "151": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Silent Warrior"
+    },
+    "152": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Say Goodbye, 17"
+    },
+    "153": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Sacrifice"
+    },
+    "154": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Saiyans Emerge"
+    },
+    "155": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Super Vegeta"
+    },
+    "156": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Bow to the Prince"
+    },
+    "157": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Hour of Temptation"
+    },
+    "158": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Krillin's Decision."
+    },
+    "159": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Last Defense"
+    },
+    "16": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Plight of the Children"
+    },
+    "160": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Cell is Complete"
+    },
+    "161": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Vegeta Must Pay"
+    },
+    "162": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Trunks Ascends"
+    },
+    "163": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Saving Throw"
+    },
+    "164": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Ghosts from Tomorrow"
+    },
+    "165": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Cell Games"
+    },
+    "166": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "What is the Tournament?"
+    },
+    "167": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Doomsday Broadcast"
+    },
+    "168": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Meet Me in the Ring"
+    },
+    "169": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "No Worries Here"
+    },
+    "17": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "Pendulum Room Peril"
+    },
+    "170": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "A Girl Named Lime"
+    },
+    "171": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Memories of Gohan"
+    },
+    "172": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "A New Guardian"
+    },
+    "173": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Dende's Dragon"
+    },
+    "174": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "The Puzzle of General Tao"
+    },
+    "175": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Games Begin"
+    },
+    "176": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Losers Fight First"
+    },
+    "177": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Goku vs. Cell"
+    },
+    "178": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Cell's Bag of Tricks"
+    },
+    "179": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "No More Rules"
+    },
+    "18": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "The End of Snake Way"
+    },
+    "180": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Fight is Over"
+    },
+    "181": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Faith in a Boy"
+    },
+    "182": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Gohan's Plea"
+    },
+    "183": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Android Explosion"
+    },
+    "184": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Cell Juniors Attack!"
+    },
+    "185": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Awakening"
+    },
+    "186": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Unstoppable Gohan"
+    },
+    "187": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Cell's Break Down"
+    },
+    "188": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "A Hero's Farewell"
+    },
+    "189": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Cell Returns!"
+    },
+    "19": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Defying Gravity"
+    },
+    "190": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Horror Won't End"
+    },
+    "191": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Save the World"
+    },
+    "192": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Goku's Decision"
+    },
+    "193": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "One More Wish"
+    },
+    "194": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Free the Future"
+    },
+    "195": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Warriors of the Dead"
+    },
+    "196": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Tournament Begins"
+    },
+    "197": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Water Fight"
+    },
+    "198": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Final Round"
+    },
+    "199": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Goku vs. Pikkon"
+    },
+    "2": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Reunions"
+    },
+    "20": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "Goku\u2019s Ancestors"
+    },
+    "200": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Gohan Goes to High School"
+    },
+    "201": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "I am Saiyaman!"
+    },
+    "202": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Gohan's First Date"
+    },
+    "203": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Rescue Videl"
+    },
+    "204": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "Blackmail"
+    },
+    "205": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "I'll Fight Too!"
+    },
+    "206": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Newest Super Saiyan"
+    },
+    "207": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Take Flight, Videl"
+    },
+    "208": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Gather for the Tournament"
+    },
+    "209": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Camera Shy"
+    },
+    "21": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Counting Down"
+    },
+    "210": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The World Tournament"
+    },
+    "211": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Trunks vs. Goten"
+    },
+    "212": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Best of the Boys"
+    },
+    "213": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Big Trouble, Little Trunks"
+    },
+    "214": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Who Will Fight Who?"
+    },
+    "215": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Forfeit of Piccolo"
+    },
+    "216": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "A Dark and Secret Power"
+    },
+    "217": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Videl Is Crushed"
+    },
+    "218": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Identities Revealed"
+    },
+    "219": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Energy Drain"
+    },
+    "22": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Darkest Day"
+    },
+    "220": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Wizard's Curse"
+    },
+    "221": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "King of the Demons"
+    },
+    "222": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Vegeta Attacks"
+    },
+    "223": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Next Up, Goku"
+    },
+    "224": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Battle Supreme"
+    },
+    "225": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Eighteen Unmasks"
+    },
+    "226": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Pay to Win"
+    },
+    "227": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Heart of a Villain"
+    },
+    "228": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Dark Prince Returns"
+    },
+    "229": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "Vegeta's Pride"
+    },
+    "23": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Saibamen Attack!"
+    },
+    "230": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Long Awaited Fight"
+    },
+    "231": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Magic Ball of Buu"
+    },
+    "232": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Buu is Hatched"
+    },
+    "233": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Losses Begin"
+    },
+    "234": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Terror of Mr. Buu"
+    },
+    "235": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Meal Time"
+    },
+    "236": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Warrior's Decision"
+    },
+    "237": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Final   Atonement"
+    },
+    "238": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Evil Lives On"
+    },
+    "239": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Find the Dragon Balls"
+    },
+    "24": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Power of Nappa"
+    },
+    "240": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Revival"
+    },
+    "241": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Global Announcement"
+    },
+    "242": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Learn to Fuse!"
+    },
+    "243": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Z Sword"
+    },
+    "244": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Race to Capsule Corp."
+    },
+    "245": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Super Saiyan 3?!"
+    },
+    "246": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Buu's Mutiny"
+    },
+    "247": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Fusion Dance"
+    },
+    "248": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Goku's Time is Up"
+    },
+    "249": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Return to Other World"
+    },
+    "25": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Sacrifice"
+    },
+    "250": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Out from the Broken Sword"
+    },
+    "251": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "Gotenks Is Born"
+    },
+    "252": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Unlikely Friendship"
+    },
+    "253": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "I Kill No More"
+    },
+    "254": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Evil of Men"
+    },
+    "255": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Buu Against Buu"
+    },
+    "256": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Empty Planet"
+    },
+    "257": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Time Struggle"
+    },
+    "258": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Super Moves of Gotenks"
+    },
+    "259": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Trapped In Forever"
+    },
+    "26": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Nappa's Rampage"
+    },
+    "260": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Feeding Frenzy"
+    },
+    "261": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Gotenks Is Awesome!"
+    },
+    "262": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Unlucky Break"
+    },
+    "263": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "A Whole New Gohan"
+    },
+    "264": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Search for Survivors"
+    },
+    "265": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Majin-Buu Transforms"
+    },
+    "266": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Old Kai's Weapon"
+    },
+    "267": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Ready to Fuse?"
+    },
+    "268": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Union of Rivals"
+    },
+    "269": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Meet Vegito"
+    },
+    "27": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Nimbus Speed"
+    },
+    "270": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Rip in the Universe"
+    },
+    "271": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Vegito... Downsized"
+    },
+    "272": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Incredible Fighting Candy"
+    },
+    "273": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Innards of Buu"
+    },
+    "274": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Mind Trap"
+    },
+    "275": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Deadly Vision"
+    },
+    "276": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Evil Kid Buu!"
+    },
+    "277": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "End of Earth"
+    },
+    "278": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "True Saiyans Fight Alone"
+    },
+    "279": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Battle for the Universe Begins"
+    },
+    "28": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Goku's Arrival"
+    },
+    "280": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Vegeta's Respect"
+    },
+    "281": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Minute of Desperation"
+    },
+    "282": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Old Buu Emerges"
+    },
+    "283": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Earth Reborn"
+    },
+    "284": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Call to Action"
+    },
+    "285": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "People of Earth Unite"
+    },
+    "286": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Spirit Bomb Triumphant"
+    },
+    "287": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "Celebrations with Majin Buu"
+    },
+    "288": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "He's Always Late"
+    },
+    "289": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Granddaughter Pan"
+    },
+    "29": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Lesson Number One"
+    },
+    "290": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Buu's Reincarnation"
+    },
+    "291": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Goku's Next Journey"
+    },
+    "3": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Unlikely Alliance"
+    },
+    "30": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Goku vs. Vegeta"
+    },
+    "31": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Saiyan Sized Secret"
+    },
+    "32": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Spirit Bomb Away!"
+    },
+    "33": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Hero in the Shadows"
+    },
+    "34": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Krillin's Offensive"
+    },
+    "35": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Mercy"
+    },
+    "36": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Picking Up the Pieces"
+    },
+    "37": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Plans for Departure"
+    },
+    "38": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Nursing Wounds"
+    },
+    "39": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Friends or Foes?"
+    },
+    "4": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Piccolo\u2019s Plan"
+    },
+    "40": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Held Captive"
+    },
+    "41": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Friends or Foes?"
+    },
+    "42": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "The Search Continues"
+    },
+    "43": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "A Friendly Surprise"
+    },
+    "44": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "Brood of Evil"
+    },
+    "45": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Frieza Strikes!"
+    },
+    "46": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Defying Orders"
+    },
+    "47": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Namek's Defense"
+    },
+    "48": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Hunted"
+    },
+    "49": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Prince Fights Back"
+    },
+    "5": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Gohan's Rage"
+    },
+    "50": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Unexpected Problem"
+    },
+    "51": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Vegeta has a Ball"
+    },
+    "52": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Past and Future"
+    },
+    "53": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Zarbon's Surprise"
+    },
+    "54": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Guru's Gift"
+    },
+    "55": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Piccolo vs. Everyone"
+    },
+    "56": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Zarbon's Mission"
+    },
+    "57": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Gohan, the Hunted"
+    },
+    "58": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Unknown Enemies"
+    },
+    "59": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Destination: Guru"
+    },
+    "6": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "No Time Like the Present"
+    },
+    "60": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Bulma's Big Day"
+    },
+    "61": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Hidden Power"
+    },
+    "62": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "New Ally, New Problem"
+    },
+    "63": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Guldo's Mind Binds"
+    },
+    "64": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Recoome Unleashed"
+    },
+    "65": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Let the Battle Begin"
+    },
+    "66": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Goku's New Power"
+    },
+    "67": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "A Legend Revealed"
+    },
+    "68": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Ginyu Assault"
+    },
+    "69": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Incredible Force!"
+    },
+    "7": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Day 1"
+    },
+    "70": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Frieza Approaches"
+    },
+    "71": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Goku is Ginyu and Ginyu is Goku"
+    },
+    "72": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Calling the Eternal Dragon"
+    },
+    "73": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Gohan-Defeat Your Dad!"
+    },
+    "74": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Captain Ginyu... The Frog"
+    },
+    "75": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Password is Porunga"
+    },
+    "76": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Piccolo's Return"
+    },
+    "77": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Fusion"
+    },
+    "78": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Fighting Power: One Million??"
+    },
+    "79": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Gohan Attacks"
+    },
+    "8": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Gohan Goes Bananas!"
+    },
+    "80": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Piccolo the Super-Namek"
+    },
+    "81": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Deja vu"
+    },
+    "82": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Frieza's Second Transformation"
+    },
+    "83": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Another Transformation?"
+    },
+    "84": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Dende's Demise"
+    },
+    "85": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Renewed Goku"
+    },
+    "86": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The End of Vegeta"
+    },
+    "87": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Ultimate Battle"
+    },
+    "88": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Clash of the Super Powers"
+    },
+    "89": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Frieza's Boast"
+    },
+    "9": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "The Strangest Robot"
+    },
+    "90": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Bold and Fearless"
+    },
+    "91": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Embodiment of Fire"
+    },
+    "92": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Trump Card"
+    },
+    "93": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Keep the Chance Alive"
+    },
+    "94": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Power of the Spirit"
+    },
+    "95": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Transformed at Last"
+    },
+    "96": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Explosion of Anger"
+    },
+    "97": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Namek's Destruction"
+    },
+    "98": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "A Final Attack"
+    },
+    "99": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Approaching Destruction"
+    }
+  },
+  "kitsu_id": "720",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 813,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:10:36Z",
+      "url": "https://www.animefillerlist.com/shows/dragon-ball-z"
+    }
+  ],
+  "title": "Dragon Ball Z",
+  "title_english": "Dragon Ball Z",
+  "total_episodes": 291
+}

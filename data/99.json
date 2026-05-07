@@ -1,0 +1,150 @@
+{
+  "anidb_id": 34,
+  "anilist_id": 120,
+  "episodes": {
+    "1": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Strangest Day"
+    },
+    "10": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Make It Clear If It's Black or White"
+    },
+    "11": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Everybody Loves Chocolate"
+    },
+    "12": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "White Day"
+    },
+    "13": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "A New School Term Starts!"
+    },
+    "14": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Adult's Episode - Ayame's a Messed Up Snake!"
+    },
+    "15": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "There Are No Memories It's OK to Forget"
+    },
+    "16": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "If We've Three Then We Don't Need To Fear Jason"
+    },
+    "17": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "It's Because I've Been Loved That I've Become Stronger"
+    },
+    "18": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Strongest Tag - The Cursed Electric Wave Brother and Sister"
+    },
+    "19": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Source of Cheer Can Be Affected By Colds Too"
+    },
+    "2": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Sohma Curse"
+    },
+    "20": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Ayame's Secret Life"
+    },
+    "21": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Sophist Boy Has Captured The Prince"
+    },
+    "22": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Prince Yuki Fan Club"
+    },
+    "23": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Is The Rumored Ri That Mother's Daughter?"
+    },
+    "24": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Curse of the Cat"
+    },
+    "25": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "True Form"
+    },
+    "26": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "Let's Go Home"
+    },
+    "3": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "All Shapes and Sizes"
+    },
+    "4": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Here Comes Kagura!"
+    },
+    "5": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "A Rice Ball in a Fruits Basket"
+    },
+    "6": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Invincible Friendship"
+    },
+    "7": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "A Plum on the Back"
+    },
+    "8": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Don't Cry, For the Snow will Surely Melt"
+    },
+    "9": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "A Solitary New Year"
+    }
+  },
+  "kitsu_id": "99",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 120,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:10:40Z",
+      "url": "https://www.animefillerlist.com/shows/fruits-basket-2001"
+    }
+  ],
+  "title": "Fruits Basket",
+  "title_english": "Fruits Basket",
+  "total_episodes": 26
+}

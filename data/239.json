@@ -1,0 +1,25 @@
+{
+  "anidb_id": 982,
+  "anilist_id": 264,
+  "episodes": {
+    "1": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Hajime no Ippo: Champion Road"
+    }
+  },
+  "kitsu_id": "239",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 264,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:10:44Z",
+      "url": "https://www.animefillerlist.com/shows/hajime-no-ippo-champion-road"
+    }
+  ],
+  "title": "Hajime no Ippo: Champion Road",
+  "title_english": "Hajime no Ippo: Champion Road",
+  "total_episodes": 1
+}

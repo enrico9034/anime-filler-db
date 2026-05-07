@@ -1,0 +1,150 @@
+{
+  "anidb_id": 4892,
+  "anilist_id": 1818,
+  "episodes": {
+    "1": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Great Sword"
+    },
+    "10": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Those Who Rend Asunder (Part 2)"
+    },
+    "11": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Those Who Rend Asunder (Part 3)"
+    },
+    "12": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Endless Gravestones (Part 1)"
+    },
+    "13": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Endless Gravestones (Part 2)"
+    },
+    "14": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Qualified to Fight"
+    },
+    "15": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Witch's Maw (Part 1)"
+    },
+    "16": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Witch's Maw (Part 2)"
+    },
+    "17": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Witch's Maw (Part 3)"
+    },
+    "18": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Carnage in the North (Part 1)"
+    },
+    "19": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Carnage in the North (Part 2)"
+    },
+    "2": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Black Card"
+    },
+    "20": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Carnage in the North (Part 3)"
+    },
+    "21": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "Invasion of Pieta (Part 1)"
+    },
+    "22": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "Invasion of Pieta (Part 2)"
+    },
+    "23": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "Critical Point (Part 1)"
+    },
+    "24": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Critical Point (Part 2)"
+    },
+    "25": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "For Whose Sake"
+    },
+    "26": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "To the Successors"
+    },
+    "3": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Darkness in Paradise"
+    },
+    "4": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Clare's Awakening"
+    },
+    "5": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Teresa of the Faint Smile"
+    },
+    "6": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Teresa and Clare"
+    },
+    "7": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Marked for Death"
+    },
+    "8": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Awakening"
+    },
+    "9": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Those Who Rend Asunder (Part 1)"
+    }
+  },
+  "kitsu_id": "1635",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 1818,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:10:31Z",
+      "url": "https://www.animefillerlist.com/shows/claymore"
+    }
+  ],
+  "title": "Claymore",
+  "title_english": "Claymore",
+  "total_episodes": 26
+}

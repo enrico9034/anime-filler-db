@@ -1,0 +1,85 @@
+{
+  "anidb_id": 1544,
+  "anilist_id": 226,
+  "episodes": {
+    "1": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "A Chance Encounter: Begegnung"
+    },
+    "10": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Infant: Saeugling"
+    },
+    "11": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Complication: Vermischung"
+    },
+    "12": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Quagmire: Taumeln"
+    },
+    "13": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "No Return: Erleuchtung"
+    },
+    "2": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Annihilation: Vernichtung"
+    },
+    "3": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Deep Feelings: Im Innersten"
+    },
+    "4": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Attack: Aufeinandertreffen"
+    },
+    "5": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Receipt: Empfang"
+    },
+    "6": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Innermost Feelings: Herzenswaerme"
+    },
+    "7": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Confrontation: Zufaellige Begegnung"
+    },
+    "8": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Beginning: Beginn"
+    },
+    "9": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Reminiscence: Schoene Erinnerung"
+    }
+  },
+  "kitsu_id": "201",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 226,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:10:38Z",
+      "url": "https://www.animefillerlist.com/shows/elfen-lied"
+    }
+  ],
+  "title": "Elfen Lied",
+  "title_english": "Elfen Lied",
+  "total_episodes": 13
+}

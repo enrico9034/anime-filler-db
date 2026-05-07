@@ -1,0 +1,320 @@
+{
+  "anidb_id": 7934,
+  "anilist_id": 9513,
+  "episodes": {
+    "1": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "I Picked Up the Demon King"
+    },
+    "10": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "A Disciple is Ready"
+    },
+    "11": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "There was Something Money Could not Buy"
+    },
+    "12": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "I Won't Let You Sleep Tonight"
+    },
+    "13": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Baby Beel: The Assessment Test / Hilda: Dear Great Demon Lord"
+    },
+    "14": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Is there a Special Move?"
+    },
+    "15": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "The Delinquents Have Changed into Swimsuits"
+    },
+    "16": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "You're Not a Man at All, Eh"
+    },
+    "17": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "What Do You Think of Demon World Homework?"
+    },
+    "18": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "I Stopped Being a Gang Leader with a Child"
+    },
+    "19": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Doctor Game"
+    },
+    "2": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "I Became a Gang Leader with a Child"
+    },
+    "20": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Everyone Gathering"
+    },
+    "21": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Who Do You Think is Ishiyama's Strongest?"
+    },
+    "22": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Mountainous Seclusion"
+    },
+    "23": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Honmakai"
+    },
+    "24": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Tadaimakai"
+    },
+    "25": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The New School Term Has Started"
+    },
+    "26": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "May I Call You Brother"
+    },
+    "27": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Called the Magical Girl"
+    },
+    "28": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Let's Try Doing Body Measurements"
+    },
+    "29": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "What's the Rokkisei?"
+    },
+    "3": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Are There Any Strong, Ruthless Men Around?"
+    },
+    "30": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Who Could the Rokkisei Be?"
+    },
+    "31": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Dispute Was Not Settled"
+    },
+    "32": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "What Happened Because of the Transfer Girl?"
+    },
+    "33": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "There Were Scars from the Past"
+    },
+    "34": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Maids Completely Rustling"
+    },
+    "35": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Time to Start the Match"
+    },
+    "36": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Dispute is Finally Settled"
+    },
+    "37": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "That Man Was a Sensei"
+    },
+    "38": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Sibling Rivalry Has Begun"
+    },
+    "39": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Older Brother Was a Crybaby"
+    },
+    "4": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "There Is One Second Before the Demon Lord's Floods Burst Forth"
+    },
+    "40": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Assassins Aren't Guests"
+    },
+    "41": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "What to Do in This Desperate Situation?"
+    },
+    "42": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "It's Time to Train"
+    },
+    "43": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Where Did the Older Brother Disappear To?"
+    },
+    "44": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "I Have to Get Stronger"
+    },
+    "45": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "There's One Day and 1 Hour Left Until the Game"
+    },
+    "46": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Burn, Super Combination!"
+    },
+    "47": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Sorry to Have Kept You Waiting"
+    },
+    "48": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "I'm His Parent"
+    },
+    "49": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Beelzebub's New Year's Special! Beelbeel Journey to the West!"
+    },
+    "5": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Money can buy anything"
+    },
+    "50": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Today I'm Different On The Inside"
+    },
+    "51": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Komainu-sama is Watching"
+    },
+    "52": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "And Then There Were No Delinquents"
+    },
+    "53": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Baby Beel: First Conquest / Furuichi: Fallen in Love"
+    },
+    "54": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Black Baby Beel Has Grown"
+    },
+    "55": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "I Lost My Pompadour / The Great Demon Lord Has Come"
+    },
+    "56": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Betrayal? / The Men's Turn...?"
+    },
+    "57": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "You Don't Eat Manj\u016b? / You Don't Do Mixed Bathing?"
+    },
+    "58": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Akumano Academy Has Opened"
+    },
+    "59": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "We're the Strongest"
+    },
+    "6": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "The Toys from the Demon World Have Arrived / We Played Doctor"
+    },
+    "60": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "I Won`t Say Goodbye"
+    },
+    "7": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Demon Lord makes his Park Debut"
+    },
+    "8": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "We Met Again"
+    },
+    "9": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Love is a Hurricane"
+    }
+  },
+  "kitsu_id": "5766",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 9513,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:10:26Z",
+      "url": "https://www.animefillerlist.com/shows/beelzebub"
+    }
+  ],
+  "title": "Beelzebub",
+  "title_english": "Beelzebub",
+  "total_episodes": 60
+}

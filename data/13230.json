@@ -1,0 +1,70 @@
+{
+  "anidb_id": 12986,
+  "anilist_id": 98460,
+  "episodes": {
+    "1": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "I Need You"
+    },
+    "10": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "Crybaby"
+    },
+    "2": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "One Hand Is Enough"
+    },
+    "3": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Believe Me!"
+    },
+    "4": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Come, Akira"
+    },
+    "5": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Beautiful Silene"
+    },
+    "6": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Neither Demon Nor Human"
+    },
+    "7": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "Weak Humans, Wise Demons"
+    },
+    "8": {
+      "category": "mixed_canon/filler even",
+      "is_filler": false,
+      "title": "I Must Know Myself"
+    },
+    "9": {
+      "category": "mixed_canon/filler odd",
+      "is_filler": false,
+      "title": "Go to Hell, You Mortals"
+    }
+  },
+  "kitsu_id": "13230",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 35120,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:10:34Z",
+      "url": "https://www.animefillerlist.com/shows/devilman-crybaby"
+    }
+  ],
+  "title": "Devilman: Crybaby",
+  "title_english": "Devilman: Crybaby",
+  "total_episodes": 10
+}

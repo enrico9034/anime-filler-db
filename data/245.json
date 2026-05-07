@@ -1,0 +1,85 @@
+{
+  "anidb_id": 32,
+  "anilist_id": 270,
+  "episodes": {
+    "1": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "The Undead"
+    },
+    "10": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Master of Monster"
+    },
+    "11": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Transcend Force"
+    },
+    "12": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Total Destruction"
+    },
+    "13": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Hellfire"
+    },
+    "2": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Club M"
+    },
+    "3": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Sword Dancer"
+    },
+    "4": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Innocent as a Human"
+    },
+    "5": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Brotherhood"
+    },
+    "6": {
+      "category": "manga_canon even",
+      "is_filler": false,
+      "title": "Dead Zone"
+    },
+    "7": {
+      "category": "manga_canon odd",
+      "is_filler": false,
+      "title": "Duel"
+    },
+    "8": {
+      "category": "filler even",
+      "is_filler": false,
+      "title": "Kill House"
+    },
+    "9": {
+      "category": "filler odd",
+      "is_filler": false,
+      "title": "Red Rose Vertigo"
+    }
+  },
+  "kitsu_id": "245",
+  "last_updated": "2026-05-07T10:10:22Z",
+  "mal_id": 270,
+  "schema_version": 1,
+  "sources": [
+    {
+      "name": "animefillerlist",
+      "scraped_at": "2026-05-07T10:10:45Z",
+      "url": "https://www.animefillerlist.com/shows/hellsing"
+    }
+  ],
+  "title": "Hellsing",
+  "title_english": "Hellsing",
+  "total_episodes": 13
+}
